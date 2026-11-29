@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-11-28T10:44:32Z",
+  "generated_at": "2026-11-29T10:48:38Z",
   "metrics": {
     "changes": [
       {
-        "number": 22371,
-        "owner": "Andras Timar",
-        "subject": "browser: show the image of a radio button",
-        "submitted": "2026-11-28T07:36:19Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22371"
+        "number": 22118,
+        "owner": "Dennis Francis",
+        "subject": "sw: start a joining view's cursor at the document start",
+        "submitted": "2026-11-29T10:39:25Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22118"
       },
       {
-        "number": 22370,
-        "owner": "Andras Timar",
-        "subject": "jsdialog: send the icon theme path of a radio button image",
-        "submitted": "2026-11-28T07:36:19Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22370"
+        "number": 22067,
+        "owner": "Dennis Francis",
+        "subject": "comments: fix a second insert while a new one is pending",
+        "submitted": "2026-11-29T10:39:04Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22067"
       },
       {
-        "number": 22369,
-        "owner": "Andras Timar",
-        "subject": "browser: icons of ours for the engine images of the Navigator and dialogs",
-        "submitted": "2026-11-28T07:36:19Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22369"
+        "number": 21484,
+        "owner": "Dennis Francis",
+        "subject": "browser: label name and range groups on Calc Formulas tab",
+        "submitted": "2026-11-29T01:30:53Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/21484"
       },
       {
-        "number": 22368,
-        "owner": "Andras Timar",
-        "subject": "browser: icons of ours for more images of the engine's icon theme",
-        "submitted": "2026-11-28T07:36:19Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22368"
+        "number": 21385,
+        "owner": "Caolán McNamara",
+        "subject": "move PolyPolygonColorPrimitive2D fill rule into FilledPolyPolygon",
+        "submitted": "2026-11-29T00:05:01Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/21385"
       },
       {
-        "number": 22367,
-        "owner": "Andras Timar",
-        "subject": "browser: show engine bitmaps for icons only when both of our SVGs fail",
-        "submitted": "2026-11-28T07:36:19Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22367"
+        "number": 22515,
+        "owner": "Caolán McNamara",
+        "subject": "qt: pass D-Bus dictionaries without a QVariantMap",
+        "submitted": "2026-11-28T21:48:28Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22515"
       },
       {
-        "number": 22366,
-        "owner": "Andras Timar",
-        "subject": "jsdialog: send the icon theme path of a button image, too",
-        "submitted": "2026-11-28T07:36:19Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22366"
+        "number": 21384,
+        "owner": "Caolán McNamara",
+        "subject": "export nonzero filled polypolygons to PDF with f or B",
+        "submitted": "2026-11-28T21:45:08Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/21384"
       },
       {
-        "number": 22365,
-        "owner": "Andras Timar",
-        "subject": "jsdialog: send the expanded image of a tree view entry as expandedimage",
-        "submitted": "2026-11-28T07:36:19Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22365"
+        "number": 21383,
+        "owner": "Caolán McNamara",
+        "subject": "ofz#586844294 Timeout",
+        "submitted": "2026-11-28T21:12:37Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/21383"
       },
       {
-        "number": 22364,
-        "owner": "Andras Timar",
-        "subject": "icon-themes: remove galaxy, the branding there is the default one",
-        "submitted": "2026-11-28T07:36:19Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22364"
+        "number": 22002,
+        "owner": "Aron Budea",
+        "subject": "cool#16441 chart2: resize internal data once when adding categories",
+        "submitted": "2026-11-26T10:45:17Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22002"
       }
     ]
   },
