@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-29T10:48:34Z",
+  "generated_at": "2026-11-30T12:02:09Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 79,
-      "posts_30d": 142,
+      "active_users_30d": 77,
+      "posts_30d": 144,
       "top_topics_monthly": [
         {
           "posts": 11,
           "title": "Debug build of engine breaks in /libjpeg-turbo/",
           "url": "https://forum.collaboraonline.com/t/debug-build-of-engine-breaks-in-libjpeg-turbo/5247",
-          "views": 56
+          "views": 58
         },
         {
           "posts": 1,
@@ -21,30 +21,30 @@
           "posts": 2,
           "title": "Why are there no settings for this suite?",
           "url": "https://forum.collaboraonline.com/t/why-are-there-no-settings-for-this-suite/5195",
-          "views": 86
+          "views": 89
         },
         {
           "posts": 5,
           "title": "Every file corrupted",
           "url": "https://forum.collaboraonline.com/t/every-file-corrupted/5190",
-          "views": 97
+          "views": 98
         },
         {
-          "posts": 1,
-          "title": "COOL Days 2027 is coming to Berlin! :germany:",
-          "url": "https://forum.collaboraonline.com/t/cool-days-2027-is-coming-to-berlin/5177",
-          "views": 33
+          "posts": 5,
+          "title": "Enabling languages causes 75+ second document loads (pt2)",
+          "url": "https://forum.collaboraonline.com/t/enabling-languages-causes-75-second-document-loads-pt2/5183",
+          "views": 61
         }
       ],
-      "topics_30d": 38,
-      "total_posts": 10606,
-      "total_topics": 2267
+      "topics_30d": 39,
+      "total_posts": 10607,
+      "total_topics": 2268
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-10-30",
-    "to": "2026-11-29"
+    "from": "2026-10-31",
+    "to": "2026-11-30"
   },
   "source": "forum"
 }

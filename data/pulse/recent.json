@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-11-29T10:48:38Z",
+  "generated_at": "2026-11-30T12:02:12Z",
   "metrics": {
     "changes": [
       {
-        "number": 22118,
-        "owner": "Dennis Francis",
-        "subject": "sw: start a joining view's cursor at the document start",
-        "submitted": "2026-11-29T10:39:25Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22118"
+        "number": 22475,
+        "owner": "Rashesh Padia",
+        "subject": "drawinglayer: measure a spelling mark without building its wave",
+        "submitted": "2026-11-30T11:51:18Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22475"
       },
       {
-        "number": 22067,
-        "owner": "Dennis Francis",
-        "subject": "comments: fix a second insert while a new one is pending",
-        "submitted": "2026-11-29T10:39:04Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22067"
-      },
-      {
-        "number": 21484,
-        "owner": "Dennis Francis",
-        "subject": "browser: label name and range groups on Calc Formulas tab",
-        "submitted": "2026-11-29T01:30:53Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/21484"
-      },
-      {
-        "number": 21385,
-        "owner": "Caolán McNamara",
-        "subject": "move PolyPolygonColorPrimitive2D fill rule into FilledPolyPolygon",
-        "submitted": "2026-11-29T00:05:01Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/21385"
-      },
-      {
-        "number": 22515,
-        "owner": "Caolán McNamara",
-        "subject": "qt: pass D-Bus dictionaries without a QVariantMap",
-        "submitted": "2026-11-28T21:48:28Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22515"
-      },
-      {
-        "number": 21384,
-        "owner": "Caolán McNamara",
-        "subject": "export nonzero filled polypolygons to PDF with f or B",
-        "submitted": "2026-11-28T21:45:08Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/21384"
-      },
-      {
-        "number": 21383,
-        "owner": "Caolán McNamara",
-        "subject": "ofz#586844294 Timeout",
-        "submitted": "2026-11-28T21:12:37Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/21383"
-      },
-      {
-        "number": 22002,
+        "number": 22631,
         "owner": "Aron Budea",
-        "subject": "cool#16441 chart2: resize internal data once when adding categories",
-        "submitted": "2026-11-26T10:45:17Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22002"
+        "subject": "xmloff: round annotation position and size on export",
+        "submitted": "2026-11-30T11:51:00Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22631"
+      },
+      {
+        "number": 22630,
+        "owner": "Aron Budea",
+        "subject": "xmloff: round opacity given as a number on import",
+        "submitted": "2026-11-30T11:50:40Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22630"
+      },
+      {
+        "number": 22776,
+        "owner": "Mohit Marathe",
+        "subject": "browser: test a save while the collab connection is down",
+        "submitted": "2026-11-30T11:33:03Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22776"
+      },
+      {
+        "number": 22775,
+        "owner": "Mohit Marathe",
+        "subject": "browser: open the collab connection again after the computer sleeps",
+        "submitted": "2026-11-30T11:33:03Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22775"
+      },
+      {
+        "number": 21388,
+        "owner": "Caolán McNamara",
+        "subject": "svg export: write fill-rule=\"nonzero\" for a nonzero filled path",
+        "submitted": "2026-11-30T11:31:26Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/21388"
+      },
+      {
+        "number": 22743,
+        "owner": "Stephan Bergmann",
+        "subject": "UBSan CppunitTest_vcl_outdev needs salhelper now",
+        "submitted": "2026-11-30T11:28:30Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22743"
+      },
+      {
+        "number": 22744,
+        "owner": "Stephan Bergmann",
+        "subject": "UBSan CppunitTest_framework_toolbarmanager needs cppuhelper",
+        "submitted": "2026-11-30T11:28:11Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22744"
       }
     ]
   },
