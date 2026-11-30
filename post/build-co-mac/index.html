@@ -17,7 +17,7 @@ cd collabora-office
 cd collabora-office
 </code></pre><h2 id=build-the-engine>Build the engine</h2><p>Move into the <code>engine/</code> subdirectory of the monorepo and build the <code>main</code> branch with the following <code>autogen.input</code>.</p><p>If you want a localized (translated) user interface, also clone the translations repository into <code>engine/translations</code> from the top of the clone before building, and replace <code>--without-lang</code> with <code>--with-lang</code> (see the <code>autogen.input</code> below); the engine picks up the <code>.po</code> files from there:</p><pre><code class=language-bash>git clone https://gerrit.collaboraoffice.com/translations engine/translations
 </code></pre><p><code>autogen.input</code>:</p><pre><code># See footnote [0]
-PKG_CONFIG=/opt/homebrew/bin/pkg-config
+PKG_CONFIG=/opt/homebrew/bin/pkgconf
 # See footnote [1]
 GNUMAKE=gmake
 # Distro
