@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-11-30T12:02:12Z",
+  "generated_at": "2026-12-01T19:43:24Z",
   "metrics": {
     "changes": [
       {
-        "number": 22475,
+        "number": 23200,
+        "owner": "Michael Meeks",
+        "subject": "collab policy - don't allow up-load if download is forbidden.",
+        "submitted": "2026-12-01T19:05:06Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23200"
+      },
+      {
+        "number": 23051,
+        "owner": "Justin Luth",
+        "subject": "sw contentcontrol: ensure w:text RT (with optional w:multiLine)",
+        "submitted": "2026-12-01T18:39:44Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23051"
+      },
+      {
+        "number": 23050,
+        "owner": "Justin Luth",
+        "subject": "NFC sw contentcontrol: remove unused m_pTokenAttributes",
+        "submitted": "2026-12-01T18:39:33Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23050"
+      },
+      {
+        "number": 22603,
+        "owner": "Justin Luth",
+        "subject": "sw contentcontrol: preserve w:multiLine for runSdt too",
+        "submitted": "2026-12-01T18:39:23Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22603"
+      },
+      {
+        "number": 22602,
+        "owner": "Justin Luth",
+        "subject": "sw contentcontrol: preserve w:multiLine as bool, not string",
+        "submitted": "2026-12-01T18:39:08Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22602"
+      },
+      {
+        "number": 23184,
         "owner": "Rashesh Padia",
-        "subject": "drawinglayer: measure a spelling mark without building its wave",
-        "submitted": "2026-11-30T11:51:18Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22475"
+        "subject": "wsd: end the link when a remote document unloads for idleness",
+        "submitted": "2026-12-01T18:33:15Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23184"
       },
       {
-        "number": 22631,
-        "owner": "Aron Budea",
-        "subject": "xmloff: round annotation position and size on export",
-        "submitted": "2026-11-30T11:51:00Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22631"
-      },
-      {
-        "number": 22630,
-        "owner": "Aron Budea",
-        "subject": "xmloff: round opacity given as a number on import",
-        "submitted": "2026-11-30T11:50:40Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22630"
-      },
-      {
-        "number": 22776,
-        "owner": "Mohit Marathe",
-        "subject": "browser: test a save while the collab connection is down",
-        "submitted": "2026-11-30T11:33:03Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22776"
-      },
-      {
-        "number": 22775,
-        "owner": "Mohit Marathe",
-        "subject": "browser: open the collab connection again after the computer sleeps",
-        "submitted": "2026-11-30T11:33:03Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22775"
-      },
-      {
-        "number": 21388,
+        "number": 23116,
         "owner": "Caolán McNamara",
-        "subject": "svg export: write fill-rule=\"nonzero\" for a nonzero filled path",
-        "submitted": "2026-11-30T11:31:26Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/21388"
+        "subject": "keep uploaded settings files byte for byte in the apps",
+        "submitted": "2026-12-01T17:27:45Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23116"
       },
       {
-        "number": 22743,
-        "owner": "Stephan Bergmann",
-        "subject": "UBSan CppunitTest_vcl_outdev needs salhelper now",
-        "submitted": "2026-11-30T11:28:30Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22743"
-      },
-      {
-        "number": 22744,
-        "owner": "Stephan Bergmann",
-        "subject": "UBSan CppunitTest_framework_toolbarmanager needs cppuhelper",
-        "submitted": "2026-11-30T11:28:11Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22744"
+        "number": 22598,
+        "owner": "Méven",
+        "subject": "forkit: allocate from one malloc arena in the forkit and the kits",
+        "submitted": "2026-12-01T15:11:19Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22598"
       }
     ]
   },
