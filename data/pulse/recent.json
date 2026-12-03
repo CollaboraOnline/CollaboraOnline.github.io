@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-01T19:43:24Z",
+  "generated_at": "2026-12-03T00:52:08Z",
   "metrics": {
     "changes": [
       {
-        "number": 23200,
-        "owner": "Michael Meeks",
-        "subject": "collab policy - don't allow up-load if download is forbidden.",
-        "submitted": "2026-12-01T19:05:06Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23200"
+        "number": 22989,
+        "owner": "Tibor Nagy",
+        "subject": "online: apply match-case setting in autocomplete",
+        "submitted": "2026-12-03T00:50:19Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22989"
       },
       {
-        "number": 23051,
-        "owner": "Justin Luth",
-        "subject": "sw contentcontrol: ensure w:text RT (with optional w:multiLine)",
-        "submitted": "2026-12-01T18:39:44Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23051"
+        "number": 23196,
+        "owner": "Ashod Nakashian",
+        "subject": "wsd: name the test for a view that is live and not removed",
+        "submitted": "2026-12-02T23:07:40Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23196"
       },
       {
-        "number": 23050,
-        "owner": "Justin Luth",
-        "subject": "NFC sw contentcontrol: remove unused m_pTokenAttributes",
-        "submitted": "2026-12-01T18:39:33Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23050"
+        "number": 23195,
+        "owner": "Ashod Nakashian",
+        "subject": "test: wait for an answer after the stall, not five seconds",
+        "submitted": "2026-12-02T23:07:40Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23195"
       },
       {
-        "number": 22603,
-        "owner": "Justin Luth",
-        "subject": "sw contentcontrol: preserve w:multiLine for runSdt too",
-        "submitted": "2026-12-01T18:39:23Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22603"
+        "number": 23194,
+        "owner": "Ashod Nakashian",
+        "subject": "wsd: choose the error of a failed CheckFileInfo in one place",
+        "submitted": "2026-12-02T23:07:40Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23194"
       },
       {
-        "number": 22602,
-        "owner": "Justin Luth",
-        "subject": "sw contentcontrol: preserve w:multiLine as bool, not string",
-        "submitted": "2026-12-01T18:39:08Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22602"
-      },
-      {
-        "number": 23184,
-        "owner": "Rashesh Padia",
-        "subject": "wsd: end the link when a remote document unloads for idleness",
-        "submitted": "2026-12-01T18:33:15Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23184"
-      },
-      {
-        "number": 23116,
-        "owner": "Caolán McNamara",
-        "subject": "keep uploaded settings files byte for byte in the apps",
-        "submitted": "2026-12-01T17:27:45Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23116"
-      },
-      {
-        "number": 22598,
+        "number": 23208,
         "owner": "Méven",
-        "subject": "forkit: allocate from one malloc arena in the forkit and the kits",
-        "submitted": "2026-12-01T15:11:19Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22598"
+        "subject": "gbuild: precompile the external headers of libwsd and libshared",
+        "submitted": "2026-12-02T22:13:25Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23208"
+      },
+      {
+        "number": 23206,
+        "owner": "Méven",
+        "subject": "gbuild: give a precompiled header the visibility of its library",
+        "submitted": "2026-12-02T22:13:25Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23206"
+      },
+      {
+        "number": 23183,
+        "owner": "Michael Stahl",
+        "subject": "scan-sbom.py: take the severity from the ratings of a VEX statement",
+        "submitted": "2026-12-02T21:49:17Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23183"
+      },
+      {
+        "number": 23182,
+        "owner": "Michael Stahl",
+        "subject": "scan-sbom.py: don't print \"[not,\" as the grype version",
+        "submitted": "2026-12-02T21:49:17Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23182"
       }
     ]
   },
