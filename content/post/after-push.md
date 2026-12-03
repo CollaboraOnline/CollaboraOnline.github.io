@@ -5,7 +5,7 @@ authors = [
 title = "After you push to Gerrit"
 date = "2026-10-12"
 hide_from_home = true
-description = "Reviewers, CI, and how to update your change after your first push"
+description = "Reviewers, CI, answering review comments, and how Gerrit differs from GitHub pull requests"
 type = "post"
 tags = [
     "contribute",
@@ -28,9 +28,28 @@ is merged.
 2. [Wait for CI](#what-ci-does) (about 2 hours), or [read the failure](#when-ci-fails).
 3. [Add a reviewer](#find-your-change-and-add-a-reviewer): the issue's mentor, or Darshan if you
    are not sure.
-4. [Fix review comments](#update-your-change) by amending the same commit and pushing again.
+4. [Fix review comments](#update-your-change) by amending the same commit and pushing again, then
+   [answer each comment](#answer-review-comments).
 
 Pushing several commits? See [Push several commits in a chain](#push-several-commits-in-a-chain).
+
+## Coming from GitHub pull requests
+
+Gerrit reviews commits, not branches. If you know GitHub pull requests, expect these differences:
+
+- One commit is one change. The commit message is the description that reviewers read, so there
+  is no separate pull request text to write.
+- You do not fork the repository. You push to `refs/for/main` on the same repository, and nothing
+  reaches `main` until a reviewer approves the change and it is submitted.
+- To fix review feedback, you amend the commit instead of adding a fix-up commit. Each push is a
+  new patchset of the same change, and the change page keeps every patchset so reviewers can
+  compare them.
+- To bring your change up to date, rebase it and push again. No force push is needed.
+- Several commits pushed together become several changes, shown as a relation chain and reviewed
+  in order.
+- Comments you write in Gerrit are drafts until you press Reply and then Send.
+- Votes replace the "Approve" button: Code-Review from reviewers (from -2 to +2) and Verified from
+  CI. The change can be submitted once it has Code-Review +2 and Verified +1.
 
 ## Find your change and add a reviewer
 
@@ -70,6 +89,25 @@ git push origin HEAD:refs/for/main
   need to wait.
 - If CI failed because `main` was broken and has since been fixed, rebase onto the current `main`
   and push again.
+- You do not need the `git-review` tool. The plain push above, or `./g review` from the top of
+  your clone, does the same job. `./g review` also pushes a chain as
+  [Push several commits in a chain](#push-several-commits-in-a-chain) describes.
+
+## Answer review comments
+
+Reviewers leave comments on lines of your change and in the reply box at the top of the change
+page. After you push the patchset that addresses them:
+
+1. Open the change and find each comment. Unresolved comments are counted at the top of the page.
+2. Answer each one in place. Press **Done** when you made the change the reviewer asked for, or
+   write a short reply when you did something else or have a question. Leave **Resolved** ticked
+   when the point is settled, and clear it when you want the reviewer to look again.
+3. Press **Reply** at the top of the change and then **Send**. Until you do this, your answers
+   are drafts that only you can see.
+
+- Answer the comments after you push the new patchset, so reviewers see your answers next to the
+  code that addresses them.
+- A reviewer who voted -1 often waits until every comment is resolved before looking again.
 
 ## Push several commits in a chain
 
