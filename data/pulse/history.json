@@ -3595,5 +3595,35 @@
   "easyhacks": {
    "total_open": 97
   }
+ },
+ {
+  "date": "2026-12-04",
+  "github": {
+   "issues_opened_30d": 87,
+   "issues_closed_30d": 76,
+   "prs_merged_30d": 2,
+   "commits_30d": 6,
+   "open_issues": 882,
+   "stars": 3412
+  },
+  "gerrit": {
+   "merged_30d": 3953,
+   "open_unreviewed": 269
+  },
+  "forum": {
+   "topics_30d": 43,
+   "posts_30d": 166,
+   "active_users_30d": 82
+  },
+  "weblate": {
+   "languages": 99,
+   "translated_percent": 82.9
+  },
+  "docker": {
+   "pull_count": 126995631
+  },
+  "easyhacks": {
+   "total_open": 97
+  }
  }
 ]

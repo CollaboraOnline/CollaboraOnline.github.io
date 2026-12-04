@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-03T00:52:08Z",
+  "generated_at": "2026-12-04T03:27:04Z",
   "metrics": {
     "changes": [
       {
-        "number": 22989,
+        "number": 23523,
+        "owner": "Karthik Godha",
+        "subject": "Revert \"calc: Don't show the cell handles on a cell being edited\"",
+        "submitted": "2026-12-04T03:18:14Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23523"
+      },
+      {
+        "number": 23164,
+        "owner": "Skyler Grey",
+        "subject": "calc: avoid showing handles over typed text",
+        "submitted": "2026-12-04T03:18:14Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23164"
+      },
+      {
+        "number": 23590,
         "owner": "Tibor Nagy",
-        "subject": "online: apply match-case setting in autocomplete",
-        "submitted": "2026-12-03T00:50:19Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22989"
+        "subject": "CODA-Q: fix Save As starting folder under Flatpak",
+        "submitted": "2026-12-03T23:27:54Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23590"
       },
       {
-        "number": 23196,
-        "owner": "Ashod Nakashian",
-        "subject": "wsd: name the test for a view that is live and not removed",
-        "submitted": "2026-12-02T23:07:40Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23196"
+        "number": 23589,
+        "owner": "Tibor Nagy",
+        "subject": "browser: start Previous/Next Page from the page in view",
+        "submitted": "2026-12-03T23:27:34Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23589"
       },
       {
-        "number": 23195,
-        "owner": "Ashod Nakashian",
-        "subject": "test: wait for an answer after the stall, not five seconds",
-        "submitted": "2026-12-02T23:07:40Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23195"
+        "number": 23535,
+        "owner": "Tibor Nagy",
+        "subject": "sd: resend the selection when switching to editing mode",
+        "submitted": "2026-12-03T23:27:06Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23535"
       },
       {
-        "number": 23194,
-        "owner": "Ashod Nakashian",
-        "subject": "wsd: choose the error of a failed CheckFileInfo in one place",
-        "submitted": "2026-12-02T23:07:40Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23194"
+        "number": 23537,
+        "owner": "Tibor Nagy",
+        "subject": "browser: fix headers after grouping on a right-to-left sheet",
+        "submitted": "2026-12-03T23:26:50Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23537"
       },
       {
-        "number": 23208,
-        "owner": "Méven",
-        "subject": "gbuild: precompile the external headers of libwsd and libshared",
-        "submitted": "2026-12-02T22:13:25Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23208"
+        "number": 23536,
+        "owner": "Tibor Nagy",
+        "subject": "CODA: fix drag-and-drop text pasting",
+        "submitted": "2026-12-03T23:26:33Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23536"
       },
       {
-        "number": 23206,
-        "owner": "Méven",
-        "subject": "gbuild: give a precompiled header the visibility of its library",
-        "submitted": "2026-12-02T22:13:25Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23206"
-      },
-      {
-        "number": 23183,
-        "owner": "Michael Stahl",
-        "subject": "scan-sbom.py: take the severity from the ratings of a VEX statement",
-        "submitted": "2026-12-02T21:49:17Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23183"
-      },
-      {
-        "number": 23182,
-        "owner": "Michael Stahl",
-        "subject": "scan-sbom.py: don't print \"[not,\" as the grype version",
-        "submitted": "2026-12-02T21:49:17Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23182"
+        "number": 23281,
+        "owner": "Stephan Bergmann",
+        "subject": "CODA: Check every app command from the editor frame against the list",
+        "submitted": "2026-12-03T21:05:16Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23281"
       }
     ]
   },

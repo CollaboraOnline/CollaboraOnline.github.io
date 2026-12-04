@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T00:52:01Z",
+  "generated_at": "2026-12-04T03:26:57Z",
   "metrics": {
-    "merged_30d": 3935,
-    "open_active": 298,
-    "open_unreviewed": 234,
+    "merged_30d": 3953,
+    "open_active": 317,
+    "open_unreviewed": 269,
     "top_authors_30d": [
       {
-        "merged": 569,
+        "merged": 565,
         "name": "Caolán McNamara"
       },
       {
@@ -14,11 +14,11 @@
         "name": "Stephan Bergmann"
       },
       {
-        "merged": 320,
+        "merged": 306,
         "name": "Andras Timar"
       },
       {
-        "merged": 237,
+        "merged": 244,
         "name": "Armin Le Grand"
       },
       {
@@ -33,8 +33,8 @@
   ],
   "period": {
     "days": 30,
-    "from": "2026-11-03",
-    "to": "2026-12-03"
+    "from": "2026-11-04",
+    "to": "2026-12-04"
   },
   "source": "gerrit"
 }
