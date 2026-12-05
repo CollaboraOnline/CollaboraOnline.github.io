@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-04T03:27:00Z",
+  "generated_at": "2026-12-05T11:00:35Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 82,
-      "posts_30d": 166,
+      "active_users_30d": 85,
+      "posts_30d": 167,
       "top_topics_monthly": [
         {
           "posts": 11,
           "title": "Debug build of engine breaks in /libjpeg-turbo/",
           "url": "https://forum.collaboraonline.com/t/debug-build-of-engine-breaks-in-libjpeg-turbo/5247",
-          "views": 70
+          "views": 72
         },
         {
-          "posts": 2,
-          "title": "Why are there no settings for this suite?",
-          "url": "https://forum.collaboraonline.com/t/why-are-there-no-settings-for-this-suite/5195",
-          "views": 95
+          "posts": 10,
+          "title": "Shortcuts stop working",
+          "url": "https://forum.collaboraonline.com/t/shortcuts-stop-working/5232",
+          "views": 61
         },
         {
           "posts": 6,
@@ -24,10 +24,10 @@
           "views": 57
         },
         {
-          "posts": 9,
-          "title": "Shortcuts stop working",
-          "url": "https://forum.collaboraonline.com/t/shortcuts-stop-working/5232",
-          "views": 47
+          "posts": 1,
+          "title": "Weblate stats: November 2026",
+          "url": "https://forum.collaboraonline.com/t/weblate-stats-november-2026/5275",
+          "views": 17
         },
         {
           "posts": 6,
@@ -36,15 +36,15 @@
           "views": 41
         }
       ],
-      "topics_30d": 43,
-      "total_posts": 10644,
-      "total_topics": 2280
+      "topics_30d": 44,
+      "total_posts": 10653,
+      "total_topics": 2282
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-04",
-    "to": "2026-12-04"
+    "from": "2026-11-05",
+    "to": "2026-12-05"
   },
   "source": "forum"
 }

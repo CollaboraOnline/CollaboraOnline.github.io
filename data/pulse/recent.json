@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-04T03:27:04Z",
+  "generated_at": "2026-12-05T11:00:38Z",
   "metrics": {
     "changes": [
       {
-        "number": 23523,
-        "owner": "Karthik Godha",
-        "subject": "Revert \"calc: Don't show the cell handles on a cell being edited\"",
-        "submitted": "2026-12-04T03:18:14Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23523"
-      },
-      {
-        "number": 23164,
-        "owner": "Skyler Grey",
-        "subject": "calc: avoid showing handles over typed text",
-        "submitted": "2026-12-04T03:18:14Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23164"
-      },
-      {
-        "number": 23590,
-        "owner": "Tibor Nagy",
-        "subject": "CODA-Q: fix Save As starting folder under Flatpak",
-        "submitted": "2026-12-03T23:27:54Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23590"
-      },
-      {
-        "number": 23589,
-        "owner": "Tibor Nagy",
-        "subject": "browser: start Previous/Next Page from the page in view",
-        "submitted": "2026-12-03T23:27:34Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23589"
-      },
-      {
-        "number": 23535,
-        "owner": "Tibor Nagy",
-        "subject": "sd: resend the selection when switching to editing mode",
-        "submitted": "2026-12-03T23:27:06Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23535"
-      },
-      {
-        "number": 23537,
-        "owner": "Tibor Nagy",
-        "subject": "browser: fix headers after grouping on a right-to-left sheet",
-        "submitted": "2026-12-03T23:26:50Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23537"
-      },
-      {
-        "number": 23536,
-        "owner": "Tibor Nagy",
-        "subject": "CODA: fix drag-and-drop text pasting",
-        "submitted": "2026-12-03T23:26:33Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23536"
-      },
-      {
-        "number": 23281,
+        "number": 24040,
         "owner": "Stephan Bergmann",
-        "subject": "CODA: Check every app command from the editor frame against the list",
-        "submitted": "2026-12-03T21:05:16Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23281"
+        "subject": "Avoid deprecated std::filesystem::path::string and generic_string",
+        "submitted": "2026-12-05T11:00:18Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24040"
+      },
+      {
+        "number": 23295,
+        "owner": "Caolán McNamara",
+        "subject": "leave the input of an upgraded socket to its WebSocketHandler",
+        "submitted": "2026-12-05T10:21:43Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23295"
+      },
+      {
+        "number": 23294,
+        "owner": "Caolán McNamara",
+        "subject": "erase a request body unless the proxy protocol reads it later",
+        "submitted": "2026-12-05T10:20:43Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23294"
+      },
+      {
+        "number": 24041,
+        "owner": "Caolán McNamara",
+        "subject": "update librevenge to 0.0.7",
+        "submitted": "2026-12-05T09:50:13Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24041"
+      },
+      {
+        "number": 23697,
+        "owner": "Caolán McNamara",
+        "subject": "write gallery themes only in the configured user gallery path",
+        "submitted": "2026-12-05T09:36:23Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23697"
+      },
+      {
+        "number": 24027,
+        "owner": "Tor Lillqvist",
+        "subject": "Use LOG_*_ERRNO where only strerror() text was logged",
+        "submitted": "2026-12-05T06:33:36Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24027"
+      },
+      {
+        "number": 23395,
+        "owner": "Noel Grandin",
+        "subject": "fix O(n^2) loading tdf116425-1.xlsx",
+        "submitted": "2026-12-04T19:08:58Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23395"
+      },
+      {
+        "number": 23981,
+        "owner": "Michael Stahl",
+        "subject": "curl: upgrade to release 8.23.0",
+        "submitted": "2026-12-04T18:28:23Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23981"
       }
     ]
   },
