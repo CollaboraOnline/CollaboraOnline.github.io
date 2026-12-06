@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T11:00:32Z",
+  "generated_at": "2026-12-06T10:41:42Z",
   "metrics": {
-    "merged_30d": 4139,
-    "open_active": 350,
-    "open_unreviewed": 293,
+    "merged_30d": 4022,
+    "open_active": 354,
+    "open_unreviewed": 306,
     "top_authors_30d": [
       {
         "merged": 561,
@@ -18,11 +18,11 @@
         "name": "Sahil Gautam"
       },
       {
-        "merged": 308,
+        "merged": 305,
         "name": "Andras Timar"
       },
       {
-        "merged": 251,
+        "merged": 246,
         "name": "Armin Le Grand"
       }
     ]
@@ -33,8 +33,8 @@
   ],
   "period": {
     "days": 30,
-    "from": "2026-11-05",
-    "to": "2026-12-05"
+    "from": "2026-11-06",
+    "to": "2026-12-06"
   },
   "source": "gerrit"
 }

@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-05T11:00:35Z",
+  "generated_at": "2026-12-06T10:41:45Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 85,
-      "posts_30d": 167,
+      "active_users_30d": 83,
+      "posts_30d": 165,
       "top_topics_monthly": [
         {
           "posts": 11,
           "title": "Debug build of engine breaks in /libjpeg-turbo/",
           "url": "https://forum.collaboraonline.com/t/debug-build-of-engine-breaks-in-libjpeg-turbo/5247",
-          "views": 72
+          "views": 73
         },
         {
-          "posts": 10,
+          "posts": 11,
           "title": "Shortcuts stop working",
           "url": "https://forum.collaboraonline.com/t/shortcuts-stop-working/5232",
-          "views": 61
+          "views": 67
         },
         {
           "posts": 6,
           "title": "Cannot view Collabora Office documents with any Chromium Based Browser",
           "url": "https://forum.collaboraonline.com/t/cannot-view-collabora-office-documents-with-any-chromium-based-browser/5249",
-          "views": 57
+          "views": 58
         },
         {
           "posts": 1,
@@ -33,18 +33,18 @@
           "posts": 6,
           "title": "Unable to Open Nextcloud Documents from Collabora Office Desktop (Collab WebSocket Error)",
           "url": "https://forum.collaboraonline.com/t/unable-to-open-nextcloud-documents-from-collabora-office-desktop-collab-websocket-error/5245",
-          "views": 41
+          "views": 42
         }
       ],
-      "topics_30d": 44,
-      "total_posts": 10653,
+      "topics_30d": 41,
+      "total_posts": 10654,
       "total_topics": 2282
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-05",
-    "to": "2026-12-05"
+    "from": "2026-11-06",
+    "to": "2026-12-06"
   },
   "source": "forum"
 }

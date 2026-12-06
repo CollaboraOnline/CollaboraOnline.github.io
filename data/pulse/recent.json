@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-05T11:00:38Z",
+  "generated_at": "2026-12-06T10:41:49Z",
   "metrics": {
     "changes": [
       {
-        "number": 24040,
-        "owner": "Stephan Bergmann",
-        "subject": "Avoid deprecated std::filesystem::path::string and generic_string",
-        "submitted": "2026-12-05T11:00:18Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24040"
-      },
-      {
-        "number": 23295,
+        "number": 24164,
         "owner": "Caolán McNamara",
-        "subject": "leave the input of an upgraded socket to its WebSocketHandler",
-        "submitted": "2026-12-05T10:21:43Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23295"
+        "subject": "cid#567513 Big parameter passed by value",
+        "submitted": "2026-12-06T10:21:57Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24164"
       },
       {
-        "number": 23294,
+        "number": 24166,
+        "owner": "Andras Timar",
+        "subject": "lock the text frame while SwTextFly asks shapes for their area",
+        "submitted": "2026-12-06T06:53:37Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24166"
+      },
+      {
+        "number": 23679,
+        "owner": "Tibor Nagy",
+        "subject": "jsdialog: update snackbar position on window resize",
+        "submitted": "2026-12-05T20:13:39Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23679"
+      },
+      {
+        "number": 23283,
+        "owner": "ivanakoron",
+        "subject": "welcome: replace the images of the Latest Updates dialog",
+        "submitted": "2026-12-05T19:58:09Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23283"
+      },
+      {
+        "number": 24026,
+        "owner": "Mohit Marathe",
+        "subject": "wsd: compile the https check of the WOPI access check only with SSL",
+        "submitted": "2026-12-05T19:57:26Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24026"
+      },
+      {
+        "number": 22617,
         "owner": "Caolán McNamara",
-        "subject": "erase a request body unless the proxy protocol reads it later",
-        "submitted": "2026-12-05T10:20:43Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23294"
+        "subject": "put the WOPI host in the document key in compat mode too",
+        "submitted": "2026-12-05T19:56:45Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22617"
       },
       {
-        "number": 24041,
-        "owner": "Caolán McNamara",
-        "subject": "update librevenge to 0.0.7",
-        "submitted": "2026-12-05T09:50:13Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24041"
+        "number": 24042,
+        "owner": "Kohei Yoshida",
+        "subject": "Fix a use-after-free when a paint shrinks a dynamic array",
+        "submitted": "2026-12-05T19:41:16Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24042"
       },
       {
-        "number": 23697,
-        "owner": "Caolán McNamara",
-        "subject": "write gallery themes only in the configured user gallery path",
-        "submitted": "2026-12-05T09:36:23Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23697"
-      },
-      {
-        "number": 24027,
-        "owner": "Tor Lillqvist",
-        "subject": "Use LOG_*_ERRNO where only strerror() text was logged",
-        "submitted": "2026-12-05T06:33:36Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24027"
-      },
-      {
-        "number": 23395,
+        "number": 24134,
         "owner": "Noel Grandin",
-        "subject": "fix O(n^2) loading tdf116425-1.xlsx",
-        "submitted": "2026-12-04T19:08:58Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23395"
-      },
-      {
-        "number": 23981,
-        "owner": "Michael Stahl",
-        "subject": "curl: upgrade to release 8.23.0",
-        "submitted": "2026-12-04T18:28:23Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23981"
+        "subject": "speed up loading forum-fr-3143.xls",
+        "submitted": "2026-12-05T19:03:43Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24134"
       }
     ]
   },
