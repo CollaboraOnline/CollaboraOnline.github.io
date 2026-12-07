@@ -1,27 +1,48 @@
 {
-  "generated_at": "2026-12-06T10:41:49Z",
+  "generated_at": "2026-12-07T11:53:54Z",
   "metrics": {
     "changes": [
       {
-        "number": 24164,
+        "number": 24201,
+        "owner": "Tor Lillqvist",
+        "subject": "Refuse a window id that does not fit in 32 bits",
+        "submitted": "2026-12-07T11:43:23Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24201"
+      },
+      {
+        "number": 24265,
+        "owner": "Rashesh Padia",
+        "subject": "browser: give back the dragged slide when a drag ends without dragend",
+        "submitted": "2026-12-07T11:41:31Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24265"
+      },
+      {
+        "number": 23525,
+        "owner": "Skyler Grey",
+        "subject": "mobile: prevent conditional format dialog failures",
+        "submitted": "2026-12-07T11:34:21Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23525"
+      },
+      {
+        "number": 24288,
         "owner": "Caolán McNamara",
-        "subject": "cid#567513 Big parameter passed by value",
-        "submitted": "2026-12-06T10:21:57Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24164"
+        "subject": "limit the wrapped stream header to what its length fields hold",
+        "submitted": "2026-12-07T11:28:25Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24288"
       },
       {
-        "number": 24166,
-        "owner": "Andras Timar",
-        "subject": "lock the text frame while SwTextFly asks shapes for their area",
-        "submitted": "2026-12-06T06:53:37Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24166"
+        "number": 24268,
+        "owner": "Balázs Varga",
+        "subject": "vector: svx: select shape text with the mouse in Calc",
+        "submitted": "2026-12-07T11:24:02Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24268"
       },
       {
-        "number": 23679,
-        "owner": "Tibor Nagy",
-        "subject": "jsdialog: update snackbar position on window resize",
-        "submitted": "2026-12-05T20:13:39Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23679"
+        "number": 23358,
+        "owner": "Pedro Silva",
+        "subject": "Introdocs: Show the Writer introduction document in File > New",
+        "submitted": "2026-12-06T19:59:16Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23358"
       },
       {
         "number": 23283,
@@ -31,32 +52,11 @@
         "url": "https://gerrit.collaboraoffice.com/c/online/+/23283"
       },
       {
-        "number": 24026,
-        "owner": "Mohit Marathe",
-        "subject": "wsd: compile the https check of the WOPI access check only with SSL",
-        "submitted": "2026-12-05T19:57:26Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24026"
-      },
-      {
-        "number": 22617,
-        "owner": "Caolán McNamara",
-        "subject": "put the WOPI host in the document key in compat mode too",
-        "submitted": "2026-12-05T19:56:45Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22617"
-      },
-      {
-        "number": 24042,
-        "owner": "Kohei Yoshida",
-        "subject": "Fix a use-after-free when a paint shrinks a dynamic array",
-        "submitted": "2026-12-05T19:41:16Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24042"
-      },
-      {
-        "number": 24134,
-        "owner": "Noel Grandin",
-        "subject": "speed up loading forum-fr-3143.xls",
-        "submitted": "2026-12-05T19:03:43Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24134"
+        "number": 23165,
+        "owner": "Pedro Silva",
+        "subject": "Introdocs: Add Writer introduction document",
+        "submitted": "2026-12-03T08:54:05Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23165"
       }
     ]
   },

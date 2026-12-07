@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-06T10:41:45Z",
+  "generated_at": "2026-12-07T11:53:51Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 83,
-      "posts_30d": 165,
+      "active_users_30d": 86,
+      "posts_30d": 169,
       "top_topics_monthly": [
-        {
-          "posts": 11,
-          "title": "Debug build of engine breaks in /libjpeg-turbo/",
-          "url": "https://forum.collaboraonline.com/t/debug-build-of-engine-breaks-in-libjpeg-turbo/5247",
-          "views": 73
-        },
         {
           "posts": 11,
           "title": "Shortcuts stop working",
           "url": "https://forum.collaboraonline.com/t/shortcuts-stop-working/5232",
-          "views": 67
+          "views": 73
+        },
+        {
+          "posts": 11,
+          "title": "Debug build of engine breaks in /libjpeg-turbo/",
+          "url": "https://forum.collaboraonline.com/t/debug-build-of-engine-breaks-in-libjpeg-turbo/5247",
+          "views": 76
         },
         {
           "posts": 6,
           "title": "Cannot view Collabora Office documents with any Chromium Based Browser",
           "url": "https://forum.collaboraonline.com/t/cannot-view-collabora-office-documents-with-any-chromium-based-browser/5249",
-          "views": 58
+          "views": 59
         },
         {
           "posts": 1,
           "title": "Weblate stats: November 2026",
           "url": "https://forum.collaboraonline.com/t/weblate-stats-november-2026/5275",
-          "views": 17
+          "views": 18
         },
         {
           "posts": 6,
           "title": "Unable to Open Nextcloud Documents from Collabora Office Desktop (Collab WebSocket Error)",
           "url": "https://forum.collaboraonline.com/t/unable-to-open-nextcloud-documents-from-collabora-office-desktop-collab-websocket-error/5245",
-          "views": 42
+          "views": 44
         }
       ],
-      "topics_30d": 41,
-      "total_posts": 10654,
-      "total_topics": 2282
+      "topics_30d": 42,
+      "total_posts": 10661,
+      "total_topics": 2284
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-06",
-    "to": "2026-12-06"
+    "from": "2026-11-07",
+    "to": "2026-12-07"
   },
   "source": "forum"
 }
