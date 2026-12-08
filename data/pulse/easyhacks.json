@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:53:54Z",
+  "generated_at": "2026-12-08T13:33:37Z",
   "metrics": {
     "issues": [
       {
@@ -233,20 +233,6 @@
         "title": "Import slides pane: options and insert button in one line (responsiveness)",
         "updated_at": "2026-10-02",
         "url": "https://github.com/CollaboraOnline/online/issues/16256"
-      },
-      {
-        "assignee": null,
-        "comments": 0,
-        "created_at": "2026-09-28",
-        "labels": [
-          "26.04"
-        ],
-        "mentor": null,
-        "number": 16252,
-        "thumbs_up": 0,
-        "title": "Impress: Wrong icon shown for \"Add Section\" in light mode",
-        "updated_at": "2026-09-28",
-        "url": "https://github.com/CollaboraOnline/online/issues/16252"
       },
       {
         "assignee": null,
@@ -1475,7 +1461,7 @@
         "url": "https://github.com/CollaboraOnline/online/issues/5360"
       }
     ],
-    "total_open": 98
+    "total_open": 97
   },
   "source": "easyhacks"
 }

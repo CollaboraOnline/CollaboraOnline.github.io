@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-07T11:53:51Z",
+  "generated_at": "2026-12-08T13:33:34Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 86,
-      "posts_30d": 169,
+      "active_users_30d": 85,
+      "posts_30d": 180,
       "top_topics_monthly": [
         {
           "posts": 11,
           "title": "Shortcuts stop working",
           "url": "https://forum.collaboraonline.com/t/shortcuts-stop-working/5232",
-          "views": 73
+          "views": 74
         },
         {
           "posts": 11,
@@ -33,18 +33,18 @@
           "posts": 6,
           "title": "Unable to Open Nextcloud Documents from Collabora Office Desktop (Collab WebSocket Error)",
           "url": "https://forum.collaboraonline.com/t/unable-to-open-nextcloud-documents-from-collabora-office-desktop-collab-websocket-error/5245",
-          "views": 44
+          "views": 46
         }
       ],
-      "topics_30d": 42,
-      "total_posts": 10661,
-      "total_topics": 2284
+      "topics_30d": 43,
+      "total_posts": 10672,
+      "total_topics": 2285
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-07",
-    "to": "2026-12-07"
+    "from": "2026-11-08",
+    "to": "2026-12-08"
   },
   "source": "forum"
 }

@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-07T11:53:54Z",
+  "generated_at": "2026-12-08T13:33:38Z",
   "metrics": {
     "changes": [
       {
-        "number": 24201,
-        "owner": "Tor Lillqvist",
-        "subject": "Refuse a window id that does not fit in 32 bits",
-        "submitted": "2026-12-07T11:43:23Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24201"
+        "number": 23579,
+        "owner": "Mike Kaganski",
+        "subject": "sw: put the cursor at a deselected frame's anchor",
+        "submitted": "2026-12-08T13:29:39Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23579"
       },
       {
-        "number": 24265,
+        "number": 24455,
         "owner": "Rashesh Padia",
-        "subject": "browser: give back the dragged slide when a drag ends without dragend",
-        "submitted": "2026-12-07T11:41:31Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24265"
+        "subject": "slideshow: show an animated shape that reaches far outside the slide",
+        "submitted": "2026-12-08T13:21:09Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24455"
       },
       {
-        "number": 23525,
-        "owner": "Skyler Grey",
-        "subject": "mobile: prevent conditional format dialog failures",
-        "submitted": "2026-12-07T11:34:21Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23525"
+        "number": 24522,
+        "owner": "Stephan Bergmann",
+        "subject": "Keep a /cool/ws session through the reload after a /cool/collab upload",
+        "submitted": "2026-12-08T13:16:06Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24522"
       },
       {
-        "number": 24288,
+        "number": 23910,
         "owner": "Caolán McNamara",
-        "subject": "limit the wrapped stream header to what its length fields hold",
-        "submitted": "2026-12-07T11:28:25Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24288"
+        "subject": "check a convert-to format with isPlainExtension",
+        "submitted": "2026-12-08T13:13:52Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23910"
       },
       {
-        "number": 24268,
-        "owner": "Balázs Varga",
-        "subject": "vector: svx: select shape text with the mouse in Calc",
-        "submitted": "2026-12-07T11:24:02Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24268"
-      },
-      {
-        "number": 23358,
+        "number": 24515,
         "owner": "Pedro Silva",
-        "subject": "Introdocs: Show the Writer introduction document in File > New",
-        "submitted": "2026-12-06T19:59:16Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23358"
+        "subject": "Context menu: use the theme icons for 47 more entries",
+        "submitted": "2026-12-08T12:50:16Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24515"
       },
       {
-        "number": 23283,
-        "owner": "ivanakoron",
-        "subject": "welcome: replace the images of the Latest Updates dialog",
-        "submitted": "2026-12-05T19:58:09Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23283"
-      },
-      {
-        "number": 23165,
+        "number": 24514,
         "owner": "Pedro Silva",
-        "subject": "Introdocs: Add Writer introduction document",
-        "submitted": "2026-12-03T08:54:05Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23165"
+        "subject": "Notebookbar: remove the Presenter View and Present to All icons",
+        "submitted": "2026-12-08T12:50:16Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24514"
+      },
+      {
+        "number": 24513,
+        "owner": "Pedro Silva",
+        "subject": "Notebookbar: add an icon variable for the AI Assistant button",
+        "submitted": "2026-12-08T12:50:16Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24513"
+      },
+      {
+        "number": 24512,
+        "owner": "Pedro Silva",
+        "subject": "Notebookbar: add icon variables for AutoCorrect group",
+        "submitted": "2026-12-08T12:50:16Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24512"
       }
     ]
   },
