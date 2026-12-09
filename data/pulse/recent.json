@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-08T13:33:38Z",
+  "generated_at": "2026-12-09T15:15:19Z",
   "metrics": {
     "changes": [
       {
-        "number": 23579,
-        "owner": "Mike Kaganski",
-        "subject": "sw: put the cursor at a deselected frame's anchor",
-        "submitted": "2026-12-08T13:29:39Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23579"
+        "number": 24442,
+        "owner": "Tibor Nagy",
+        "subject": "CODA-W: Open the editor frame's Options dialog in its own window",
+        "submitted": "2026-12-09T15:09:45Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24442"
       },
       {
-        "number": 24455,
-        "owner": "Rashesh Padia",
-        "subject": "slideshow: show an animated shape that reaches far outside the slide",
-        "submitted": "2026-12-08T13:21:09Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24455"
+        "number": 24213,
+        "owner": "Andras Timar",
+        "subject": "cut a long word in a bidi portion that starts the line",
+        "submitted": "2026-12-09T15:07:09Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24213"
       },
       {
-        "number": 24522,
+        "number": 24735,
+        "owner": "Pedro Silva",
+        "subject": "CODA: backstage: show Options and About on the Start page",
+        "submitted": "2026-12-09T14:55:15Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24735"
+      },
+      {
+        "number": 24734,
+        "owner": "Pedro Silva",
+        "subject": "CODA: backstage: show Options and About on the Start page",
+        "submitted": "2026-12-09T14:54:46Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24734"
+      },
+      {
+        "number": 24761,
         "owner": "Stephan Bergmann",
-        "subject": "Keep a /cool/ws session through the reload after a /cool/collab upload",
-        "submitted": "2026-12-08T13:16:06Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24522"
+        "subject": "Drop GrammarCheckingIterator's cached checker in SetServiceList",
+        "submitted": "2026-12-09T14:41:18Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24761"
       },
       {
-        "number": 23910,
-        "owner": "Caolán McNamara",
-        "subject": "check a convert-to format with isPlainExtension",
-        "submitted": "2026-12-08T13:13:52Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23910"
+        "number": 24702,
+        "owner": "ivanakoron",
+        "subject": "welcome: add light and dark pictures to the first slide",
+        "submitted": "2026-12-09T13:59:37Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24702"
       },
       {
-        "number": 24515,
-        "owner": "Pedro Silva",
-        "subject": "Context menu: use the theme icons for 47 more entries",
-        "submitted": "2026-12-08T12:50:16Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24515"
+        "number": 24620,
+        "owner": "Stephan Bergmann",
+        "subject": "Serve the files of extensions with the sandbox of extension frames",
+        "submitted": "2026-12-09T13:54:47Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24620"
       },
       {
-        "number": 24514,
-        "owner": "Pedro Silva",
-        "subject": "Notebookbar: remove the Presenter View and Present to All icons",
-        "submitted": "2026-12-08T12:50:16Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24514"
-      },
-      {
-        "number": 24513,
-        "owner": "Pedro Silva",
-        "subject": "Notebookbar: add an icon variable for the AI Assistant button",
-        "submitted": "2026-12-08T12:50:16Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24513"
-      },
-      {
-        "number": 24512,
-        "owner": "Pedro Silva",
-        "subject": "Notebookbar: add icon variables for AutoCorrect group",
-        "submitted": "2026-12-08T12:50:16Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24512"
+        "number": 24441,
+        "owner": "Tibor Nagy",
+        "subject": "CODA-Q: Open the editor frame's Options dialog in its own window",
+        "submitted": "2026-12-09T13:49:38Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24441"
       }
     ]
   },
