@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-09T15:15:19Z",
+  "generated_at": "2026-12-10T17:06:50Z",
   "metrics": {
     "changes": [
       {
-        "number": 24442,
+        "number": 24647,
+        "owner": "Tor Lillqvist",
+        "subject": "Request no slide thumbnails in the welcome slideshow",
+        "submitted": "2026-12-10T16:34:59Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24647"
+      },
+      {
+        "number": 24646,
+        "owner": "Tor Lillqvist",
+        "subject": "Set up no UI after the first visuals in the welcome slideshow",
+        "submitted": "2026-12-10T16:33:25Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24646"
+      },
+      {
+        "number": 24916,
+        "owner": "Tor Lillqvist",
+        "subject": "Open the Forum and Report an Issue addresses from CODA-M itself",
+        "submitted": "2026-12-10T16:28:50Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24916"
+      },
+      {
+        "number": 24920,
+        "owner": "Caolán McNamara",
+        "subject": "set CSP object-src to 'none'",
+        "submitted": "2026-12-10T16:26:13Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24920"
+      },
+      {
+        "number": 24852,
         "owner": "Tibor Nagy",
         "subject": "CODA-W: Open the editor frame's Options dialog in its own window",
-        "submitted": "2026-12-09T15:09:45Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24442"
+        "submitted": "2026-12-10T16:24:44Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24852"
       },
       {
-        "number": 24213,
-        "owner": "Andras Timar",
-        "subject": "cut a long word in a bidi portion that starts the line",
-        "submitted": "2026-12-09T15:07:09Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24213"
-      },
-      {
-        "number": 24735,
-        "owner": "Pedro Silva",
-        "subject": "CODA: backstage: show Options and About on the Start page",
-        "submitted": "2026-12-09T14:55:15Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24735"
-      },
-      {
-        "number": 24734,
-        "owner": "Pedro Silva",
-        "subject": "CODA: backstage: show Options and About on the Start page",
-        "submitted": "2026-12-09T14:54:46Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24734"
-      },
-      {
-        "number": 24761,
-        "owner": "Stephan Bergmann",
-        "subject": "Drop GrammarCheckingIterator's cached checker in SetServiceList",
-        "submitted": "2026-12-09T14:41:18Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24761"
-      },
-      {
-        "number": 24702,
-        "owner": "ivanakoron",
-        "subject": "welcome: add light and dark pictures to the first slide",
-        "submitted": "2026-12-09T13:59:37Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24702"
-      },
-      {
-        "number": 24620,
-        "owner": "Stephan Bergmann",
-        "subject": "Serve the files of extensions with the sandbox of extension frames",
-        "submitted": "2026-12-09T13:54:47Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24620"
-      },
-      {
-        "number": 24441,
+        "number": 24851,
         "owner": "Tibor Nagy",
         "subject": "CODA-Q: Open the editor frame's Options dialog in its own window",
-        "submitted": "2026-12-09T13:49:38Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24441"
+        "submitted": "2026-12-10T16:24:44Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24851"
+      },
+      {
+        "number": 24850,
+        "owner": "Tibor Nagy",
+        "subject": "CODA: Add the OPENSETTINGS command for the editor frame",
+        "submitted": "2026-12-10T16:24:44Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24850"
+      },
+      {
+        "number": 24841,
+        "owner": "Manish Bera",
+        "subject": "make Alt work as soon as the notebookbar is shown",
+        "submitted": "2026-12-10T16:19:19Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24841"
       }
     ]
   },

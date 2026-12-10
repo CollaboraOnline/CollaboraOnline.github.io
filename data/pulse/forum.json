@@ -1,50 +1,50 @@
 {
-  "generated_at": "2026-12-09T15:15:15Z",
+  "generated_at": "2026-12-10T17:06:45Z",
   "metrics": {
     "cool_forum": {
       "active_users_30d": 84,
-      "posts_30d": 181,
+      "posts_30d": 189,
       "top_topics_monthly": [
-        {
-          "posts": 11,
-          "title": "Shortcuts stop working",
-          "url": "https://forum.collaboraonline.com/t/shortcuts-stop-working/5232",
-          "views": 77
-        },
         {
           "posts": 11,
           "title": "Debug build of engine breaks in /libjpeg-turbo/",
           "url": "https://forum.collaboraonline.com/t/debug-build-of-engine-breaks-in-libjpeg-turbo/5247",
-          "views": 84
+          "views": 87
+        },
+        {
+          "posts": 11,
+          "title": "Shortcuts stop working",
+          "url": "https://forum.collaboraonline.com/t/shortcuts-stop-working/5232",
+          "views": 78
         },
         {
           "posts": 6,
           "title": "Cannot view Collabora Office documents with any Chromium Based Browser",
           "url": "https://forum.collaboraonline.com/t/cannot-view-collabora-office-documents-with-any-chromium-based-browser/5249",
-          "views": 66
-        },
-        {
-          "posts": 6,
-          "title": "Unable to Open Nextcloud Documents from Collabora Office Desktop (Collab WebSocket Error)",
-          "url": "https://forum.collaboraonline.com/t/unable-to-open-nextcloud-documents-from-collabora-office-desktop-collab-websocket-error/5245",
-          "views": 46
+          "views": 68
         },
         {
           "posts": 1,
           "title": "Weblate stats: November 2026",
           "url": "https://forum.collaboraonline.com/t/weblate-stats-november-2026/5275",
           "views": 20
+        },
+        {
+          "posts": 6,
+          "title": "Unable to Open Nextcloud Documents from Collabora Office Desktop (Collab WebSocket Error)",
+          "url": "https://forum.collaboraonline.com/t/unable-to-open-nextcloud-documents-from-collabora-office-desktop-collab-websocket-error/5245",
+          "views": 48
         }
       ],
-      "topics_30d": 45,
-      "total_posts": 10674,
-      "total_topics": 2287
+      "topics_30d": 47,
+      "total_posts": 10685,
+      "total_topics": 2289
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-09",
-    "to": "2026-12-09"
+    "from": "2026-11-10",
+    "to": "2026-12-10"
   },
   "source": "forum"
 }
