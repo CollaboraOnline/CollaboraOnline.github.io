@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-10T17:06:50Z",
+  "generated_at": "2026-12-11T18:31:41Z",
   "metrics": {
     "changes": [
       {
-        "number": 24647,
-        "owner": "Tor Lillqvist",
-        "subject": "Request no slide thumbnails in the welcome slideshow",
-        "submitted": "2026-12-10T16:34:59Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24647"
+        "number": 25021,
+        "owner": "Nick",
+        "subject": "Notebookbar: style listboxes like comboboxes",
+        "submitted": "2026-12-11T16:38:34Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25021"
       },
       {
-        "number": 24646,
-        "owner": "Tor Lillqvist",
-        "subject": "Set up no UI after the first visuals in the welcome slideshow",
-        "submitted": "2026-12-10T16:33:25Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24646"
+        "number": 25081,
+        "owner": "Tibor Nagy",
+        "subject": "svx: fix splitting table cells",
+        "submitted": "2026-12-11T16:28:03Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25081"
       },
       {
-        "number": 24916,
-        "owner": "Tor Lillqvist",
-        "subject": "Open the Forum and Report an Issue addresses from CODA-M itself",
-        "submitted": "2026-12-10T16:28:50Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24916"
+        "number": 24343,
+        "owner": "Skyler Grey",
+        "subject": "mocha: use .d.ts for initialization",
+        "submitted": "2026-12-11T16:25:49Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24343"
       },
       {
-        "number": 24920,
+        "number": 22917,
+        "owner": "Samuel Mehrbrodt",
+        "subject": "Make the media player fill its frame in Impress",
+        "submitted": "2026-12-11T16:16:34Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22917"
+      },
+      {
+        "number": 25070,
         "owner": "Caolán McNamara",
-        "subject": "set CSP object-src to 'none'",
-        "submitted": "2026-12-10T16:26:13Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24920"
+        "subject": "crashtesting: keep chart style text body properties on export",
+        "submitted": "2026-12-11T16:16:27Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25070"
       },
       {
-        "number": 24852,
-        "owner": "Tibor Nagy",
-        "subject": "CODA-W: Open the editor frame's Options dialog in its own window",
-        "submitted": "2026-12-10T16:24:44Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24852"
+        "number": 24315,
+        "owner": "Banobe Pascal",
+        "subject": "cui: show the Add Image button on the Image tab in online",
+        "submitted": "2026-12-11T16:07:40Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24315"
       },
       {
-        "number": 24851,
-        "owner": "Tibor Nagy",
-        "subject": "CODA-Q: Open the editor frame's Options dialog in its own window",
-        "submitted": "2026-12-10T16:24:44Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24851"
+        "number": 25096,
+        "owner": "Caolán McNamara",
+        "subject": "coverity: scan package too",
+        "submitted": "2026-12-11T15:52:40Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25096"
       },
       {
-        "number": 24850,
-        "owner": "Tibor Nagy",
-        "subject": "CODA: Add the OPENSETTINGS command for the editor frame",
-        "submitted": "2026-12-10T16:24:44Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24850"
-      },
-      {
-        "number": 24841,
-        "owner": "Manish Bera",
-        "subject": "make Alt work as soon as the notebookbar is shown",
-        "submitted": "2026-12-10T16:19:19Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24841"
+        "number": 24448,
+        "owner": "Pranam Lashkari",
+        "subject": "sd: hash a slide from its content and not from its ODF",
+        "submitted": "2026-12-08T13:37:51Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24448"
       }
     ]
   },
