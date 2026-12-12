@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-11T18:31:40Z",
+  "generated_at": "2026-12-12T17:09:47Z",
   "metrics": {
     "issues": [
+      {
+        "assignee": null,
+        "comments": 1,
+        "created_at": "2026-08-28",
+        "labels": [
+          "TypeScript",
+          "26.04"
+        ],
+        "mentor": "@Darshan-upadhyay1110",
+        "number": 16139,
+        "thumbs_up": 0,
+        "title": "Replace deprecated numeric event.keyCode comparisons with event.key",
+        "updated_at": "2026-12-12",
+        "url": "https://github.com/CollaboraOnline/online/issues/16139"
+      },
       {
         "assignee": null,
         "comments": 0,
@@ -503,21 +518,6 @@
         "title": "Finish the migration to logical CSS properties in jsdialogs.css",
         "updated_at": "2026-08-28",
         "url": "https://github.com/CollaboraOnline/online/issues/16141"
-      },
-      {
-        "assignee": null,
-        "comments": 0,
-        "created_at": "2026-08-28",
-        "labels": [
-          "TypeScript",
-          "26.04"
-        ],
-        "mentor": "@Darshan-upadhyay1110",
-        "number": 16139,
-        "thumbs_up": 0,
-        "title": "Replace deprecated numeric event.keyCode comparisons with event.key",
-        "updated_at": "2026-08-28",
-        "url": "https://github.com/CollaboraOnline/online/issues/16139"
       },
       {
         "assignee": null,

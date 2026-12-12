@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T18:31:37Z",
+  "generated_at": "2026-12-12T17:09:44Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 85,
-      "posts_30d": 191,
+      "active_users_30d": 89,
+      "posts_30d": 200,
       "top_topics_monthly": [
         {
           "posts": 11,
@@ -15,36 +15,36 @@
           "posts": 11,
           "title": "Shortcuts stop working",
           "url": "https://forum.collaboraonline.com/t/shortcuts-stop-working/5232",
-          "views": 78
+          "views": 79
         },
         {
           "posts": 6,
           "title": "Cannot view Collabora Office documents with any Chromium Based Browser",
           "url": "https://forum.collaboraonline.com/t/cannot-view-collabora-office-documents-with-any-chromium-based-browser/5249",
-          "views": 70
+          "views": 72
+        },
+        {
+          "posts": 5,
+          "title": "Cannot open the android app for past",
+          "url": "https://forum.collaboraonline.com/t/cannot-open-the-android-app-for-past/5227",
+          "views": 58
         },
         {
           "posts": 6,
           "title": "Unable to Open Nextcloud Documents from Collabora Office Desktop (Collab WebSocket Error)",
           "url": "https://forum.collaboraonline.com/t/unable-to-open-nextcloud-documents-from-collabora-office-desktop-collab-websocket-error/5245",
-          "views": 49
-        },
-        {
-          "posts": 1,
-          "title": "Weblate stats: November 2026",
-          "url": "https://forum.collaboraonline.com/t/weblate-stats-november-2026/5275",
-          "views": 20
+          "views": 52
         }
       ],
-      "topics_30d": 48,
-      "total_posts": 10692,
-      "total_topics": 2292
+      "topics_30d": 50,
+      "total_posts": 10705,
+      "total_topics": 2295
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-11",
-    "to": "2026-12-11"
+    "from": "2026-11-12",
+    "to": "2026-12-12"
   },
   "source": "forum"
 }

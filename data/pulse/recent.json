@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-11T18:31:41Z",
+  "generated_at": "2026-12-12T17:09:47Z",
   "metrics": {
     "changes": [
       {
-        "number": 25021,
-        "owner": "Nick",
-        "subject": "Notebookbar: style listboxes like comboboxes",
-        "submitted": "2026-12-11T16:38:34Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25021"
+        "number": 24845,
+        "owner": "Darshan-Upadhyay",
+        "subject": "engine: remove the Gitpod configuration",
+        "submitted": "2026-12-12T13:29:17Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24845"
       },
       {
-        "number": 25081,
-        "owner": "Tibor Nagy",
-        "subject": "svx: fix splitting table cells",
-        "submitted": "2026-12-11T16:28:03Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25081"
+        "number": 24844,
+        "owner": "Darshan-Upadhyay",
+        "subject": "devcontainer: add a container with the engine prebuilt",
+        "submitted": "2026-12-12T13:29:17Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24844"
       },
       {
-        "number": 24343,
-        "owner": "Skyler Grey",
-        "subject": "mocha: use .d.ts for initialization",
-        "submitted": "2026-12-11T16:25:49Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24343"
-      },
-      {
-        "number": 22917,
-        "owner": "Samuel Mehrbrodt",
-        "subject": "Make the media player fill its frame in Impress",
-        "submitted": "2026-12-11T16:16:34Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/22917"
-      },
-      {
-        "number": 25070,
+        "number": 24924,
         "owner": "Caolán McNamara",
-        "subject": "crashtesting: keep chart style text body properties on export",
-        "submitted": "2026-12-11T16:16:27Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25070"
+        "subject": "serve the l10n JSON files as application/json",
+        "submitted": "2026-12-12T13:27:19Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24924"
       },
       {
-        "number": 24315,
-        "owner": "Banobe Pascal",
-        "subject": "cui: show the Add Image button on the Image tab in online",
-        "submitted": "2026-12-11T16:07:40Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24315"
+        "number": 25006,
+        "owner": "Karthik Godha",
+        "subject": "svx: show a PDF document on white paper in dark mode",
+        "submitted": "2026-12-12T11:30:33Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25006"
       },
       {
-        "number": 25096,
-        "owner": "Caolán McNamara",
-        "subject": "coverity: scan package too",
-        "submitted": "2026-12-11T15:52:40Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25096"
+        "number": 25005,
+        "owner": "Karthik Godha",
+        "subject": "sd: read a tile pixel at the right row and column in the test helper",
+        "submitted": "2026-12-12T11:30:33Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25005"
       },
       {
-        "number": 24448,
-        "owner": "Pranam Lashkari",
-        "subject": "sd: hash a slide from its content and not from its ODF",
-        "submitted": "2026-12-08T13:37:51Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24448"
+        "number": 25004,
+        "owner": "Karthik Godha",
+        "subject": "vcl: Premultiply the pdfium page bitmap",
+        "submitted": "2026-12-12T11:30:33Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25004"
+      },
+      {
+        "number": 25097,
+        "owner": "Ashod Nakashian",
+        "subject": "net: send no websocket frame after the close frame",
+        "submitted": "2026-12-11T21:48:01Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25097"
+      },
+      {
+        "number": 23689,
+        "owner": "Emanuel Schorsch",
+        "subject": "tdf#163182 sw: Guard cursor access for hidden object anchors",
+        "submitted": "2026-12-08T14:13:26Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23689"
       }
     ]
   },
