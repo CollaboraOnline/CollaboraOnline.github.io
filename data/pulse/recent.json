@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-12T17:09:47Z",
+  "generated_at": "2026-12-13T16:25:07Z",
   "metrics": {
     "changes": [
       {
-        "number": 24845,
-        "owner": "Darshan-Upadhyay",
-        "subject": "engine: remove the Gitpod configuration",
-        "submitted": "2026-12-12T13:29:17Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24845"
-      },
-      {
-        "number": 24844,
-        "owner": "Darshan-Upadhyay",
-        "subject": "devcontainer: add a container with the engine prebuilt",
-        "submitted": "2026-12-12T13:29:17Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24844"
-      },
-      {
-        "number": 24924,
+        "number": 24745,
         "owner": "Caolán McNamara",
-        "subject": "serve the l10n JSON files as application/json",
-        "submitted": "2026-12-12T13:27:19Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24924"
+        "subject": "wsd: reuse the rename's url cleanup for the Save As offer to others",
+        "submitted": "2026-12-13T12:38:15Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24745"
       },
       {
-        "number": 25006,
-        "owner": "Karthik Godha",
-        "subject": "svx: show a PDF document on white paper in dark mode",
-        "submitted": "2026-12-12T11:30:33Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25006"
+        "number": 24742,
+        "owner": "Caolán McNamara",
+        "subject": "wsd: reuse the rename's url cleanup for the Save As offer to others",
+        "submitted": "2026-12-13T12:37:59Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24742"
       },
       {
-        "number": 25005,
-        "owner": "Karthik Godha",
-        "subject": "sd: read a tile pixel at the right row and column in the test helper",
-        "submitted": "2026-12-12T11:30:33Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25005"
+        "number": 24744,
+        "owner": "Caolán McNamara",
+        "subject": "wsd: reuse the rename's url cleanup for the Save As offer to others",
+        "submitted": "2026-12-13T12:15:44Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24744"
       },
       {
-        "number": 25004,
-        "owner": "Karthik Godha",
-        "subject": "vcl: Premultiply the pdfium page bitmap",
-        "submitted": "2026-12-12T11:30:33Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25004"
+        "number": 25247,
+        "owner": "Caolán McNamara",
+        "subject": "coverity: scan i18npool, hwpfilter, xmlscript, binaryurp, remotebridges and io too",
+        "submitted": "2026-12-13T11:38:45Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25247"
       },
       {
-        "number": 25097,
+        "number": 25243,
+        "owner": "Caolán McNamara",
+        "subject": "coverity model: http::InputFile takes ownership of its descriptor",
+        "submitted": "2026-12-13T11:02:17Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25243"
+      },
+      {
+        "number": 24075,
         "owner": "Ashod Nakashian",
-        "subject": "net: send no websocket frame after the close frame",
-        "submitted": "2026-12-11T21:48:01Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25097"
+        "subject": "treat a file whose real path does not resolve as not found in the jail",
+        "submitted": "2026-12-13T06:43:49Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24075"
       },
       {
-        "number": 23689,
-        "owner": "Emanuel Schorsch",
-        "subject": "tdf#163182 sw: Guard cursor access for hidden object anchors",
-        "submitted": "2026-12-08T14:13:26Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23689"
+        "number": 24074,
+        "owner": "Ashod Nakashian",
+        "subject": "find the files the kit names the same way with or without a chroot",
+        "submitted": "2026-12-13T06:43:49Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24074"
+      },
+      {
+        "number": 24423,
+        "owner": "Aron Budea",
+        "subject": "o3tl: clamp negative values in saturating_cast to unsigned",
+        "submitted": "2026-12-08T15:02:11Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24423"
       }
     ]
   },
