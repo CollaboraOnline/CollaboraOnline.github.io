@@ -35,6 +35,9 @@ code pointers helping you to locate the area to hack on easily.
 
 * First, you need to do a build of Collabora Online though, visit
 the [How to build CODE]({{< relref "build-code" >}} "How to build CODE") page.
+For an Easy Hack in the browser or the server, the
+[one-click dev container]({{< relref "build-code#build-code-dev-container" >}} "One-click setup (dev container)")
+is the quickest start, because the engine comes already built.
 
 * Then grab one of the GitHub issues tagged as Easy Hack, and send your first pull request to resolve it.
 * Pushed your change? [Here is what happens next]({{< relref "after-push" >}} "After you push to Gerrit"): review and CI.
