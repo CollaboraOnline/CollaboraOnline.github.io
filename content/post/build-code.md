@@ -30,6 +30,41 @@ Build **C**ollabora **O**nline **D**evelopment **E**dition. Choose your operatin
 
 {{< build-dropdown >}}<br>
 
+<section id="build-code-dev-container" class="build-code-content">
+
+## One-click setup (dev container) {#build-code-dev-container}
+
+The quickest way to start on the browser user interface or the server. The container comes with the engine already built, so you only build online: the first build takes a few minutes instead of hours, and you install nothing on your own machine except Docker or a web browser.
+
+**In the browser, with GitHub Codespaces:**
+
+1. Sign in to GitHub and click the **Open in GitHub Codespaces** button at the top of the [`online.mirror` README](https://github.com/CollaboraOnline/online.mirror). You can also click **Code**, then the **Codespaces** tab, then **Create codespace on main**.
+2. Wait for the editor to open. The first time, the setup builds online before the terminal appears, which takes several minutes.
+3. In the terminal, run `make run` and wait for "Ready to accept connections on port 9980". It prints a document picker link such as `https://localhost:9980/browser/<hash>/documents.html`.
+4. Open the **Ports** tab, find port 9980 and click the globe icon. Add the path from step 3, `/browser/<hash>/documents.html`, to the end of the address that opens, then pick a document.
+
+Keep port 9980 private, which is the default. Only you can open it, after signing in to GitHub. In a codespace the browser code is bundled into one file, so stack traces in the browser console point into `bundle.js`.
+
+The free GitHub plan covers about 30 hours a month on the 4-core machine this container asks for. Stop the codespace when you take a break, and delete it when you are done.
+
+**On your own machine:** with VS Code and the Dev Containers extension, open your clone and choose **Reopen in Container**. With Docker alone, run this from the top of your clone, then open the link it prints:
+
+```bash
+docker run -it --rm --security-opt seccomp=unconfined -p 9980:9980 \
+    -v "$PWD:/workspace" -w /workspace -u vscode ghcr.io/collaboraonline/online-dev:latest \
+    bash -c '.devcontainer/post-create.sh && make run'
+```
+
+**Change something and see it.** Edit a file under `browser/` or `wsd/`, stop the server with Ctrl+C and run `make run` again. It rebuilds only what changed, usually in about a minute. Reload the document in the browser.
+
+**Send it for review.** Run `.devcontainer/gerrit-setup.sh` once per container. It sets up an SSH key and a git remote called `gerrit`. Then `git commit -a` and `git push gerrit HEAD:refs/for/main`. See [After you push to Gerrit]({{< relref "after-push.md" >}}) for what happens next.
+
+**What it does not cover.** The engine is prebuilt, so changes under `engine/` are not used. To work on the engine, follow the instructions for your operating system below. More detail is in [`.devcontainer/README.md`](https://github.com/CollaboraOnline/online.mirror/blob/main/.devcontainer/README.md).
+
+</section>
+
+---
+
 <section id="build-code-clone-script" class="build-code-content">
 
 ## Auto-setup script (Linux/macOS) {#build-code-clone-script}
