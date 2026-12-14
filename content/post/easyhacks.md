@@ -39,7 +39,7 @@ For an Easy Hack in the browser or the server, the
 [one-click dev container]({{< relref "build-code#build-code-dev-container" >}} "One-click setup (dev container)")
 is the quickest start, because the engine comes already built.
 
-* Then grab one of the GitHub issues tagged as Easy Hack, and send your first pull request to resolve it.
+* Then grab one of the GitHub issues tagged as Easy Hack, and send your first patch to Gerrit to resolve it.
 * Pushed your change? [Here is what happens next]({{< relref "after-push" >}} "After you push to Gerrit"): review and CI.
 * Don't forget to join one of our [official communication channels]({{< relref "communicate" >}} "official communication channels"), full of friendly fellow-developers, to say hi and ask your questions if any. And if you end up on an issue without a mentor, or feel completely stuck at some point, fear not, and contact our community mentor, [Pedro Silva]({{< relref "/authors/pedro-silva" >}} "Pedro Silva").
 
