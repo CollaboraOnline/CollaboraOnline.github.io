@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-13T16:25:07Z",
+  "generated_at": "2026-12-14T17:50:47Z",
   "metrics": {
     "changes": [
       {
-        "number": 24745,
+        "number": 25076,
         "owner": "Caolán McNamara",
-        "subject": "wsd: reuse the rename's url cleanup for the Save As offer to others",
-        "submitted": "2026-12-13T12:38:15Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24745"
+        "subject": "wsd: add a session through one function, with or without a join check",
+        "submitted": "2026-12-14T17:25:28Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25076"
       },
       {
-        "number": 24742,
+        "number": 25075,
         "owner": "Caolán McNamara",
-        "subject": "wsd: reuse the rename's url cleanup for the Save As offer to others",
-        "submitted": "2026-12-13T12:37:59Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24742"
+        "subject": "wsd: anonymize an OAuth code of a logged URL as well",
+        "submitted": "2026-12-14T17:25:28Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25075"
       },
       {
-        "number": 24744,
+        "number": 25074,
         "owner": "Caolán McNamara",
-        "subject": "wsd: reuse the rename's url cleanup for the Save As offer to others",
-        "submitted": "2026-12-13T12:15:44Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24744"
+        "subject": "net: don't time a websocket's pong while its input is paused",
+        "submitted": "2026-12-14T17:25:28Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25074"
       },
       {
-        "number": 25247,
-        "owner": "Caolán McNamara",
-        "subject": "coverity: scan i18npool, hwpfilter, xmlscript, binaryurp, remotebridges and io too",
-        "submitted": "2026-12-13T11:38:45Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25247"
+        "number": 25446,
+        "owner": "Pedro Silva",
+        "subject": "welcome: give each slide of the slideshow a background video",
+        "submitted": "2026-12-14T17:11:43Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25446"
       },
       {
-        "number": 25243,
-        "owner": "Caolán McNamara",
-        "subject": "coverity model: http::InputFile takes ownership of its descriptor",
-        "submitted": "2026-12-13T11:02:17Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25243"
+        "number": 25388,
+        "owner": "Méven",
+        "subject": "browser: show the product name in the backstage header",
+        "submitted": "2026-12-14T17:08:47Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25388"
       },
       {
-        "number": 24075,
-        "owner": "Ashod Nakashian",
-        "subject": "treat a file whose real path does not resolve as not found in the jail",
-        "submitted": "2026-12-13T06:43:49Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24075"
+        "number": 25387,
+        "owner": "Méven",
+        "subject": "browser: keep the configured product name in the CODE theme",
+        "submitted": "2026-12-14T17:08:47Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25387"
       },
       {
-        "number": 24074,
-        "owner": "Ashod Nakashian",
-        "subject": "find the files the kit names the same way with or without a chroot",
-        "submitted": "2026-12-13T06:43:49Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24074"
+        "number": 25400,
+        "owner": "Tor Lillqvist",
+        "subject": "Give the focus back to the document when the navigator closes",
+        "submitted": "2026-12-14T17:01:46Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25400"
       },
       {
-        "number": 24423,
-        "owner": "Aron Budea",
-        "subject": "o3tl: clamp negative values in saturating_cast to unsigned",
-        "submitted": "2026-12-08T15:02:11Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24423"
+        "number": 24536,
+        "owner": "Sarper Akdemir",
+        "subject": "fix(app:linux): keep Qt events running while the server stops",
+        "submitted": "2026-12-08T12:10:58Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24536"
       }
     ]
   },

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T16:25:05Z",
+  "generated_at": "2026-12-14T17:50:45Z",
   "metrics": {
     "components": 70,
     "languages": 101,
     "total_strings": 1743211,
-    "translated_percent": 82.0
+    "translated_percent": 82.1
   },
   "source": "weblate"
 }
