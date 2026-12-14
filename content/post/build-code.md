@@ -34,12 +34,12 @@ Build **C**ollabora **O**nline **D**evelopment **E**dition. Choose your operatin
 
 ## One-click setup (dev container) {#build-code-dev-container}
 
-The quickest way to start on the browser user interface or the server. The container comes with the engine already built, so you only build online: the first build takes a few minutes instead of hours, and you install nothing on your own machine except Docker or a web browser.
+The quickest way to start on the browser user interface or the server. The container comes with the engine already built, so you only build online: the first build takes about 20 minutes instead of hours, and you install nothing on your own machine except Docker or a web browser.
 
 **In the browser, with GitHub Codespaces:**
 
 1. Sign in to GitHub and click the **Open in GitHub Codespaces** button at the top of the [`online.mirror` README](https://github.com/CollaboraOnline/online.mirror). You can also click **Code**, then the **Codespaces** tab, then **Create codespace on main**.
-2. Wait for the editor to open. The first time, the setup builds online before the terminal appears, which takes several minutes.
+2. Wait for the editor to open. The first time, the setup builds online before the terminal appears, which takes about 20 minutes.
 3. In the terminal, run `make run` and wait for "Ready to accept connections on port 9980". It prints a document picker link such as `https://localhost:9980/browser/<hash>/documents.html`.
 4. Open the **Ports** tab, find port 9980 and click the globe icon. Add the path from step 3, `/browser/<hash>/documents.html`, to the end of the address that opens, then pick a document.
 
@@ -55,7 +55,7 @@ docker run -it --rm --security-opt seccomp=unconfined -p 9980:9980 \
     bash -c '.devcontainer/post-create.sh && make run'
 ```
 
-**Change something and see it.** Edit a file under `browser/` or `wsd/`, stop the server with Ctrl+C and run `make run` again. It rebuilds only what changed, usually in about a minute. Reload the document in the browser.
+**Change something and see it.** Edit a file under `browser/` or `wsd/`, stop the server with Ctrl+C and run `make run` again. It rebuilds only what changed, usually in about a minute. Reload the document in the browser. The build also checks the CSS with stylelint, so a mistake such as a duplicate selector stops it with "Stylelint failed"; the lines above that message name the file and line.
 
 **Send it for review.** Run `.devcontainer/gerrit-setup.sh` once per container. It sets up an SSH key and a git remote called `gerrit`. Then `git commit -a` and `git push gerrit HEAD:refs/for/main`. See [After you push to Gerrit]({{< relref "after-push.md" >}}) for what happens next.
 
