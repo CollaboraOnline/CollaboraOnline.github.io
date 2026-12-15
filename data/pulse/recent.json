@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-14T17:50:47Z",
+  "generated_at": "2026-12-15T21:58:27Z",
   "metrics": {
     "changes": [
       {
-        "number": 25076,
+        "number": 25616,
+        "owner": "Stephan Bergmann",
+        "subject": "Make the callout \"Position and Size\" dialog modal again",
+        "submitted": "2026-12-15T21:38:40Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25616"
+      },
+      {
+        "number": 25625,
+        "owner": "Balázs Varga",
+        "subject": "test: don't expect the editor's view to go first when a document ends",
+        "submitted": "2026-12-15T20:08:23Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25625"
+      },
+      {
+        "number": 25624,
+        "owner": "Balázs Varga",
+        "subject": "browser: show the sign-in page above dialogs that are open",
+        "submitted": "2026-12-15T20:05:37Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25624"
+      },
+      {
+        "number": 25623,
+        "owner": "Balázs Varga",
+        "subject": "wsd: upload a refused document after the user signs in again",
+        "submitted": "2026-12-15T20:05:37Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25623"
+      },
+      {
+        "number": 25571,
         "owner": "Caolán McNamara",
-        "subject": "wsd: add a session through one function, with or without a join check",
-        "submitted": "2026-12-14T17:25:28Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25076"
+        "subject": "browser: show the sign-in page over a loaded document",
+        "submitted": "2026-12-15T20:05:37Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25571"
       },
       {
-        "number": 25075,
+        "number": 25570,
         "owner": "Caolán McNamara",
-        "subject": "wsd: anonymize an OAuth code of a logged URL as well",
-        "submitted": "2026-12-14T17:25:28Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25075"
+        "subject": "wsd: ask for a new sign-in when the file plugin refuses an upload",
+        "submitted": "2026-12-15T20:05:37Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25570"
       },
       {
-        "number": 25074,
+        "number": 25561,
         "owner": "Caolán McNamara",
-        "subject": "net: don't time a websocket's pong while its input is paused",
-        "submitted": "2026-12-14T17:25:28Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25074"
+        "subject": "take events only inside one document in SvXMLLegacyToFastDocHandler",
+        "submitted": "2026-12-15T19:30:04Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25561"
       },
       {
-        "number": 25446,
-        "owner": "Pedro Silva",
-        "subject": "welcome: give each slide of the slideshow a background video",
-        "submitted": "2026-12-14T17:11:43Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25446"
-      },
-      {
-        "number": 25388,
-        "owner": "Méven",
-        "subject": "browser: show the product name in the backstage header",
-        "submitted": "2026-12-14T17:08:47Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25388"
-      },
-      {
-        "number": 25387,
-        "owner": "Méven",
-        "subject": "browser: keep the configured product name in the CODE theme",
-        "submitted": "2026-12-14T17:08:47Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25387"
-      },
-      {
-        "number": 25400,
-        "owner": "Tor Lillqvist",
-        "subject": "Give the focus back to the document when the navigator closes",
-        "submitted": "2026-12-14T17:01:46Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25400"
-      },
-      {
-        "number": 24536,
-        "owner": "Sarper Akdemir",
-        "subject": "fix(app:linux): keep Qt events running while the server stops",
-        "submitted": "2026-12-08T12:10:58Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24536"
+        "number": 25572,
+        "owner": "Banobe Pascal",
+        "subject": "introdocs: open the Calc introduction on its first sheet",
+        "submitted": "2026-12-15T19:16:39Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25572"
       }
     ]
   },

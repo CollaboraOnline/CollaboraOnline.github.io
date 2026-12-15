@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-14T17:50:43Z",
+  "generated_at": "2026-12-15T21:58:23Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 93,
-      "posts_30d": 196,
+      "active_users_30d": 94,
+      "posts_30d": 215,
       "top_topics_monthly": [
-        {
-          "posts": 11,
-          "title": "Debug build of engine breaks in /libjpeg-turbo/",
-          "url": "https://forum.collaboraonline.com/t/debug-build-of-engine-breaks-in-libjpeg-turbo/5247",
-          "views": 92
-        },
         {
           "posts": 11,
           "title": "Shortcuts stop working",
           "url": "https://forum.collaboraonline.com/t/shortcuts-stop-working/5232",
-          "views": 86
+          "views": 88
+        },
+        {
+          "posts": 11,
+          "title": "Debug build of engine breaks in /libjpeg-turbo/",
+          "url": "https://forum.collaboraonline.com/t/debug-build-of-engine-breaks-in-libjpeg-turbo/5247",
+          "views": 93
         },
         {
           "posts": 1,
           "title": "Collabora Office for Desktop is now enterprise-ready on Windows, macOS and Linux",
           "url": "https://forum.collaboraonline.com/t/collabora-office-for-desktop-is-now-enterprise-ready-on-windows-macos-and-linux/5313",
-          "views": 24
+          "views": 26
         },
         {
           "posts": 1,
@@ -33,18 +33,18 @@
           "posts": 6,
           "title": "Cannot view Collabora Office documents with any Chromium Based Browser",
           "url": "https://forum.collaboraonline.com/t/cannot-view-collabora-office-documents-with-any-chromium-based-browser/5249",
-          "views": 74
+          "views": 75
         }
       ],
-      "topics_30d": 46,
-      "total_posts": 10714,
-      "total_topics": 2295
+      "topics_30d": 48,
+      "total_posts": 10734,
+      "total_topics": 2297
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-14",
-    "to": "2026-12-14"
+    "from": "2026-11-15",
+    "to": "2026-12-15"
   },
   "source": "forum"
 }

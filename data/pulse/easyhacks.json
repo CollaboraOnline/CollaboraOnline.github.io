@@ -1,25 +1,10 @@
 {
-  "generated_at": "2026-12-14T17:50:46Z",
+  "generated_at": "2026-12-15T21:58:26Z",
   "metrics": {
     "issues": [
       {
-        "assignee": null,
-        "comments": 1,
-        "created_at": "2026-12-11",
-        "labels": [
-          "bug",
-          "26.04"
-        ],
-        "mentor": null,
-        "number": 16493,
-        "thumbs_up": 0,
-        "title": "Desktop app: Change Password in File > Properties is always disabled",
-        "updated_at": "2026-12-13",
-        "url": "https://github.com/CollaboraOnline/online/issues/16493"
-      },
-      {
         "assignee": "Syed-Bukhari139",
-        "comments": 2,
+        "comments": 3,
         "created_at": "2026-08-28",
         "labels": [
           "TypeScript",
@@ -29,16 +14,35 @@
         "number": 16139,
         "thumbs_up": 0,
         "title": "Replace deprecated numeric event.keyCode comparisons with event.key",
-        "updated_at": "2026-12-13",
+        "updated_at": "2026-12-15",
         "url": "https://github.com/CollaboraOnline/online/issues/16139"
+      },
+      {
+        "assignee": null,
+        "comments": 1,
+        "created_at": "2026-12-11",
+        "labels": [
+          "Bug",
+          "Regression",
+          "App:Linux",
+          "App:Windows",
+          "App:Mac",
+          "26.04"
+        ],
+        "mentor": null,
+        "number": 16493,
+        "thumbs_up": 0,
+        "title": "Desktop app: Change Password in File > Properties is always disabled",
+        "updated_at": "2026-12-15",
+        "url": "https://github.com/CollaboraOnline/online/issues/16493"
       },
       {
         "assignee": null,
         "comments": 0,
         "created_at": "2026-12-04",
         "labels": [
-          "bug",
-          "app: android",
+          "Bug",
+          "App: Android",
           "26.04"
         ],
         "mentor": null,
@@ -54,7 +58,7 @@
         "created_at": "2026-11-23",
         "labels": [
           "26.04",
-          "needsUXEval"
+          "NeedsUXEval"
         ],
         "mentor": null,
         "number": 16435,
@@ -82,10 +86,10 @@
         "comments": 1,
         "created_at": "2026-11-18",
         "labels": [
-          "bug",
-          "dark-mode",
-          "impress",
-          "symptom: visual",
+          "Bug",
+          "Dark-mode",
+          "Impress",
+          "Symptom: visual",
           "26.04"
         ],
         "mentor": "@Darshan-upadhyay1110",
@@ -144,7 +148,7 @@
         "comments": 2,
         "created_at": "2026-10-16",
         "labels": [
-          "enhancement"
+          "Enhancement"
         ],
         "mentor": null,
         "number": 16308,
@@ -158,7 +162,7 @@
         "comments": 1,
         "created_at": "2026-10-21",
         "labels": [
-          "bug",
+          "Bug",
           "26.04"
         ],
         "mentor": null,
@@ -173,7 +177,7 @@
         "comments": 0,
         "created_at": "2026-10-22",
         "labels": [
-          "bug",
+          "Bug",
           "UX",
           "26.04"
         ],
@@ -189,7 +193,7 @@
         "comments": 1,
         "created_at": "2026-10-22",
         "labels": [
-          "bug",
+          "Bug",
           "UX",
           "26.04"
         ],
@@ -205,7 +209,7 @@
         "comments": 0,
         "created_at": "2026-10-23",
         "labels": [
-          "enhancement",
+          "Enhancement",
           "UX",
           "26.04"
         ],
@@ -221,7 +225,7 @@
         "comments": 0,
         "created_at": "2026-10-22",
         "labels": [
-          "bug",
+          "Bug",
           "UX",
           "unconfirmed",
           "26.04"
@@ -253,7 +257,7 @@
         "comments": 0,
         "created_at": "2026-09-28",
         "labels": [
-          "enhancement",
+          "Enhancement",
           "UX",
           "26.04"
         ],
@@ -311,7 +315,7 @@
         "comments": 1,
         "created_at": "2026-09-01",
         "labels": [
-          "performance",
+          "Performance",
           "26.04"
         ],
         "mentor": "@mikekaganski",
@@ -357,7 +361,7 @@
         "created_at": "2026-08-28",
         "labels": [
           "C++",
-          "accessibility",
+          "Accessibility",
           "TypeScript",
           "26.04"
         ],
@@ -373,7 +377,7 @@
         "comments": 1,
         "created_at": "2026-08-28",
         "labels": [
-          "accessibility",
+          "Accessibility",
           "TypeScript",
           "26.04"
         ],
@@ -419,7 +423,7 @@
         "comments": 0,
         "created_at": "2026-08-28",
         "labels": [
-          "testing",
+          "Testing",
           "26.04"
         ],
         "mentor": "@Darshan-upadhyay1110",
@@ -434,7 +438,7 @@
         "comments": 0,
         "created_at": "2026-08-28",
         "labels": [
-          "testing",
+          "Testing",
           "26.04"
         ],
         "mentor": "@Darshan-upadhyay1110",
@@ -449,7 +453,7 @@
         "comments": 0,
         "created_at": "2026-08-28",
         "labels": [
-          "testing",
+          "Testing",
           "26.04"
         ],
         "mentor": "@Darshan-upadhyay1110",
@@ -524,7 +528,7 @@
         "comments": 0,
         "created_at": "2026-08-28",
         "labels": [
-          "accessibility",
+          "Accessibility",
           "TypeScript",
           "26.04"
         ],
@@ -540,7 +544,7 @@
         "comments": 0,
         "created_at": "2026-08-28",
         "labels": [
-          "accessibility",
+          "Accessibility",
           "TypeScript",
           "26.04"
         ],
@@ -556,7 +560,7 @@
         "comments": 0,
         "created_at": "2026-08-28",
         "labels": [
-          "accessibility",
+          "Accessibility",
           "TypeScript",
           "26.04"
         ],
@@ -587,7 +591,7 @@
         "comments": 4,
         "created_at": "2024-08-27",
         "labels": [
-          "enhancement",
+          "Enhancement",
           "Hacktoberfest",
           "25.04"
         ],
@@ -645,7 +649,7 @@
         "comments": 13,
         "created_at": "2025-05-14",
         "labels": [
-          "enhancement",
+          "Enhancement",
           "UX",
           "25.04"
         ],
@@ -661,8 +665,8 @@
         "comments": 1,
         "created_at": "2023-08-23",
         "labels": [
-          "bug",
-          "view: phone"
+          "Bug",
+          "View: phone"
         ],
         "mentor": null,
         "number": 7142,
@@ -676,9 +680,9 @@
         "comments": 5,
         "created_at": "2025-10-22",
         "labels": [
-          "enhancement",
+          "Enhancement",
           "UX",
-          "view: phone",
+          "View: phone",
           "25.04"
         ],
         "mentor": "@Minion3665",
@@ -708,7 +712,7 @@
         "comments": 17,
         "created_at": "2025-04-25",
         "labels": [
-          "enhancement",
+          "Enhancement",
           "25.04"
         ],
         "mentor": "@eszkadev @Darshan-upadhyay1110 @gokaysatir",
@@ -782,7 +786,7 @@
         "comments": 4,
         "created_at": "2025-11-16",
         "labels": [
-          "enhancement",
+          "Enhancement",
           "UX",
           "25.04"
         ],
@@ -898,9 +902,9 @@
         "comments": 11,
         "created_at": "2022-07-19",
         "labels": [
-          "enhancement",
+          "Enhancement",
           "Hacktoberfest",
-          "app: android",
+          "App: Android",
           "Java"
         ],
         "mentor": null,
@@ -915,7 +919,7 @@
         "comments": 6,
         "created_at": "2025-12-02",
         "labels": [
-          "testing",
+          "Testing",
           "25.04"
         ],
         "mentor": "@Darshan-upadhyay1110 @printfdebugging",
@@ -1076,10 +1080,10 @@
         "comments": 2,
         "created_at": "2025-11-07",
         "labels": [
-          "enhancement",
+          "Enhancement",
           "C++",
-          "view: tablet",
-          "view: phone",
+          "View: tablet",
+          "View: phone",
           "JavaScript",
           "25.04"
         ],
@@ -1095,11 +1099,11 @@
         "comments": 0,
         "created_at": "2025-11-07",
         "labels": [
-          "view: tablet",
+          "View: tablet",
           "JavaScript",
           "CSS",
           "25.04",
-          "symptom: cropping"
+          "Symptom: cropping"
         ],
         "mentor": "@Minion3665",
         "number": 13395,
@@ -1185,7 +1189,7 @@
         "comments": 2,
         "created_at": "2025-07-25",
         "labels": [
-          "bug",
+          "Bug",
           "25.04"
         ],
         "mentor": null,
@@ -1200,7 +1204,7 @@
         "comments": 1,
         "created_at": "2025-07-25",
         "labels": [
-          "enhancement",
+          "Enhancement",
           "UX",
           "25.04"
         ],
@@ -1314,7 +1318,7 @@
         "comments": 0,
         "created_at": "2025-05-21",
         "labels": [
-          "bug",
+          "Bug",
           "UX",
           "25.04"
         ],
@@ -1373,7 +1377,7 @@
         "comments": 0,
         "created_at": "2025-03-19",
         "labels": [
-          "bug",
+          "Bug",
           "unconfirmed",
           "24.04"
         ],
@@ -1389,7 +1393,7 @@
         "comments": 6,
         "created_at": "2025-02-07",
         "labels": [
-          "enhancement",
+          "Enhancement",
           "24.04"
         ],
         "mentor": null,
@@ -1418,8 +1422,8 @@
         "comments": 0,
         "created_at": "2024-11-01",
         "labels": [
-          "enhancement",
-          "cypress"
+          "Enhancement",
+          "Cypress"
         ],
         "mentor": "@Rash419",
         "number": 10390,
@@ -1433,8 +1437,8 @@
         "comments": 10,
         "created_at": "2023-11-23",
         "labels": [
-          "bug",
-          "dialog"
+          "Bug",
+          "Dialog"
         ],
         "mentor": null,
         "number": 7710,
@@ -1448,9 +1452,9 @@
         "comments": 10,
         "created_at": "2024-06-13",
         "labels": [
-          "enhancement",
+          "Enhancement",
           "Easy",
-          "performance",
+          "Performance",
           "24.04"
         ],
         "mentor": null,
@@ -1465,7 +1469,7 @@
         "comments": 4,
         "created_at": "2022-10-19",
         "labels": [
-          "enhancement",
+          "Enhancement",
           "JavaScript"
         ],
         "mentor": null,
