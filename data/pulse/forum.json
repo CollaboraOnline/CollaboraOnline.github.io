@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T21:58:23Z",
+  "generated_at": "2026-12-16T13:39:29Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 94,
-      "posts_30d": 215,
+      "active_users_30d": 96,
+      "posts_30d": 224,
       "top_topics_monthly": [
         {
           "posts": 11,
@@ -21,7 +21,7 @@
           "posts": 1,
           "title": "Collabora Office for Desktop is now enterprise-ready on Windows, macOS and Linux",
           "url": "https://forum.collaboraonline.com/t/collabora-office-for-desktop-is-now-enterprise-ready-on-windows-macos-and-linux/5313",
-          "views": 26
+          "views": 29
         },
         {
           "posts": 1,
@@ -36,15 +36,15 @@
           "views": 75
         }
       ],
-      "topics_30d": 48,
-      "total_posts": 10734,
-      "total_topics": 2297
+      "topics_30d": 50,
+      "total_posts": 10743,
+      "total_topics": 2299
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-15",
-    "to": "2026-12-15"
+    "from": "2026-11-16",
+    "to": "2026-12-16"
   },
   "source": "forum"
 }
