@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-16T13:39:29Z",
+  "generated_at": "2026-12-17T08:43:15Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 96,
-      "posts_30d": 224,
+      "active_users_30d": 95,
+      "posts_30d": 229,
       "top_topics_monthly": [
         {
           "posts": 11,
           "title": "Shortcuts stop working",
           "url": "https://forum.collaboraonline.com/t/shortcuts-stop-working/5232",
-          "views": 88
+          "views": 89
         },
         {
           "posts": 11,
@@ -25,26 +25,26 @@
         },
         {
           "posts": 1,
-          "title": "Collabora Office for Web 26.04.6.3 is here: Slide Sync and more 🎉",
-          "url": "https://forum.collaboraonline.com/t/collabora-office-for-web-26-04-6-3-is-here-slide-sync-and-more/5283",
-          "views": 34
+          "title": "Community update: Hack on Collabora Office from your browser - one click",
+          "url": "https://forum.collaboraonline.com/t/community-update-hack-on-collabora-office-from-your-browser-one-click/5335",
+          "views": 41
         },
         {
-          "posts": 6,
-          "title": "Cannot view Collabora Office documents with any Chromium Based Browser",
-          "url": "https://forum.collaboraonline.com/t/cannot-view-collabora-office-documents-with-any-chromium-based-browser/5249",
-          "views": 75
+          "posts": 1,
+          "title": "Collabora Office for Web 26.04.6.3 is here: Slide Sync and more 🎉",
+          "url": "https://forum.collaboraonline.com/t/collabora-office-for-web-26-04-6-3-is-here-slide-sync-and-more/5283",
+          "views": 35
         }
       ],
       "topics_30d": 50,
-      "total_posts": 10743,
-      "total_topics": 2299
+      "total_posts": 10749,
+      "total_topics": 2300
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-16",
-    "to": "2026-12-16"
+    "from": "2026-11-17",
+    "to": "2026-12-17"
   },
   "source": "forum"
 }

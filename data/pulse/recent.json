@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-16T13:39:32Z",
+  "generated_at": "2026-12-17T08:43:19Z",
   "metrics": {
     "changes": [
       {
-        "number": 25693,
-        "owner": "Tor Lillqvist",
-        "subject": "Revert \"Ask for the first tiles of a document at the zoom that fits it\"",
-        "submitted": "2026-12-16T13:06:21Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25693"
+        "number": 23931,
+        "owner": "Skyler Grey",
+        "subject": "initializers: split from global.js",
+        "submitted": "2026-12-17T08:33:18Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23931"
       },
       {
-        "number": 25695,
+        "number": 23930,
+        "owner": "Skyler Grey",
+        "subject": "browserproperties: remove class",
+        "submitted": "2026-12-17T08:33:18Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23930"
+      },
+      {
+        "number": 23968,
         "owner": "Caolán McNamara",
-        "subject": "wsd: tell the kit when a session may no longer write",
-        "submitted": "2026-12-16T12:55:32Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25695"
+        "subject": "check for a read-only view in moveSelectedParts and setOutlineState",
+        "submitted": "2026-12-17T08:21:12Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23968"
       },
       {
-        "number": 25562,
-        "owner": "Tibor Nagy",
-        "subject": "chart2: fix theme switching while a chart is in edit mode",
-        "submitted": "2026-12-16T12:35:46Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25562"
+        "number": 25790,
+        "owner": "Andras Timar",
+        "subject": "check only the cursor word again in a pending paragraph",
+        "submitted": "2026-12-17T08:01:47Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25790"
       },
       {
-        "number": 25567,
-        "owner": "Tibor Nagy",
-        "subject": "CODA-Q: fix Draft label position in RTL",
-        "submitted": "2026-12-16T12:31:50Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25567"
+        "number": 24733,
+        "owner": "Caolán McNamara",
+        "subject": "avoid cache collisions of the shared settings id",
+        "submitted": "2026-12-17T07:48:24Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24733"
       },
       {
-        "number": 25620,
-        "owner": "Mohit Marathe",
-        "subject": "coda: hide the filter patterns in the engine file pickers",
-        "submitted": "2026-12-16T12:19:15Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25620"
+        "number": 25764,
+        "owner": "Mike Kaganski",
+        "subject": "tdf#174835 sw: repaint the area of a hidden last section",
+        "submitted": "2026-12-17T07:43:26Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25764"
       },
       {
-        "number": 25619,
-        "owner": "Mohit Marathe",
-        "subject": "coda: keep a real suffix on the name in the Qt save dialog",
-        "submitted": "2026-12-16T12:19:15Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25619"
+        "number": 25680,
+        "owner": "Manish Bera",
+        "subject": "Make Options dialog modal for mouse and keyboard",
+        "submitted": "2026-12-16T23:22:05Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25680"
       },
       {
-        "number": 25681,
-        "owner": "Miklos Vajna",
-        "subject": "cool#16461 engine sd, merged paste: fix lost direct format in empty table cell",
-        "submitted": "2026-12-16T12:07:17Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25681"
-      },
-      {
-        "number": 25577,
-        "owner": "Miklos Vajna",
-        "subject": "cool#16461 engine sd, merged paste: shift source list level by target list level",
-        "submitted": "2026-12-16T12:07:07Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25577"
+        "number": 25293,
+        "owner": "Mike Kaganski",
+        "subject": "browser: make the heading being edited a heading",
+        "submitted": "2026-12-15T10:51:03Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25293"
       }
     ]
   },
