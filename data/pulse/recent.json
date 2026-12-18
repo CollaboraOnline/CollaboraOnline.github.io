@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-17T08:43:19Z",
+  "generated_at": "2026-12-18T08:37:10Z",
   "metrics": {
     "changes": [
       {
-        "number": 23931,
-        "owner": "Skyler Grey",
-        "subject": "initializers: split from global.js",
-        "submitted": "2026-12-17T08:33:18Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23931"
+        "number": 25986,
+        "owner": "Noel Grandin",
+        "subject": "fix build",
+        "submitted": "2026-12-18T08:16:13Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25986"
       },
       {
-        "number": 23930,
+        "number": 25940,
         "owner": "Skyler Grey",
-        "subject": "browserproperties: remove class",
-        "submitted": "2026-12-17T08:33:18Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23930"
+        "subject": "android: fix mocha build",
+        "submitted": "2026-12-18T07:45:55Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25940"
       },
       {
-        "number": 23968,
+        "number": 25101,
         "owner": "Caolán McNamara",
-        "subject": "check for a read-only view in moveSelectedParts and setOutlineState",
-        "submitted": "2026-12-17T08:21:12Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23968"
+        "subject": "crashtesting: keep chart style text body properties on export",
+        "submitted": "2026-12-18T07:45:24Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25101"
       },
       {
-        "number": 25790,
+        "number": 25823,
+        "owner": "Caolán McNamara",
+        "subject": "pass the save's own settings to saveAs as arguments",
+        "submitted": "2026-12-18T07:44:22Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25823"
+      },
+      {
+        "number": 25455,
         "owner": "Andras Timar",
-        "subject": "check only the cursor word again in a pending paragraph",
-        "submitted": "2026-12-17T08:01:47Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25790"
+        "subject": "read a dictionary again when its file changed",
+        "submitted": "2026-12-18T07:28:02Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25455"
       },
       {
-        "number": 24733,
-        "owner": "Caolán McNamara",
-        "subject": "avoid cache collisions of the shared settings id",
-        "submitted": "2026-12-17T07:48:24Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24733"
+        "number": 25910,
+        "owner": "Noel Grandin",
+        "subject": "rename IsSctFrame -> IsSectionFrame",
+        "submitted": "2026-12-18T07:08:30Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25910"
       },
       {
-        "number": 25764,
-        "owner": "Mike Kaganski",
-        "subject": "tdf#174835 sw: repaint the area of a hidden last section",
-        "submitted": "2026-12-17T07:43:26Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25764"
+        "number": 25858,
+        "owner": "Noel Grandin",
+        "subject": "speed up --convert-to docx fdo59040-1.odt",
+        "submitted": "2026-12-18T07:08:05Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25858"
       },
       {
-        "number": 25680,
-        "owner": "Manish Bera",
-        "subject": "Make Options dialog modal for mouse and keyboard",
-        "submitted": "2026-12-16T23:22:05Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25680"
-      },
-      {
-        "number": 25293,
-        "owner": "Mike Kaganski",
-        "subject": "browser: make the heading being edited a heading",
-        "submitted": "2026-12-15T10:51:03Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25293"
+        "number": 25393,
+        "owner": "Samuel Mehrbrodt",
+        "subject": "oox: name the field type of a run for what it is",
+        "submitted": "2026-12-18T05:48:07Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25393"
       }
     ]
   },

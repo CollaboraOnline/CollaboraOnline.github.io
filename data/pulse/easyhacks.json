@@ -1,26 +1,7 @@
 {
-  "generated_at": "2026-12-17T08:43:18Z",
+  "generated_at": "2026-12-18T08:37:10Z",
   "metrics": {
     "issues": [
-      {
-        "assignee": null,
-        "comments": 3,
-        "created_at": "2026-12-11",
-        "labels": [
-          "Bug",
-          "Regression",
-          "App:Linux",
-          "App:Windows",
-          "App:Mac",
-          "26.04"
-        ],
-        "mentor": null,
-        "number": 16493,
-        "thumbs_up": 0,
-        "title": "Desktop app: Change Password in File > Properties is always disabled",
-        "updated_at": "2026-12-16",
-        "url": "https://github.com/CollaboraOnline/online/issues/16493"
-      },
       {
         "assignee": "Syed-Bukhari139",
         "comments": 4,
@@ -1496,7 +1477,7 @@
         "url": "https://github.com/CollaboraOnline/online/issues/5360"
       }
     ],
-    "total_open": 99
+    "total_open": 98
   },
   "source": "easyhacks"
 }
