@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-18T08:37:10Z",
+  "generated_at": "2026-12-19T08:19:19Z",
   "metrics": {
     "changes": [
       {
-        "number": 25986,
-        "owner": "Noel Grandin",
-        "subject": "fix build",
-        "submitted": "2026-12-18T08:16:13Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25986"
+        "number": 26060,
+        "owner": "Stephan Bergmann",
+        "subject": "Improve loplugin:unnecessarygetstr",
+        "submitted": "2026-12-18T20:10:46Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26060"
       },
       {
-        "number": 25940,
-        "owner": "Skyler Grey",
-        "subject": "android: fix mocha build",
-        "submitted": "2026-12-18T07:45:55Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25940"
+        "number": 25946,
+        "owner": "Tibor Nagy",
+        "subject": "CODA: stop the endless timer of the last saved label",
+        "submitted": "2026-12-18T20:05:25Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25946"
       },
       {
-        "number": 25101,
+        "number": 26051,
         "owner": "Caolán McNamara",
-        "subject": "crashtesting: keep chart style text body properties on export",
-        "submitted": "2026-12-18T07:45:24Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25101"
+        "subject": "drop the DOCX style hierarchy loop guards that can no longer fire",
+        "submitted": "2026-12-18T19:52:03Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26051"
       },
       {
-        "number": 25823,
+        "number": 26050,
         "owner": "Caolán McNamara",
-        "subject": "pass the save's own settings to saveAs as arguments",
-        "submitted": "2026-12-18T07:44:22Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25823"
+        "subject": "drop a DOCX style's basedOn when it leads back to the style",
+        "submitted": "2026-12-18T19:50:51Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26050"
       },
       {
-        "number": 25455,
-        "owner": "Andras Timar",
-        "subject": "read a dictionary again when its file changed",
-        "submitted": "2026-12-18T07:28:02Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25455"
+        "number": 26045,
+        "owner": "Mike Kaganski",
+        "subject": "sfx2: drop disposed a11y objects from the listener",
+        "submitted": "2026-12-18T19:49:39Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26045"
       },
       {
-        "number": 25910,
+        "number": 26036,
         "owner": "Noel Grandin",
-        "subject": "rename IsSctFrame -> IsSectionFrame",
-        "submitted": "2026-12-18T07:08:30Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25910"
+        "subject": "cool#15927 move css::java::* to cpo::java:: namespace",
+        "submitted": "2026-12-18T19:48:53Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26036"
       },
       {
-        "number": 25858,
-        "owner": "Noel Grandin",
-        "subject": "speed up --convert-to docx fdo59040-1.odt",
-        "submitted": "2026-12-18T07:08:05Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25858"
+        "number": 25990,
+        "owner": "Caolán McNamara",
+        "subject": "CheckLinkFormulaNeedingCheck() for colour scale expressions",
+        "submitted": "2026-12-18T19:44:07Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25990"
       },
       {
-        "number": 25393,
-        "owner": "Samuel Mehrbrodt",
-        "subject": "oox: name the field type of a run for what it is",
-        "submitted": "2026-12-18T05:48:07Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25393"
+        "number": 25781,
+        "owner": "Caolán McNamara",
+        "subject": "wsd: ask the file plugin about every user again after a label change",
+        "submitted": "2026-12-18T15:18:51Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25781"
       }
     ]
   },

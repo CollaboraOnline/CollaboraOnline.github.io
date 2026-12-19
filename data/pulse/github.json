@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T08:36:52Z",
+  "generated_at": "2026-12-19T08:19:00Z",
   "metrics": {
     "active_authors_30d": 3,
-    "commits_30d": 4,
+    "commits_30d": 5,
     "easy_hacks_open": 98,
-    "forks": 1019,
+    "forks": 1018,
     "issues_closed_30d": 62,
-    "issues_opened_30d": 89,
+    "issues_opened_30d": 85,
     "open_issues": 897,
     "open_prs": 4,
     "prs_merged_30d": 2,
     "prs_opened_30d": 4,
-    "stars": 3421,
+    "stars": 3419,
     "top_upvoted_open_issues": [
       {
         "number": 12438,
@@ -47,8 +47,8 @@
   },
   "period": {
     "days": 30,
-    "from": "2026-11-18",
-    "to": "2026-12-18"
+    "from": "2026-11-19",
+    "to": "2026-12-19"
   },
   "source": "github"
 }
