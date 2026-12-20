@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-19T08:19:19Z",
+  "generated_at": "2026-12-20T08:34:34Z",
   "metrics": {
     "changes": [
       {
-        "number": 26060,
-        "owner": "Stephan Bergmann",
-        "subject": "Improve loplugin:unnecessarygetstr",
-        "submitted": "2026-12-18T20:10:46Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26060"
-      },
-      {
-        "number": 25946,
-        "owner": "Tibor Nagy",
-        "subject": "CODA: stop the endless timer of the last saved label",
-        "submitted": "2026-12-18T20:05:25Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25946"
-      },
-      {
-        "number": 26051,
-        "owner": "Caolán McNamara",
-        "subject": "drop the DOCX style hierarchy loop guards that can no longer fire",
-        "submitted": "2026-12-18T19:52:03Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26051"
-      },
-      {
-        "number": 26050,
-        "owner": "Caolán McNamara",
-        "subject": "drop a DOCX style's basedOn when it leads back to the style",
-        "submitted": "2026-12-18T19:50:51Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26050"
-      },
-      {
-        "number": 26045,
-        "owner": "Mike Kaganski",
-        "subject": "sfx2: drop disposed a11y objects from the listener",
-        "submitted": "2026-12-18T19:49:39Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26045"
-      },
-      {
-        "number": 26036,
+        "number": 26059,
         "owner": "Noel Grandin",
-        "subject": "cool#15927 move css::java::* to cpo::java:: namespace",
-        "submitted": "2026-12-18T19:48:53Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26036"
+        "subject": "speedup --convert-to docx ooo117016-1.odt",
+        "submitted": "2026-12-20T06:15:50Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26059"
       },
       {
-        "number": 25990,
-        "owner": "Caolán McNamara",
-        "subject": "CheckLinkFormulaNeedingCheck() for colour scale expressions",
-        "submitted": "2026-12-18T19:44:07Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25990"
+        "number": 26037,
+        "owner": "Noel Grandin",
+        "subject": "avoid some dynamic_cast cost in writer layout",
+        "submitted": "2026-12-20T06:13:14Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26037"
       },
       {
-        "number": 25781,
+        "number": 25942,
+        "owner": "Karthik Godha",
+        "subject": "android: Keep the file extension on the temporary copy",
+        "submitted": "2026-12-20T03:03:11Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25942"
+      },
+      {
+        "number": 25941,
+        "owner": "Karthik Godha",
+        "subject": "package: Keep the ZipIOException when a storage wraps it",
+        "submitted": "2026-12-20T03:03:11Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25941"
+      },
+      {
+        "number": 25801,
+        "owner": "Karthik Godha",
+        "subject": "mobile: Reset the zoom to the fitted slide level",
+        "submitted": "2026-12-20T03:02:59Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25801"
+      },
+      {
+        "number": 26097,
         "owner": "Caolán McNamara",
-        "subject": "wsd: ask the file plugin about every user again after a label change",
-        "submitted": "2026-12-18T15:18:51Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25781"
+        "subject": "find the trailing blank paragraphs once per format",
+        "submitted": "2026-12-19T20:04:59Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26097"
+      },
+      {
+        "number": 26098,
+        "owner": "Caolán McNamara",
+        "subject": "ofz#598418988 ignore a shape that could not be added to the document",
+        "submitted": "2026-12-19T20:04:49Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26098"
+      },
+      {
+        "number": 23422,
+        "owner": "Caolán McNamara",
+        "subject": "let a view act only on its own windows",
+        "submitted": "2026-12-19T19:54:31Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23422"
       }
     ]
   },
