@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-20T08:34:34Z",
+  "generated_at": "2026-12-21T09:24:14Z",
   "metrics": {
     "changes": [
       {
-        "number": 26059,
-        "owner": "Noel Grandin",
-        "subject": "speedup --convert-to docx ooo117016-1.odt",
-        "submitted": "2026-12-20T06:15:50Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26059"
+        "number": 26157,
+        "owner": "Mike Kaganski",
+        "subject": "sfx2: stop a11y work when screen reading is turned off",
+        "submitted": "2026-12-21T09:22:12Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26157"
       },
       {
-        "number": 26037,
-        "owner": "Noel Grandin",
-        "subject": "avoid some dynamic_cast cost in writer layout",
-        "submitted": "2026-12-20T06:13:14Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26037"
+        "number": 26156,
+        "owner": "Mike Kaganski",
+        "subject": "sfx2: make the client log follow the log selector",
+        "submitted": "2026-12-21T09:11:07Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26156"
       },
       {
-        "number": 25942,
-        "owner": "Karthik Godha",
-        "subject": "android: Keep the file extension on the temporary copy",
-        "submitted": "2026-12-20T03:03:11Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25942"
+        "number": 26191,
+        "owner": "Miklos Vajna",
+        "subject": "engine editeng: prefix members of SvxNodeNum",
+        "submitted": "2026-12-21T08:55:31Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26191"
       },
       {
-        "number": 25941,
-        "owner": "Karthik Godha",
-        "subject": "package: Keep the ZipIOException when a storage wraps it",
-        "submitted": "2026-12-20T03:03:11Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25941"
+        "number": 25993,
+        "owner": "Miklos Vajna",
+        "subject": "cool#16461 engine sd, merged paste: turn a paragraph style into direct formatting",
+        "submitted": "2026-12-21T08:55:23Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25993"
       },
       {
-        "number": 25801,
-        "owner": "Karthik Godha",
-        "subject": "mobile: Reset the zoom to the fitted slide level",
-        "submitted": "2026-12-20T03:02:59Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25801"
+        "number": 26197,
+        "owner": "Mike Kaganski",
+        "subject": "Use toDegrees instead of manual conversion",
+        "submitted": "2026-12-21T08:50:26Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26197"
       },
       {
-        "number": 26097,
-        "owner": "Caolán McNamara",
-        "subject": "find the trailing blank paragraphs once per format",
-        "submitted": "2026-12-19T20:04:59Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26097"
+        "number": 24901,
+        "owner": "Skyler Grey",
+        "subject": "backstage: make iOS show 'options'",
+        "submitted": "2026-12-21T08:34:43Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24901"
       },
       {
-        "number": 26098,
-        "owner": "Caolán McNamara",
-        "subject": "ofz#598418988 ignore a shape that could not be added to the document",
-        "submitted": "2026-12-19T20:04:49Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26098"
+        "number": 24900,
+        "owner": "Skyler Grey",
+        "subject": "backstage: make Android show 'options'",
+        "submitted": "2026-12-21T08:34:43Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24900"
       },
       {
-        "number": 23422,
-        "owner": "Caolán McNamara",
-        "subject": "let a view act only on its own windows",
-        "submitted": "2026-12-19T19:54:31Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23422"
+        "number": 24899,
+        "owner": "Skyler Grey",
+        "subject": "backstage: add flag to open native settings",
+        "submitted": "2026-12-21T08:34:43Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/24899"
       }
     ]
   },
