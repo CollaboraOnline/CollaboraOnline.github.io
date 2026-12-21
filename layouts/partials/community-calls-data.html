@@ -1,5 +1,9 @@
 {{- /* The schedule for static/js/community-calls.js to read. */ -}}
-{{- $calls := index (.Site.Data.meetings | default dict) "calls" | default slice -}}
+{{- $data := .Site.Data.meetings | default dict -}}
+{{- $calls := index $data "calls" | default slice -}}
 {{- with $calls }}
 <script type="application/json" id="community-calls-data">{{ . | jsonify | safeJS }}</script>
+{{- end }}
+{{- with index $data "breaks" }}
+<script type="application/json" id="community-calls-breaks">{{ . | jsonify | safeJS }}</script>
 {{- end }}

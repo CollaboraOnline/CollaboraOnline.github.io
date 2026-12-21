@@ -5,6 +5,14 @@
 #   tz:   IANA zone. Europe/Berlin follows CET and CEST on its own
 #   from, to: optional YYYY-MM-DD bounds, for a call that runs for a season
 #   minutes: how long a call counts as running, for the "on air" state
+#   skip: optional list of YYYY-MM-DD dates on which this one call is off
+#
+# breaks: stretches with no calls. Give either
+#   weeks_of: MM-DD dates; every year, the Monday-to-Sunday week holding
+#             each of them is off. Set once, works for every year.
+#   from, to: YYYY-MM-DD, inclusive, for a one-off break.
+# Dates are in each call's own timezone. Leave out calls: to stop every call,
+# or list call names to stop only those. reason shows on the homepage.
 
 # The homepage banners an event only between from and to.
 events:
@@ -16,6 +24,10 @@ events:
     time: "12:30 UTC"
     url: https://meet.jit.si/COOLFest
     more: /coolfest/
+
+breaks:
+  - weeks_of: ["12-25", "01-01"]
+    reason: the Christmas and New Year break
 
 calls:
   - name: COOLFest daily call

@@ -7,8 +7,8 @@ window.CommunityCalls = (function () {
 
   var DAY = 86400000;
 
-  function calls() {
-    var node = document.getElementById('community-calls-data');
+  function readJSON(id) {
+    var node = document.getElementById(id);
     if (!node) {
       return [];
     }
@@ -17,10 +17,46 @@ window.CommunityCalls = (function () {
       return Array.isArray(parsed) ? parsed : [];
     } catch (e) {
       if (window.console) {
-        console.error('community-calls: could not parse the schedule', e);
+        console.error('community-calls: could not parse ' + id, e);
       }
       return [];
     }
+  }
+
+  function calls() { return readJSON('community-calls-data'); }
+  function breaks() { return readJSON('community-calls-breaks'); }
+
+  /* Whether the Monday-to-Sunday week holding key (YYYY-MM-DD) contains one
+   * of the MM-DD dates in monthDays, in any year. */
+  function inWeekOf(key, monthDays) {
+    var d = key.split('-');
+    var day = Date.UTC(+d[0], d[1] - 1, +d[2]);
+    var monday = day - ((new Date(day).getUTCDay() + 6) % 7) * DAY;
+    for (var i = 0; i < 7; i++) {
+      var md = new Date(monday + i * DAY).toISOString().slice(5, 10);
+      if (monthDays.indexOf(md) !== -1) { return true; }
+    }
+    return false;
+  }
+
+  /* The break, if any, that stops this call on this date (YYYY-MM-DD). */
+  function breakFor(name, key, list) {
+    for (var i = 0; i < list.length; i++) {
+      var b = list[i];
+      if (b.weeks_of && !inWeekOf(key, b.weeks_of)) { continue; }
+      if (b.from && key < b.from) { continue; }
+      if (b.to && key > b.to) { continue; }
+      if (b.calls && b.calls.indexOf(name) === -1) { continue; }
+      return b;
+    }
+    return null;
+  }
+
+  /* The break that stops every call right now, for the homepage to explain. */
+  function currentBreak() {
+    var key = dateKeyInZone(Date.now(), 'Europe/Berlin');
+    var list = breaks().filter(function (b) { return !b.calls; });
+    return breakFor('', key, list);
   }
 
   function zoneOffset(utcMs, tz) {
@@ -54,6 +90,7 @@ window.CommunityCalls = (function () {
 
   function occurrences(days) {
     var list = calls();
+    var off = breaks();
     var out = [];
     var now = Date.now();
     for (var offset = -1; offset < (days || 9); offset++) {
@@ -69,6 +106,8 @@ window.CommunityCalls = (function () {
         var key = dateKeyInZone(at, call.tz);
         if (call.from && key < call.from) { continue; }
         if (call.to && key > call.to) { continue; }
+        if (call.skip && call.skip.indexOf(key) !== -1) { continue; }
+        if (breakFor(call.name, key, off)) { continue; }
         var seen = false;
         for (var j = 0; j < out.length; j++) {
           if (out[j].at === at && out[j].name === call.name) { seen = true; break; }
@@ -133,6 +172,11 @@ window.CommunityCalls = (function () {
 
   return {
     occurrences: occurrences,
+    currentBreak: currentBreak,
+    breakOn: function (ms) {
+      return breakFor('', dateKeyInZone(ms, 'Europe/Berlin'),
+                      breaks().filter(function (b) { return !b.calls; }));
+    },
     nextOrLive: nextOrLive,
     countdown: countdown,
     localZone: localZone,

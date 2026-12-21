@@ -52,7 +52,7 @@
       {{- end -}}
     {{- end }}
     <div class="clock-body">
-      <p class="clock-label">Next community call</p>
+      <p class="clock-label" id="clock-call-label">Next community call</p>
       <p class="clock-name" id="clock-call-name">Community calls</p>
       <p class="clock-big" id="clock-call-in" hidden></p>
       <p class="clock-meta" id="clock-call-when" hidden></p>
@@ -190,7 +190,7 @@
   });
 
   if (!CC) { return; }
-  var OCC = CC.occurrences(9);
+  var OCC = CC.occurrences(30);
   if (!OCC.length) { return; }
 
   /* ---------- next community call ---------- */
@@ -223,9 +223,15 @@
       whenEl.textContent = 'started ' + CC.shortWhen(occ.at) + zone;
       return;
     }
+    var pause = CC.currentBreak();
+    var labelEl = document.getElementById('clock-call-label');
+    if (pause && labelEl) {
+      labelEl.textContent = 'No calls during ' + (pause.reason || 'the break')
+        + '. Back with';
+    }
     inEl.textContent = CC.countdown(occ.at);
     joinEl.textContent = 'Join on Jitsi';
-    whenEl.textContent = CC.shortWhen(occ.at) + zone;
+    whenEl.textContent = (pause ? CC.longWhen(occ.at) : CC.shortWhen(occ.at)) + zone;
   }
 
   function renderWeek() {
@@ -242,7 +248,9 @@
       cell.className = 'clock-day' + (key === today ? ' clock-day-today' : '');
       cell.title = onDay.length
         ? onDay.map(function (occ) { return occ.name + ' ' + CC.shortWhen(occ.at); }).join('\n')
-        : 'No scheduled call';
+        : (CC.breakOn(day.getTime())
+           ? 'No calls during ' + (CC.breakOn(day.getTime()).reason || 'the break')
+           : 'No scheduled call');
       var weekday = document.createElement('span');
       weekday.className = 'clock-dow';
       weekday.textContent = day.toLocaleDateString(undefined, { weekday: 'short' });
