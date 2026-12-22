@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-21T09:24:14Z",
+  "generated_at": "2026-12-22T09:21:49Z",
   "metrics": {
     "changes": [
       {
-        "number": 26157,
+        "number": 26288,
         "owner": "Mike Kaganski",
-        "subject": "sfx2: stop a11y work when screen reading is turned off",
-        "submitted": "2026-12-21T09:22:12Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26157"
+        "subject": "loplugin:sallogareas: check the areas of KIT_INFO and KIT_WARN",
+        "submitted": "2026-12-22T09:00:40Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26288"
       },
       {
-        "number": 26156,
+        "number": 26222,
         "owner": "Mike Kaganski",
-        "subject": "sfx2: make the client log follow the log selector",
-        "submitted": "2026-12-21T09:11:07Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26156"
+        "subject": "browser: let a table row have no cells of its own",
+        "submitted": "2026-12-22T08:49:31Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26222"
       },
       {
-        "number": 26191,
+        "number": 26393,
+        "owner": "Caolán McNamara",
+        "subject": "UnitBgSaveDialogAbort: hold the bgsave child, don't exit it",
+        "submitted": "2026-12-22T08:41:00Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26393"
+      },
+      {
+        "number": 26229,
+        "owner": "Noel Grandin",
+        "subject": "speedup --convert-to docx ooo117016-1.odt II",
+        "submitted": "2026-12-22T08:30:16Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26229"
+      },
+      {
+        "number": 26228,
+        "owner": "Noel Grandin",
+        "subject": "simplify SvxFont copy-constructor",
+        "submitted": "2026-12-22T08:30:16Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26228"
+      },
+      {
+        "number": 26227,
+        "owner": "Noel Grandin",
+        "subject": "speedup --convert-to docx ooo117016-1.odt",
+        "submitted": "2026-12-22T08:30:16Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26227"
+      },
+      {
+        "number": 26402,
+        "owner": "Kohei Yoshida",
+        "subject": "vector: Use a Version type with named special values",
+        "submitted": "2026-12-22T08:28:28Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26402"
+      },
+      {
+        "number": 26404,
         "owner": "Miklos Vajna",
-        "subject": "engine editeng: prefix members of SvxNodeNum",
-        "submitted": "2026-12-21T08:55:31Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26191"
-      },
-      {
-        "number": 25993,
-        "owner": "Miklos Vajna",
-        "subject": "cool#16461 engine sd, merged paste: turn a paragraph style into direct formatting",
-        "submitted": "2026-12-21T08:55:23Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25993"
-      },
-      {
-        "number": 26197,
-        "owner": "Mike Kaganski",
-        "subject": "Use toDegrees instead of manual conversion",
-        "submitted": "2026-12-21T08:50:26Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26197"
-      },
-      {
-        "number": 24901,
-        "owner": "Skyler Grey",
-        "subject": "backstage: make iOS show 'options'",
-        "submitted": "2026-12-21T08:34:43Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24901"
-      },
-      {
-        "number": 24900,
-        "owner": "Skyler Grey",
-        "subject": "backstage: make Android show 'options'",
-        "submitted": "2026-12-21T08:34:43Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24900"
-      },
-      {
-        "number": 24899,
-        "owner": "Skyler Grey",
-        "subject": "backstage: add flag to open native settings",
-        "submitted": "2026-12-21T08:34:43Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/24899"
+        "subject": "engine configure: default to build without junit is already the case",
+        "submitted": "2026-12-22T08:25:31Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26404"
       }
     ]
   },
