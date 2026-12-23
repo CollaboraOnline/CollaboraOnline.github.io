@@ -1,16 +1,10 @@
 {
-  "generated_at": "2026-12-22T09:21:46Z",
+  "generated_at": "2026-12-23T08:58:33Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 105,
-      "posts_30d": 224,
+      "active_users_30d": 109,
+      "posts_30d": 222,
       "top_topics_monthly": [
-        {
-          "posts": 11,
-          "title": "Debug build of engine breaks in /libjpeg-turbo/",
-          "url": "https://forum.collaboraonline.com/t/debug-build-of-engine-breaks-in-libjpeg-turbo/5247",
-          "views": 97
-        },
         {
           "posts": 1,
           "title": "Collabora Office for Desktop is now enterprise-ready on Windows, macOS and Linux",
@@ -21,30 +15,36 @@
           "posts": 1,
           "title": "Community update: Hack on Collabora Office from your browser - one click",
           "url": "https://forum.collaboraonline.com/t/community-update-hack-on-collabora-office-from-your-browser-one-click/5335",
-          "views": 65
+          "views": 66
         },
         {
           "posts": 1,
           "title": "Collabora Office for Web 26.04.6.3 is here: Slide Sync and more 🎉",
           "url": "https://forum.collaboraonline.com/t/collabora-office-for-web-26-04-6-3-is-here-slide-sync-and-more/5283",
-          "views": 39
+          "views": 40
         },
         {
           "posts": 6,
           "title": "Cannot view Collabora Office documents with any Chromium Based Browser",
           "url": "https://forum.collaboraonline.com/t/cannot-view-collabora-office-documents-with-any-chromium-based-browser/5249",
-          "views": 80
+          "views": 81
+        },
+        {
+          "posts": 1,
+          "title": "Weblate stats: November 2026",
+          "url": "https://forum.collaboraonline.com/t/weblate-stats-november-2026/5275",
+          "views": 23
         }
       ],
-      "topics_30d": 46,
-      "total_posts": 10776,
-      "total_topics": 2305
+      "topics_30d": 44,
+      "total_posts": 10781,
+      "total_topics": 2306
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-22",
-    "to": "2026-12-22"
+    "from": "2026-11-23",
+    "to": "2026-12-23"
   },
   "source": "forum"
 }

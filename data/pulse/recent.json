@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-22T09:21:49Z",
+  "generated_at": "2026-12-23T08:58:36Z",
   "metrics": {
     "changes": [
       {
-        "number": 26288,
+        "number": 26507,
+        "owner": "Jan Holesovsky",
+        "subject": "android: Point the git hash in the About dialog to gerrit",
+        "submitted": "2026-12-23T08:53:16Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26507"
+      },
+      {
+        "number": 26547,
         "owner": "Mike Kaganski",
-        "subject": "loplugin:sallogareas: check the areas of KIT_INFO and KIT_WARN",
-        "submitted": "2026-12-22T09:00:40Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26288"
+        "subject": "sal: simplify sign handling in rtl_math_approxValue",
+        "submitted": "2026-12-23T08:11:25Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26547"
       },
       {
-        "number": 26222,
+        "number": 26538,
         "owner": "Mike Kaganski",
-        "subject": "browser: let a table row have no cells of its own",
-        "submitted": "2026-12-22T08:49:31Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26222"
+        "subject": "sal: drop pow from getN10Exp",
+        "submitted": "2026-12-23T07:23:57Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26538"
       },
       {
-        "number": 26393,
-        "owner": "Caolán McNamara",
-        "subject": "UnitBgSaveDialogAbort: hold the bgsave child, don't exit it",
-        "submitted": "2026-12-22T08:41:00Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26393"
+        "number": 26476,
+        "owner": "Emanuel Schorsch",
+        "subject": "tdf#173073 Fix mask polarity for grouped animations",
+        "submitted": "2026-12-23T07:21:20Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26476"
       },
       {
-        "number": 26229,
-        "owner": "Noel Grandin",
-        "subject": "speedup --convert-to docx ooo117016-1.odt II",
-        "submitted": "2026-12-22T08:30:16Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26229"
+        "number": 25989,
+        "owner": "Mike Kaganski",
+        "subject": "gbuild: rewrite a package filelist when its list of files changes",
+        "submitted": "2026-12-23T07:21:12Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25989"
       },
       {
-        "number": 26228,
-        "owner": "Noel Grandin",
-        "subject": "simplify SvxFont copy-constructor",
-        "submitted": "2026-12-22T08:30:16Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26228"
+        "number": 26534,
+        "owner": "Mike Kaganski",
+        "subject": "gbuild: recompile tarball objects when their flags change",
+        "submitted": "2026-12-23T07:20:07Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26534"
       },
       {
-        "number": 26227,
-        "owner": "Noel Grandin",
-        "subject": "speedup --convert-to docx ooo117016-1.odt",
-        "submitted": "2026-12-22T08:30:16Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26227"
+        "number": 26436,
+        "owner": "Bayram Çiçek",
+        "subject": "svx: keep the positions an outline preset sets",
+        "submitted": "2026-12-23T07:16:45Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26436"
       },
       {
-        "number": 26402,
-        "owner": "Kohei Yoshida",
-        "subject": "vector: Use a Version type with named special values",
-        "submitted": "2026-12-22T08:28:28Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26402"
-      },
-      {
-        "number": 26404,
-        "owner": "Miklos Vajna",
-        "subject": "engine configure: default to build without junit is already the case",
-        "submitted": "2026-12-22T08:25:31Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26404"
+        "number": 25820,
+        "owner": "Bayram Çiçek",
+        "subject": "Impress: show the outline button in Online",
+        "submitted": "2026-12-23T07:16:45Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25820"
       }
     ]
   },
