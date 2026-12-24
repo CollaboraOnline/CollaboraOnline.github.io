@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-23T08:58:36Z",
+  "generated_at": "2026-12-24T09:08:32Z",
   "metrics": {
     "changes": [
       {
-        "number": 26507,
-        "owner": "Jan Holesovsky",
-        "subject": "android: Point the git hash in the About dialog to gerrit",
-        "submitted": "2026-12-23T08:53:16Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26507"
-      },
-      {
-        "number": 26547,
-        "owner": "Mike Kaganski",
-        "subject": "sal: simplify sign handling in rtl_math_approxValue",
-        "submitted": "2026-12-23T08:11:25Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26547"
-      },
-      {
-        "number": 26538,
-        "owner": "Mike Kaganski",
-        "subject": "sal: drop pow from getN10Exp",
-        "submitted": "2026-12-23T07:23:57Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26538"
-      },
-      {
-        "number": 26476,
+        "number": 26692,
         "owner": "Emanuel Schorsch",
-        "subject": "tdf#173073 Fix mask polarity for grouped animations",
-        "submitted": "2026-12-23T07:21:20Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26476"
+        "subject": "tdf#174937: Center text vertically in label cells",
+        "submitted": "2026-12-24T08:56:08Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26692"
       },
       {
-        "number": 25989,
+        "number": 26689,
         "owner": "Mike Kaganski",
-        "subject": "gbuild: rewrite a package filelist when its list of files changes",
-        "submitted": "2026-12-23T07:21:12Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25989"
+        "subject": "Accept enums as the Style of LineDash and FillHatch",
+        "submitted": "2026-12-24T08:54:18Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26689"
       },
       {
-        "number": 26534,
-        "owner": "Mike Kaganski",
-        "subject": "gbuild: recompile tarball objects when their flags change",
-        "submitted": "2026-12-23T07:20:07Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26534"
+        "number": 26669,
+        "owner": "Kohei Yoshida",
+        "subject": "Drop more uses of GetDocumentShell() in accessibility code",
+        "submitted": "2026-12-24T08:52:21Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26669"
       },
       {
-        "number": 26436,
-        "owner": "Bayram Çiçek",
-        "subject": "svx: keep the positions an outline preset sets",
-        "submitted": "2026-12-23T07:16:45Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26436"
+        "number": 26668,
+        "owner": "Kohei Yoshida",
+        "subject": "Drop uses of GetDocumentShell() in accessibility and VBA code",
+        "submitted": "2026-12-24T08:51:24Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26668"
       },
       {
-        "number": 25820,
-        "owner": "Bayram Çiçek",
-        "subject": "Impress: show the outline button in Online",
-        "submitted": "2026-12-23T07:16:45Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25820"
+        "number": 25565,
+        "owner": "Shlok",
+        "subject": "browser: fix animations sidebar layout",
+        "submitted": "2026-12-24T08:29:22Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25565"
+      },
+      {
+        "number": 26691,
+        "owner": "Shlok",
+        "subject": "slideshow: announce slide content and animations in Presenter View",
+        "submitted": "2026-12-24T08:28:34Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26691"
+      },
+      {
+        "number": 26659,
+        "owner": "Darshan-Upadhyay",
+        "subject": "browser: show the loading bar for every document rename",
+        "submitted": "2026-12-24T08:10:22Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26659"
+      },
+      {
+        "number": 25442,
+        "owner": "Méven",
+        "subject": "COKit: remove the SHAPE_INNER_TEXT callback",
+        "submitted": "2026-12-24T07:31:00Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25442"
       }
     ]
   },

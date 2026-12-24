@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-23T08:58:33Z",
+  "generated_at": "2026-12-24T09:08:29Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 109,
-      "posts_30d": 222,
+      "active_users_30d": 106,
+      "posts_30d": 230,
       "top_topics_monthly": [
         {
           "posts": 1,
           "title": "Collabora Office for Desktop is now enterprise-ready on Windows, macOS and Linux",
           "url": "https://forum.collaboraonline.com/t/collabora-office-for-desktop-is-now-enterprise-ready-on-windows-macos-and-linux/5313",
-          "views": 37
+          "views": 38
         },
         {
           "posts": 1,
@@ -21,30 +21,30 @@
           "posts": 1,
           "title": "Collabora Office for Web 26.04.6.3 is here: Slide Sync and more 🎉",
           "url": "https://forum.collaboraonline.com/t/collabora-office-for-web-26-04-6-3-is-here-slide-sync-and-more/5283",
-          "views": 40
+          "views": 41
         },
         {
           "posts": 6,
           "title": "Cannot view Collabora Office documents with any Chromium Based Browser",
           "url": "https://forum.collaboraonline.com/t/cannot-view-collabora-office-documents-with-any-chromium-based-browser/5249",
-          "views": 81
+          "views": 82
         },
         {
-          "posts": 1,
-          "title": "Weblate stats: November 2026",
-          "url": "https://forum.collaboraonline.com/t/weblate-stats-november-2026/5275",
-          "views": 23
+          "posts": 7,
+          "title": "Cannot sent a patch to Gerrit",
+          "url": "https://forum.collaboraonline.com/t/cannot-sent-a-patch-to-gerrit/5287",
+          "views": 78
         }
       ],
-      "topics_30d": 44,
-      "total_posts": 10781,
-      "total_topics": 2306
+      "topics_30d": 45,
+      "total_posts": 10795,
+      "total_topics": 2308
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-23",
-    "to": "2026-12-23"
+    "from": "2026-11-24",
+    "to": "2026-12-24"
   },
   "source": "forum"
 }
