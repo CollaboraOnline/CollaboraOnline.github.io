@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T09:08:31Z",
+  "generated_at": "2026-12-25T09:19:55Z",
   "metrics": {
     "components": 70,
     "languages": 100,
-    "total_strings": 1811596,
+    "total_strings": 1812366,
     "translated_percent": 82.5
   },
   "source": "weblate"

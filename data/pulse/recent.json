@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-24T09:08:32Z",
+  "generated_at": "2026-12-25T09:19:57Z",
   "metrics": {
     "changes": [
       {
-        "number": 26692,
+        "number": 26655,
+        "owner": "Caolán McNamara",
+        "subject": "don't let another thread run an OLE component that is still loading",
+        "submitted": "2026-12-25T09:16:05Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26655"
+      },
+      {
+        "number": 26739,
+        "owner": "Henry Castro",
+        "subject": "cypress: test renaming a master from the tab and the slide pane",
+        "submitted": "2026-12-24T21:17:22Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26739"
+      },
+      {
+        "number": 26738,
+        "owner": "Henry Castro",
+        "subject": "sd: qa: test that the Rename Master dialog is async",
+        "submitted": "2026-12-24T21:17:17Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26738"
+      },
+      {
+        "number": 26768,
+        "owner": "Caolán McNamara",
+        "subject": "don't apply a row's default cell style to the rows after it",
+        "submitted": "2026-12-24T20:15:53Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26768"
+      },
+      {
+        "number": 26753,
+        "owner": "Caolán McNamara",
+        "subject": "CheckLinkFormulaNeedingCheck() for colour scale expressions",
+        "submitted": "2026-12-24T17:59:47Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26753"
+      },
+      {
+        "number": 26743,
+        "owner": "Caolán McNamara",
+        "subject": "sc: use saturating_cast for the count of a top values filter",
+        "submitted": "2026-12-24T17:54:55Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26743"
+      },
+      {
+        "number": 26751,
+        "owner": "Kohei Yoshida",
+        "subject": "Use sc::Address2D for the kit freeze cell in ScTable",
+        "submitted": "2026-12-24T17:43:50Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26751"
+      },
+      {
+        "number": 26752,
         "owner": "Emanuel Schorsch",
-        "subject": "tdf#174937: Center text vertically in label cells",
-        "submitted": "2026-12-24T08:56:08Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26692"
-      },
-      {
-        "number": 26689,
-        "owner": "Mike Kaganski",
-        "subject": "Accept enums as the Style of LineDash and FillHatch",
-        "submitted": "2026-12-24T08:54:18Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26689"
-      },
-      {
-        "number": 26669,
-        "owner": "Kohei Yoshida",
-        "subject": "Drop more uses of GetDocumentShell() in accessibility code",
-        "submitted": "2026-12-24T08:52:21Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26669"
-      },
-      {
-        "number": 26668,
-        "owner": "Kohei Yoshida",
-        "subject": "Drop uses of GetDocumentShell() in accessibility and VBA code",
-        "submitted": "2026-12-24T08:51:24Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26668"
-      },
-      {
-        "number": 25565,
-        "owner": "Shlok",
-        "subject": "browser: fix animations sidebar layout",
-        "submitted": "2026-12-24T08:29:22Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25565"
-      },
-      {
-        "number": 26691,
-        "owner": "Shlok",
-        "subject": "slideshow: announce slide content and animations in Presenter View",
-        "submitted": "2026-12-24T08:28:34Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26691"
-      },
-      {
-        "number": 26659,
-        "owner": "Darshan-Upadhyay",
-        "subject": "browser: show the loading bar for every document rename",
-        "submitted": "2026-12-24T08:10:22Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26659"
-      },
-      {
-        "number": 25442,
-        "owner": "Méven",
-        "subject": "COKit: remove the SHAPE_INNER_TEXT callback",
-        "submitted": "2026-12-24T07:31:00Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25442"
+        "subject": "tdf#172136 svx: keep AutoFit text in narrow frames",
+        "submitted": "2026-12-24T17:42:56Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26752"
       }
     ]
   },
