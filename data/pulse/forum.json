@@ -1,21 +1,15 @@
 {
-  "generated_at": "2026-12-25T09:19:53Z",
+  "generated_at": "2026-12-26T08:54:23Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 108,
-      "posts_30d": 223,
+      "active_users_30d": 105,
+      "posts_30d": 219,
       "top_topics_monthly": [
-        {
-          "posts": 10,
-          "title": "Delays and Bugs",
-          "url": "https://forum.collaboraonline.com/t/delays-and-bugs/5361",
-          "views": 40
-        },
         {
           "posts": 1,
           "title": "Collabora Office for Desktop is now enterprise-ready on Windows, macOS and Linux",
           "url": "https://forum.collaboraonline.com/t/collabora-office-for-desktop-is-now-enterprise-ready-on-windows-macos-and-linux/5313",
-          "views": 38
+          "views": 40
         },
         {
           "posts": 1,
@@ -33,18 +27,24 @@
           "posts": 7,
           "title": "Cannot sent a patch to Gerrit",
           "url": "https://forum.collaboraonline.com/t/cannot-sent-a-patch-to-gerrit/5287",
-          "views": 78
+          "views": 79
+        },
+        {
+          "posts": 1,
+          "title": "Weblate stats: November 2026",
+          "url": "https://forum.collaboraonline.com/t/weblate-stats-november-2026/5275",
+          "views": 23
         }
       ],
-      "topics_30d": 43,
-      "total_posts": 10803,
-      "total_topics": 2308
+      "topics_30d": 42,
+      "total_posts": 10809,
+      "total_topics": 2309
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-25",
-    "to": "2026-12-25"
+    "from": "2026-11-26",
+    "to": "2026-12-26"
   },
   "source": "forum"
 }

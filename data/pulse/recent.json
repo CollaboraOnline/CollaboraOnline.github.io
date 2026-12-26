@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-25T09:19:57Z",
+  "generated_at": "2026-12-26T08:54:27Z",
   "metrics": {
     "changes": [
       {
-        "number": 26655,
-        "owner": "Caolán McNamara",
-        "subject": "don't let another thread run an OLE component that is still loading",
-        "submitted": "2026-12-25T09:16:05Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26655"
+        "number": 26826,
+        "owner": "Noel Grandin",
+        "subject": "cool#15927 move css::xml::xpath::* to cpo::xml::xpath namespace",
+        "submitted": "2026-12-26T08:35:45Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26826"
       },
       {
-        "number": 26739,
-        "owner": "Henry Castro",
-        "subject": "cypress: test renaming a master from the tab and the slide pane",
-        "submitted": "2026-12-24T21:17:22Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26739"
+        "number": 26848,
+        "owner": "Mike Kaganski",
+        "subject": "sd: keep a pasted spreadsheet range inside the slide",
+        "submitted": "2026-12-26T08:34:49Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26848"
       },
       {
-        "number": 26738,
-        "owner": "Henry Castro",
-        "subject": "sd: qa: test that the Rename Master dialog is async",
-        "submitted": "2026-12-24T21:17:17Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26738"
+        "number": 26847,
+        "owner": "Mike Kaganski",
+        "subject": "Fix testTdf134553 in Kit builds",
+        "submitted": "2026-12-26T08:34:33Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26847"
       },
       {
-        "number": 26768,
-        "owner": "Caolán McNamara",
-        "subject": "don't apply a row's default cell style to the rows after it",
-        "submitted": "2026-12-24T20:15:53Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26768"
+        "number": 26840,
+        "owner": "Mike Kaganski",
+        "subject": "Use a bundled font in the testTableStyleRotatedText document",
+        "submitted": "2026-12-26T08:32:32Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26840"
       },
       {
-        "number": 26753,
-        "owner": "Caolán McNamara",
-        "subject": "CheckLinkFormulaNeedingCheck() for colour scale expressions",
-        "submitted": "2026-12-24T17:59:47Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26753"
+        "number": 26838,
+        "owner": "Mike Kaganski",
+        "subject": "sw: remove CRs too from the HTML sent to translation",
+        "submitted": "2026-12-26T08:30:18Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26838"
       },
       {
-        "number": 26743,
-        "owner": "Caolán McNamara",
-        "subject": "sc: use saturating_cast for the count of a top values filter",
-        "submitted": "2026-12-24T17:54:55Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26743"
+        "number": 26839,
+        "owner": "Shlok",
+        "subject": "browser: a11y: improve visual distinction of disabled toolbar items",
+        "submitted": "2026-12-26T08:06:02Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26839"
       },
       {
-        "number": 26751,
-        "owner": "Kohei Yoshida",
-        "subject": "Use sc::Address2D for the kit freeze cell in ScTable",
-        "submitted": "2026-12-24T17:43:50Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26751"
+        "number": 26708,
+        "owner": "Mike Kaganski",
+        "subject": "browser: don't touch mocha_tests/main.ts in the build",
+        "submitted": "2026-12-25T19:39:07Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26708"
       },
       {
-        "number": 26752,
-        "owner": "Emanuel Schorsch",
-        "subject": "tdf#172136 svx: keep AutoFit text in narrow frames",
-        "submitted": "2026-12-24T17:42:56Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26752"
+        "number": 23409,
+        "owner": "Armin Le Grand",
+        "subject": "Send pictures of 3D scenes at the size they are drawn in vector",
+        "submitted": "2026-12-03T09:30:39Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23409"
       }
     ]
   },
