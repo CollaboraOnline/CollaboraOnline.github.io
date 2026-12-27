@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-26T08:54:27Z",
+  "generated_at": "2026-12-27T09:11:58Z",
   "metrics": {
     "changes": [
       {
-        "number": 26826,
+        "number": 26856,
+        "owner": "Mike Kaganski",
+        "subject": "Show the pictures an SVG links to in the CODA app, too",
+        "submitted": "2026-12-27T08:09:08Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26856"
+      },
+      {
+        "number": 26879,
         "owner": "Noel Grandin",
-        "subject": "cool#15927 move css::xml::xpath::* to cpo::xml::xpath namespace",
-        "submitted": "2026-12-26T08:35:45Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26826"
+        "subject": "cool#15927 move css::xml::* to cpo::xml:: namespace",
+        "submitted": "2026-12-27T07:46:38Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26879"
       },
       {
-        "number": 26848,
-        "owner": "Mike Kaganski",
-        "subject": "sd: keep a pasted spreadsheet range inside the slide",
-        "submitted": "2026-12-26T08:34:49Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26848"
+        "number": 26878,
+        "owner": "Noel Grandin",
+        "subject": "cool#15927 clean up some formatting in offapi/",
+        "submitted": "2026-12-27T07:44:57Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26878"
       },
       {
-        "number": 26847,
-        "owner": "Mike Kaganski",
-        "subject": "Fix testTdf134553 in Kit builds",
-        "submitted": "2026-12-26T08:34:33Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26847"
+        "number": 26874,
+        "owner": "Caolán McNamara",
+        "subject": "crashtesting: only show the alias button once the view has its shell",
+        "submitted": "2026-12-27T07:36:32Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26874"
       },
       {
-        "number": 26840,
-        "owner": "Mike Kaganski",
-        "subject": "Use a bundled font in the testTableStyleRotatedText document",
-        "submitted": "2026-12-26T08:32:32Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26840"
+        "number": 26863,
+        "owner": "Caolán McNamara",
+        "subject": "crashtesting: float a DOC table whose first cell starts with a nested table",
+        "submitted": "2026-12-27T07:23:25Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26863"
       },
       {
-        "number": 26838,
-        "owner": "Mike Kaganski",
-        "subject": "sw: remove CRs too from the HTML sent to translation",
-        "submitted": "2026-12-26T08:30:18Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26838"
+        "number": 26862,
+        "owner": "Caolán McNamara",
+        "subject": "crashtesting: only write a table position to DOC for the outermost table",
+        "submitted": "2026-12-27T07:23:25Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26862"
       },
       {
-        "number": 26839,
-        "owner": "Shlok",
-        "subject": "browser: a11y: improve visual distinction of disabled toolbar items",
-        "submitted": "2026-12-26T08:06:02Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26839"
+        "number": 26875,
+        "owner": "Caolán McNamara",
+        "subject": "crashtesting: skip flys of cut endnotes when placing a table",
+        "submitted": "2026-12-27T07:22:57Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26875"
       },
       {
-        "number": 26708,
-        "owner": "Mike Kaganski",
-        "subject": "browser: don't touch mocha_tests/main.ts in the build",
-        "submitted": "2026-12-25T19:39:07Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26708"
-      },
-      {
-        "number": 23409,
-        "owner": "Armin Le Grand",
-        "subject": "Send pictures of 3D scenes at the size they are drawn in vector",
-        "submitted": "2026-12-03T09:30:39Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23409"
+        "number": 23605,
+        "owner": "Stephan Bergmann",
+        "subject": "Let a HostFilter::Scope limit the checks on its thread to a single origin",
+        "submitted": "2026-12-04T11:00:04Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/23605"
       }
     ]
   },
