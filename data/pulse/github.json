@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T09:11:41Z",
+  "generated_at": "2026-12-28T10:07:12Z",
   "metrics": {
     "active_authors_30d": 3,
     "commits_30d": 4,
     "easy_hacks_open": 98,
     "forks": 1018,
     "issues_closed_30d": 54,
-    "issues_opened_30d": 84,
-    "open_issues": 909,
+    "issues_opened_30d": 83,
+    "open_issues": 908,
     "open_prs": 4,
     "prs_merged_30d": 2,
     "prs_opened_30d": 4,
@@ -47,8 +47,8 @@
   },
   "period": {
     "days": 30,
-    "from": "2026-11-27",
-    "to": "2026-12-27"
+    "from": "2026-11-28",
+    "to": "2026-12-28"
   },
   "source": "github"
 }

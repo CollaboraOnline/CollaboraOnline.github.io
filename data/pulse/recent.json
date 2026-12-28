@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-27T09:11:58Z",
+  "generated_at": "2026-12-28T10:07:28Z",
   "metrics": {
     "changes": [
       {
-        "number": 26856,
+        "number": 26303,
+        "owner": "Karthik Godha",
+        "subject": "mobile: Fix the target button of the hyperlink dialog",
+        "submitted": "2026-12-28T09:57:35Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26303"
+      },
+      {
+        "number": 26936,
         "owner": "Mike Kaganski",
-        "subject": "Show the pictures an SVG links to in the CODA app, too",
-        "submitted": "2026-12-27T08:09:08Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26856"
+        "subject": "svgio: drop the length parameter of the read* helpers",
+        "submitted": "2026-12-28T09:57:14Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26936"
       },
       {
-        "number": 26879,
-        "owner": "Noel Grandin",
-        "subject": "cool#15927 move css::xml::* to cpo::xml:: namespace",
-        "submitted": "2026-12-27T07:46:38Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26879"
+        "number": 26935,
+        "owner": "Mike Kaganski",
+        "subject": "svgio: make copy* helpers return the copied count, too",
+        "submitted": "2026-12-28T09:57:14Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26935"
       },
       {
-        "number": 26878,
-        "owner": "Noel Grandin",
-        "subject": "cool#15927 clean up some formatting in offapi/",
-        "submitted": "2026-12-27T07:44:57Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26878"
+        "number": 26934,
+        "owner": "Mike Kaganski",
+        "subject": "svgio: make skip_char variadic, and return the skipped count",
+        "submitted": "2026-12-28T09:57:14Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26934"
       },
       {
-        "number": 26874,
+        "number": 26933,
+        "owner": "Mike Kaganski",
+        "subject": "svgio: don't read past the end of a truncated url( or rgb value",
+        "submitted": "2026-12-28T09:57:14Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26933"
+      },
+      {
+        "number": 26932,
+        "owner": "Mike Kaganski",
+        "subject": "svgio: don't hang on a feColorMatrix value that is not a number",
+        "submitted": "2026-12-28T09:57:14Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26932"
+      },
+      {
+        "number": 26851,
+        "owner": "Mike Kaganski",
+        "subject": "browser: focus the loading overlay for a screen reader",
+        "submitted": "2026-12-28T09:56:44Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26851"
+      },
+      {
+        "number": 26919,
         "owner": "Caolán McNamara",
-        "subject": "crashtesting: only show the alias button once the view has its shell",
-        "submitted": "2026-12-27T07:36:32Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26874"
-      },
-      {
-        "number": 26863,
-        "owner": "Caolán McNamara",
-        "subject": "crashtesting: float a DOC table whose first cell starts with a nested table",
-        "submitted": "2026-12-27T07:23:25Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26863"
-      },
-      {
-        "number": 26862,
-        "owner": "Caolán McNamara",
-        "subject": "crashtesting: only write a table position to DOC for the outermost table",
-        "submitted": "2026-12-27T07:23:25Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26862"
-      },
-      {
-        "number": 26875,
-        "owner": "Caolán McNamara",
-        "subject": "crashtesting: skip flys of cut endnotes when placing a table",
-        "submitted": "2026-12-27T07:22:57Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26875"
-      },
-      {
-        "number": 23605,
-        "owner": "Stephan Bergmann",
-        "subject": "Let a HostFilter::Scope limit the checks on its thread to a single origin",
-        "submitted": "2026-12-04T11:00:04Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/23605"
+        "subject": "crashtesting: avoid font file names in ODF that differ only by case",
+        "submitted": "2026-12-28T09:52:17Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26919"
       }
     ]
   },

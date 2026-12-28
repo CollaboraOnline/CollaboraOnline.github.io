@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-27T09:11:55Z",
+  "generated_at": "2026-12-28T10:07:25Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 108,
-      "posts_30d": 220,
+      "active_users_30d": 107,
+      "posts_30d": 217,
       "top_topics_monthly": [
         {
           "posts": 1,
           "title": "Collabora Office for Desktop is now enterprise-ready on Windows, macOS and Linux",
           "url": "https://forum.collaboraonline.com/t/collabora-office-for-desktop-is-now-enterprise-ready-on-windows-macos-and-linux/5313",
-          "views": 41
+          "views": 42
         },
         {
           "posts": 1,
           "title": "Community update: Hack on Collabora Office from your browser - one click",
           "url": "https://forum.collaboraonline.com/t/community-update-hack-on-collabora-office-from-your-browser-one-click/5335",
-          "views": 68
+          "views": 69
         },
         {
           "posts": 1,
           "title": "Collabora Office for Web 26.04.6.3 is here: Slide Sync and more 🎉",
           "url": "https://forum.collaboraonline.com/t/collabora-office-for-web-26-04-6-3-is-here-slide-sync-and-more/5283",
-          "views": 42
+          "views": 43
         },
         {
           "posts": 7,
           "title": "Cannot sent a patch to Gerrit",
           "url": "https://forum.collaboraonline.com/t/cannot-sent-a-patch-to-gerrit/5287",
-          "views": 79
+          "views": 80
         },
         {
           "posts": 1,
@@ -36,15 +36,15 @@
           "views": 23
         }
       ],
-      "topics_30d": 42,
-      "total_posts": 10810,
-      "total_topics": 2309
+      "topics_30d": 43,
+      "total_posts": 10813,
+      "total_topics": 2310
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-27",
-    "to": "2026-12-27"
+    "from": "2026-11-28",
+    "to": "2026-12-28"
   },
   "source": "forum"
 }
