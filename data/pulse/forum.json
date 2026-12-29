@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T10:07:25Z",
+  "generated_at": "2026-12-29T09:52:01Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 107,
-      "posts_30d": 217,
+      "active_users_30d": 110,
+      "posts_30d": 210,
       "top_topics_monthly": [
         {
           "posts": 1,
@@ -27,7 +27,7 @@
           "posts": 7,
           "title": "Cannot sent a patch to Gerrit",
           "url": "https://forum.collaboraonline.com/t/cannot-sent-a-patch-to-gerrit/5287",
-          "views": 80
+          "views": 81
         },
         {
           "posts": 1,
@@ -36,15 +36,15 @@
           "views": 23
         }
       ],
-      "topics_30d": 43,
-      "total_posts": 10813,
-      "total_topics": 2310
+      "topics_30d": 44,
+      "total_posts": 10815,
+      "total_topics": 2311
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-28",
-    "to": "2026-12-28"
+    "from": "2026-11-29",
+    "to": "2026-12-29"
   },
   "source": "forum"
 }

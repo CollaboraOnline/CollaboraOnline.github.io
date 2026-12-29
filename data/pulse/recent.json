@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-28T10:07:28Z",
+  "generated_at": "2026-12-29T09:52:05Z",
   "metrics": {
     "changes": [
       {
-        "number": 26303,
-        "owner": "Karthik Godha",
-        "subject": "mobile: Fix the target button of the hyperlink dialog",
-        "submitted": "2026-12-28T09:57:35Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26303"
+        "number": 25889,
+        "owner": "Năstasie Raul-Ionuț",
+        "subject": "a11y: remove button arrows as focus stops when they have the same effect",
+        "submitted": "2026-12-29T09:16:45Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25889"
       },
       {
-        "number": 26936,
+        "number": 26361,
+        "owner": "Andreas_K",
+        "subject": "NB Writer ReferencesTab update",
+        "submitted": "2026-12-29T08:29:19Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26361"
+      },
+      {
+        "number": 27017,
+        "owner": "Szymon Kłos",
+        "subject": "qt: Test the WebGL setting with has_value()",
+        "submitted": "2026-12-29T07:55:40Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27017"
+      },
+      {
+        "number": 26974,
         "owner": "Mike Kaganski",
-        "subject": "svgio: drop the length parameter of the read* helpers",
-        "submitted": "2026-12-28T09:57:14Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26936"
+        "subject": "browser: don't run eslint on compiled admin files",
+        "submitted": "2026-12-29T07:42:53Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26974"
       },
       {
-        "number": 26935,
+        "number": 26973,
         "owner": "Mike Kaganski",
-        "subject": "svgio: make copy* helpers return the copied count, too",
-        "submitted": "2026-12-28T09:57:14Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26935"
+        "subject": "browser: check TypeScript files in out-of-tree make eslint",
+        "submitted": "2026-12-29T07:42:53Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26973"
       },
       {
-        "number": 26934,
-        "owner": "Mike Kaganski",
-        "subject": "svgio: make skip_char variadic, and return the skipped count",
-        "submitted": "2026-12-28T09:57:14Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26934"
-      },
-      {
-        "number": 26933,
-        "owner": "Mike Kaganski",
-        "subject": "svgio: don't read past the end of a truncated url( or rgb value",
-        "submitted": "2026-12-28T09:57:14Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26933"
-      },
-      {
-        "number": 26932,
-        "owner": "Mike Kaganski",
-        "subject": "svgio: don't hang on a feColorMatrix value that is not a number",
-        "submitted": "2026-12-28T09:57:14Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26932"
-      },
-      {
-        "number": 26851,
-        "owner": "Mike Kaganski",
-        "subject": "browser: focus the loading overlay for a screen reader",
-        "submitted": "2026-12-28T09:56:44Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26851"
-      },
-      {
-        "number": 26919,
+        "number": 25656,
         "owner": "Caolán McNamara",
-        "subject": "crashtesting: avoid font file names in ODF that differ only by case",
-        "submitted": "2026-12-28T09:52:17Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26919"
+        "subject": "wsd: look up the downloaded document with findFileInJail",
+        "submitted": "2026-12-29T07:17:56Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/25656"
+      },
+      {
+        "number": 26959,
+        "owner": "Szymon Kłos",
+        "subject": "impress: show caret on light slide in dark mode",
+        "submitted": "2026-12-29T07:16:59Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26959"
+      },
+      {
+        "number": 27006,
+        "owner": "Caolán McNamara",
+        "subject": "keep an operator name in the text of a DOCX formula as text",
+        "submitted": "2026-12-29T07:09:16Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27006"
       }
     ]
   },
