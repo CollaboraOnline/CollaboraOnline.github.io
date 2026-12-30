@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-29T09:52:05Z",
+  "generated_at": "2026-12-30T09:42:22Z",
   "metrics": {
     "changes": [
       {
-        "number": 25889,
-        "owner": "Năstasie Raul-Ionuț",
-        "subject": "a11y: remove button arrows as focus stops when they have the same effect",
-        "submitted": "2026-12-29T09:16:45Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25889"
+        "number": 22355,
+        "owner": "Bayram Çiçek",
+        "subject": "view mode: add a setting to turn off the mode switch",
+        "submitted": "2026-12-30T09:19:05Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/22355"
       },
       {
-        "number": 26361,
-        "owner": "Andreas_K",
-        "subject": "NB Writer ReferencesTab update",
-        "submitted": "2026-12-29T08:29:19Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26361"
+        "number": 26726,
+        "owner": "Pranam Lashkari",
+        "subject": "browser: add Duplicate Section to the slide section menu",
+        "submitted": "2026-12-30T08:31:26Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26726"
       },
       {
-        "number": 27017,
-        "owner": "Szymon Kłos",
-        "subject": "qt: Test the WebGL setting with has_value()",
-        "submitted": "2026-12-29T07:55:40Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27017"
+        "number": 26725,
+        "owner": "Pranam Lashkari",
+        "subject": "sd: add a command that duplicates a slide section",
+        "submitted": "2026-12-30T08:31:26Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26725"
       },
       {
-        "number": 26974,
+        "number": 27007,
+        "owner": "Parth Raiyani",
+        "subject": "a11y: announce users who join and leave the document",
+        "submitted": "2026-12-30T08:10:31Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27007"
+      },
+      {
+        "number": 27107,
         "owner": "Mike Kaganski",
-        "subject": "browser: don't run eslint on compiled admin files",
-        "submitted": "2026-12-29T07:42:53Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26974"
+        "subject": "Print the repainted areas when testPasteInvalidateNumRules fails",
+        "submitted": "2026-12-30T07:42:38Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27107"
       },
       {
-        "number": 26973,
+        "number": 27104,
         "owner": "Mike Kaganski",
-        "subject": "browser: check TypeScript files in out-of-tree make eslint",
-        "submitted": "2026-12-29T07:42:53Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26973"
+        "subject": "Use a bundled font in the testMTextLayout drawing",
+        "submitted": "2026-12-30T07:42:31Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27104"
       },
       {
-        "number": 25656,
-        "owner": "Caolán McNamara",
-        "subject": "wsd: look up the downloaded document with findFileInJail",
-        "submitted": "2026-12-29T07:17:56Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25656"
+        "number": 27032,
+        "owner": "Mike Kaganski",
+        "subject": "mocha: fix the backstage tests for a bundled page",
+        "submitted": "2026-12-30T07:23:58Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27032"
       },
       {
-        "number": 26959,
-        "owner": "Szymon Kłos",
-        "subject": "impress: show caret on light slide in dark mode",
-        "submitted": "2026-12-29T07:16:59Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26959"
-      },
-      {
-        "number": 27006,
-        "owner": "Caolán McNamara",
-        "subject": "keep an operator name in the text of a DOCX formula as text",
-        "submitted": "2026-12-29T07:09:16Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27006"
+        "number": 26928,
+        "owner": "Parth Raiyani",
+        "subject": "cypress: check that Tab reaches the buttons below the slides",
+        "submitted": "2026-12-30T06:06:38Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26928"
       }
     ]
   },

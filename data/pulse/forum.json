@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-29T09:52:01Z",
+  "generated_at": "2026-12-30T09:42:18Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 110,
-      "posts_30d": 210,
+      "active_users_30d": 112,
+      "posts_30d": 211,
       "top_topics_monthly": [
         {
           "posts": 1,
           "title": "Collabora Office for Desktop is now enterprise-ready on Windows, macOS and Linux",
           "url": "https://forum.collaboraonline.com/t/collabora-office-for-desktop-is-now-enterprise-ready-on-windows-macos-and-linux/5313",
-          "views": 42
+          "views": 43
         },
         {
           "posts": 1,
           "title": "Community update: Hack on Collabora Office from your browser - one click",
           "url": "https://forum.collaboraonline.com/t/community-update-hack-on-collabora-office-from-your-browser-one-click/5335",
-          "views": 69
+          "views": 70
         },
         {
           "posts": 1,
           "title": "Collabora Office for Web 26.04.6.3 is here: Slide Sync and more 🎉",
           "url": "https://forum.collaboraonline.com/t/collabora-office-for-web-26-04-6-3-is-here-slide-sync-and-more/5283",
-          "views": 43
+          "views": 44
         },
         {
           "posts": 7,
@@ -36,15 +36,15 @@
           "views": 23
         }
       ],
-      "topics_30d": 44,
-      "total_posts": 10815,
-      "total_topics": 2311
+      "topics_30d": 45,
+      "total_posts": 10817,
+      "total_topics": 2312
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-29",
-    "to": "2026-12-29"
+    "from": "2026-11-30",
+    "to": "2026-12-30"
   },
   "source": "forum"
 }
