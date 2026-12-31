@@ -25,10 +25,10 @@ A great way to get started, explore ideas, and contribute long-term (like during
       All students & developers are welcome to participate in this effort and learn with mentors along the way.
     </p>
     <p>
-      We are welcoming contributions under the <a href="https://github.com/CollaboraOnline/online.mirror/blob/main/README.CONTRIBUTING.md">Online Contributor Representation & Certificate of Origin v1.0</a>. Additional information on <a href="https://github.com/CollaboraOnline/online.mirror/blob/main/CONTRIBUTING.md">contributing</a> might also be useful.
+      We are welcoming contributions under the <a href="https://developercertificate.org/">Developer Certificate of Origin</a>. The <a href="https://github.com/CollaboraOnline/online.mirror/blob/main/CONTRIBUTING.md">contributing guide</a> explains how to sign off your commits.
     </p>
     <p>
-      Would you like to participate? Send an e-mail with subject "Internship: Ideas page, Collabora Online". Feel free to drop a couple of lines about you :).
+      Would you like to participate? Send an e-mail to <a href="mailto:hello@collaboraoffice.com">hello@collaboraoffice.com</a> with subject "Internship: Ideas page, Collabora Online". Feel free to drop a couple of lines about you :).
     </p>
   </div>
 </div>

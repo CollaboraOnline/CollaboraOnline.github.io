@@ -193,7 +193,7 @@ donor funded code is present in Online.
 Great point! Many translators have made important contributions. While Online
 represents only one hundredth of the strings that LibreOffice has, it re-uses
 many translations from the core too. We try to extract translators names to
-[credit their hard work]({{< relref "translate.md#Credits" >}}), which is much
+[credit their hard work]({{< relref "translate.md#credits" >}}), which is much
 appreciated.
 Of course we prepared the vital [translation environment](https://collaboraonline.github.io/post/translate/)
 and are already merging changes.
@@ -245,8 +245,8 @@ More details are in the
 {{< faq-date added="2020-10-01" added_commit="c18a9d2" >}}
 
 It seems not; this turns out to be reasonably common. Checkout
-[OSSIIs](https://github.com/OSSII/oxool-community) [version](https://www.ossii.com.tw/product/online).
-Or [Zimbra Docs](https://www.zimbra.com/email-server-software/zimbra-docs/)
+[OSSIIs](https://github.com/OSSII/oxool-community) [version](https://www.ossii.com.tw/).
+Or Zimbra Docs
 (with no contributions back), and there are other examples.
 Clearly having a team of engineers with wide experience, who contribute
 to the code behind the version you choose is important.
