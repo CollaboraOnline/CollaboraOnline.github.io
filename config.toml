@@ -27,7 +27,7 @@ theme = "hugo-theme-chunky-poster"
   [[menu.main]]
     identifier = "code-on-gerrit"
     name = "Code on Gerrit"
-    url = "https://gerrit.collaboraoffice.com/plugins/gitiles/online"
+    url = "https://gerrit.collaboraoffice.com/q/project:online+status:open"
     weight = 3
   [[menu.main]]
     identifier = "issues-on-github"

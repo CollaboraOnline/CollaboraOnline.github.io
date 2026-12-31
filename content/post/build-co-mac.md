@@ -205,4 +205,4 @@ the **TestFlight preview build**:
 
 </section>
 
-{{< edit-button href="https://gerrit.collaboraoffice.com/plugins/gitiles/online/+/refs/heads/main/macos/README.md" name="Edit page" >}}
+{{< edit-button href="https://github.com/CollaboraOnline/online.mirror/blob/main/macos/README.md" name="Edit page" >}}

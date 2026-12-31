@@ -154,4 +154,4 @@ xcrun simctl launch booted com.collabora.office.Mobile
 
 `xcrun simctl list devices available` shows the simulators you can boot, and the last argument of the last command is the bundle ID that `configure` was given. To open a document in the running app, pass its file URL to `xcrun simctl openurl booted`.
 
-{{< edit-button href="https://gerrit.collaboraoffice.com/plugins/gitiles/online/+/refs/heads/main/ios/README.md" name="Edit page" >}}
+{{< edit-button href="https://github.com/CollaboraOnline/online.mirror/blob/main/ios/README.md" name="Edit page" >}}

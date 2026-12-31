@@ -241,4 +241,4 @@ If you just want a **pre-built snapshot for Windows**, you can download it here:
 
 </section>
 
-{{< edit-button href="https://gerrit.collaboraoffice.com/plugins/gitiles/online/+/refs/heads/main/windows/coda/README.md" name="Edit page" >}}
+{{< edit-button href="https://github.com/CollaboraOnline/online.mirror/blob/main/windows/coda/README.md" name="Edit page" >}}
