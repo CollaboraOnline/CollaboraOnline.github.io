@@ -319,4 +319,4 @@ console warnings and errors that contain file and line information.
 
 </section>
 
-{{< edit-button href="https://gerrit.collaboraoffice.com/plugins/gitiles/online/+/refs/heads/main/qt/README.md" name="Edit page" >}}
+{{< edit-button href="https://github.com/CollaboraOnline/online.mirror/blob/main/qt/README.md" name="Edit page" >}}

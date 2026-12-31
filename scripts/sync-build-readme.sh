@@ -25,11 +25,11 @@ MARKER_END="<!-- build-doc-end -->"
 # One line per page. The fields are separated by a pipe:
 #   header stub | README path in the source repository | output page | Edit-button link
 PAGES=(
-  "scripts/build-headers/co-mac.header|macos/README.md|content/post/build-co-mac.md|https://gerrit.collaboraoffice.com/plugins/gitiles/online/+/refs/heads/main/macos/README.md"
-  "scripts/build-headers/co-linux.header|qt/README.md|content/post/build-co-linux.md|https://gerrit.collaboraoffice.com/plugins/gitiles/online/+/refs/heads/main/qt/README.md"
-  "scripts/build-headers/co-windows.header|windows/coda/README.md|content/post/build-co-windows.md|https://gerrit.collaboraoffice.com/plugins/gitiles/online/+/refs/heads/main/windows/coda/README.md"
-  "scripts/build-headers/code-ios.header|ios/README.md|content/post/build-code-ios.md|https://gerrit.collaboraoffice.com/plugins/gitiles/online/+/refs/heads/main/ios/README.md"
-  "scripts/build-headers/code-android.header|android/README.md|content/post/build-code-android.md|https://gerrit.collaboraoffice.com/plugins/gitiles/online/+/refs/heads/main/android/README.md"
+  "scripts/build-headers/co-mac.header|macos/README.md|content/post/build-co-mac.md|https://github.com/CollaboraOnline/online.mirror/blob/main/macos/README.md"
+  "scripts/build-headers/co-linux.header|qt/README.md|content/post/build-co-linux.md|https://github.com/CollaboraOnline/online.mirror/blob/main/qt/README.md"
+  "scripts/build-headers/co-windows.header|windows/coda/README.md|content/post/build-co-windows.md|https://github.com/CollaboraOnline/online.mirror/blob/main/windows/coda/README.md"
+  "scripts/build-headers/code-ios.header|ios/README.md|content/post/build-code-ios.md|https://github.com/CollaboraOnline/online.mirror/blob/main/ios/README.md"
+  "scripts/build-headers/code-android.header|android/README.md|content/post/build-code-android.md|https://github.com/CollaboraOnline/online.mirror/blob/main/android/README.md"
 )
 
 fetch_readme() {
