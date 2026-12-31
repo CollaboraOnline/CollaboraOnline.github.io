@@ -9,7 +9,7 @@ author = "Hugo Authors"
 * [Grab the CODE]({{< relref "#grab-the-code" >}} "Explore and clone GitHub repository")
 * [Getting set up]({{< relref "#getting-set-up" >}} "Step-by-step setup")
 * [Get involved]({{< relref "#get-involved" >}} "How to contribute")
-  * [Your fist commit]({{< relref "#get-involved" >}} "How to contribute")
+  * [Your first commit]({{< relref "#your-first-commit" >}} "How to send your first commit")
 * [Watch a talk & grab slides]({{< relref "#watch-a-talk--grab-slides" >}} "Step-by-step setup")
 
 The Collabora Online Development Edition is aimed at home users and contains many of the latest and greatest developments. We want as many people as possible to try it out and get back control of their own online documents. We’d also love to get people involved in our efforts to make Online even better. So download Collabora Online Development Edition, enjoy using it at home.
@@ -34,7 +34,7 @@ For more detailed and pretty instructions on integrating with various partner so
     ownCloud
 
 ## Get involved
-* The source lives on a single Gerrit monorepo at [gerrit.collaboraoffice.com/online](https://gerrit.collaboraoffice.com/online). The LibreOffice core sits under `engine/` inside the same repo, so there is no separate `core` clone any more.
+* The source lives on a single Gerrit monorepo at [gerrit.collaboraoffice.com](https://gerrit.collaboraoffice.com/q/project:online+status:open). The LibreOffice core sits under `engine/` inside the same repo, so there is no separate `core` clone any more.
 * After [building Collabora Online]({{< relref "build-code" >}} "How to build CODE") just do a `make run` and follow the link to tweak things live.
 * Browse the [SDK documentation](https://sdk.collaboraonline.com/) and find all about [postmessage api](https://sdk.collaboraonline.com/docs/postmessage_api.html), [integration examples](https://sdk.collaboraonline.com/docs/examples.html) and more
 * Code review now happens on [Gerrit](https://gerrit.collaboraoffice.com/), not GitHub pull requests. The [first contribution guide](https://forum.collaboraonline.com/t/your-first-pull-request/41) walks through SSH key setup, the `commit-msg` hook, and pushing to `refs/for/main`.
