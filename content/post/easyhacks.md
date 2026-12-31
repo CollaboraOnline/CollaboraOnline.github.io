@@ -21,7 +21,7 @@ categories = [
     "syntax",
 ]
 series = ["Themes Guide"]
-aliases = ["migrate-from-jekyl"]
+aliases = ["migrate-from-jekyl", "/hacktoberfest/"]
 images = [
     "beaver/easyhacks-copyrighted.png",
 ]
