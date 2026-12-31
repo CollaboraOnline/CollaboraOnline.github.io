@@ -5,7 +5,7 @@ authors = [
 title = "Found a bug?"
 date = "2020-09-30"
 home_pos = "11"
-description = "Lorem Ipsum Dolor Si Amet"
+description = "How to report a bug in Collabora Online so that a developer can reproduce it"
 tags = [
     "contribute",
     "report",
