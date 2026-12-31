@@ -5,7 +5,7 @@ authors = [
 title = "Get Involved"
 date = "2020-09-28"
 home_pos = "7"
-description = "Do you want to get involved in localization?"
+description = "Weekly community calls, events and chat channels where you can meet the Collabora Online community"
 tags = [
     "communicate",
     "chat",
