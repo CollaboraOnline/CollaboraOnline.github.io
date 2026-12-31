@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:42:18Z",
+  "generated_at": "2026-12-31T09:43:30Z",
   "metrics": {
     "cool_forum": {
       "active_users_30d": 112,
@@ -15,7 +15,7 @@
           "posts": 1,
           "title": "Community update: Hack on Collabora Office from your browser - one click",
           "url": "https://forum.collaboraonline.com/t/community-update-hack-on-collabora-office-from-your-browser-one-click/5335",
-          "views": 70
+          "views": 71
         },
         {
           "posts": 1,
@@ -27,24 +27,24 @@
           "posts": 7,
           "title": "Cannot sent a patch to Gerrit",
           "url": "https://forum.collaboraonline.com/t/cannot-sent-a-patch-to-gerrit/5287",
-          "views": 81
+          "views": 82
         },
         {
           "posts": 1,
           "title": "Weblate stats: November 2026",
           "url": "https://forum.collaboraonline.com/t/weblate-stats-november-2026/5275",
-          "views": 23
+          "views": 24
         }
       ],
-      "topics_30d": 45,
-      "total_posts": 10817,
+      "topics_30d": 42,
+      "total_posts": 10824,
       "total_topics": 2312
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-11-30",
-    "to": "2026-12-30"
+    "from": "2026-12-01",
+    "to": "2026-12-31"
   },
   "source": "forum"
 }

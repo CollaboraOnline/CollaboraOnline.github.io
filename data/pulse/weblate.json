@@ -1,10 +1,13 @@
 {
-  "generated_at": "2026-12-30T09:42:20Z",
+  "generated_at": "2026-12-31T09:43:32Z",
   "metrics": {
-    "components": 70,
+    "components": null,
     "languages": 100,
     "total_strings": 1813950,
-    "translated_percent": 82.5
+    "translated_percent": 82.7
   },
+  "notes": [
+    "components endpoint failed, components unavailable: 'count'"
+  ],
   "source": "weblate"
 }
