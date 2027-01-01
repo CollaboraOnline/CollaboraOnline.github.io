@@ -19,8 +19,23 @@ showimage = false
 aliases = ["/about-us/", "/contact/"]
 +++
 
-A great way to get in touch, ask anything or get mentoring is through one of our official channels. . .
+New here, or want to get in touch? See how you can help and where to meet us.
 <!--more-->
+---
+## New here? Pick what you enjoy {#start-here}
+
+You do not need to write code to help, and you do not need permission to start.
+
+* **Say hello:** join the [weekly COOL meeting](#cool-meeting) and introduce yourself. There is no sign-up, and newcomers are welcome.
+* **Translate:** [help on Weblate]({{< relref "translate" >}} "Translate") in your own language. You only need an account.
+* **Report a bug:** [tell us what went wrong]({{< relref "filebugs" >}} "Found a bug?") and how to repeat it.
+* **Write code:** [pick an Easy Hack]({{< relref "easyhacks" >}} "Easy Hacks"). On some of them you can [book an hour with a mentor]({{< relref "easyhacks#pairing" >}} "Book a pairing hour") for your first patch.
+* **Shape the design:** [design with us]({{< relref "design-with-us" >}} "Design with us"), or join the [UI/UX Design meeting](#cool-uiux-design-meeting).
+* **Test new versions:** try the daily test version of the desktop app for [Linux](https://www.collaboraoffice.com/downloads/Collabora-Office-Linux-Snapshot/), [Windows](https://www.collaboraoffice.com/downloads/Collabora-Office-Windows-Snapshot/) or [macOS](https://www.collaboraoffice.com/downloads/Collabora-Office-macOS-Snapshot/), and report what broke. Work on copies of your documents.
+* **Help other users:** answer a [question on the forum](https://forum.collaboraonline.com/c/user-support/11?solved=no), or share what worked for you.
+
+Not sure? Ask in the [forum or chat](#get-in-touch), and we will help you find something.
+
 ---
 ## COOL meeting
 * 📅 Every Thursday
