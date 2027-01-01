@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T09:43:30Z",
+  "generated_at": "2027-01-01T10:01:20Z",
   "metrics": {
     "cool_forum": {
-      "active_users_30d": 112,
-      "posts_30d": 211,
+      "active_users_30d": 110,
+      "posts_30d": 195,
       "top_topics_monthly": [
         {
           "posts": 1,
@@ -21,13 +21,13 @@
           "posts": 1,
           "title": "Collabora Office for Web 26.04.6.3 is here: Slide Sync and more 🎉",
           "url": "https://forum.collaboraonline.com/t/collabora-office-for-web-26-04-6-3-is-here-slide-sync-and-more/5283",
-          "views": 44
+          "views": 45
         },
         {
           "posts": 7,
           "title": "Cannot sent a patch to Gerrit",
           "url": "https://forum.collaboraonline.com/t/cannot-sent-a-patch-to-gerrit/5287",
-          "views": 82
+          "views": 84
         },
         {
           "posts": 1,
@@ -36,15 +36,15 @@
           "views": 24
         }
       ],
-      "topics_30d": 42,
-      "total_posts": 10824,
+      "topics_30d": 38,
+      "total_posts": 10825,
       "total_topics": 2312
     }
   },
   "period": {
     "days": 30,
-    "from": "2026-12-01",
-    "to": "2026-12-31"
+    "from": "2026-12-02",
+    "to": "2027-01-01"
   },
   "source": "forum"
 }

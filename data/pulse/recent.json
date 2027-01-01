@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-31T09:43:33Z",
+  "generated_at": "2027-01-01T10:01:24Z",
   "metrics": {
     "changes": [
       {
-        "number": 27148,
-        "owner": "Noel Grandin",
-        "subject": "reduce symbol visibility in mergelib mode a little",
-        "submitted": "2026-12-31T09:43:08Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27148"
+        "number": 27294,
+        "owner": "Caolán McNamara",
+        "subject": "crashtesting: finish erasing text before deleting its footnotes",
+        "submitted": "2027-01-01T09:42:41Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27294"
       },
       {
-        "number": 27194,
-        "owner": "Andras Timar",
-        "subject": "lingucomponent: share hyphenation patterns and thesaurus between locales",
-        "submitted": "2026-12-31T09:40:00Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27194"
+        "number": 27244,
+        "owner": "Caolán McNamara",
+        "subject": "crashtesting: start a table cell at the start of its paragraph",
+        "submitted": "2027-01-01T09:42:22Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27244"
       },
       {
-        "number": 27110,
-        "owner": "Gülşah Köse",
-        "subject": "jsdialog: read the message of a dialog when it opens",
-        "submitted": "2026-12-31T09:29:39Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27110"
-      },
-      {
-        "number": 27166,
+        "number": 27227,
         "owner": "kompilainenn",
-        "subject": "sc: drop unsupported BIFF5 export",
-        "submitted": "2026-12-31T09:02:05Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27166"
+        "subject": "tdf#162126 sc: cache edit cell heights in row height update",
+        "submitted": "2027-01-01T08:26:54Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27227"
       },
       {
-        "number": 27193,
-        "owner": "Andras Timar",
-        "subject": "hyphen: let the hash table grow with the number of patterns",
-        "submitted": "2026-12-31T08:42:39Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27193"
+        "number": 27288,
+        "owner": "Henry Castro",
+        "subject": "cypress: test the presenter console over a hidden window",
+        "submitted": "2027-01-01T04:44:51Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27288"
       },
       {
-        "number": 26790,
-        "owner": "Andras Timar",
-        "subject": "look up figure captions only in the document text",
-        "submitted": "2026-12-31T08:42:24Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/26790"
+        "number": 27287,
+        "owner": "Henry Castro",
+        "subject": "browser: keep the presenter console drawing over a hidden window",
+        "submitted": "2027-01-01T04:44:51Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27287"
       },
       {
-        "number": 25887,
-        "owner": "Nick",
-        "subject": "Impress: keep the gif overlays in a ShapeOverlaySet",
-        "submitted": "2026-12-31T08:10:24Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/25887"
+        "number": 27286,
+        "owner": "Henry Castro",
+        "subject": "browser: tell apart the animation frames of two windows",
+        "submitted": "2027-01-01T04:44:51Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27286"
       },
       {
-        "number": 27097,
-        "owner": "Gülşah Köse",
-        "subject": "jsdialog: let Orca read the title of a dialog that opens on a tab",
-        "submitted": "2026-12-31T07:48:46Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27097"
+        "number": 27282,
+        "owner": "Mike Kaganski",
+        "subject": "sc: allocate the cells of an exported Excel row at once",
+        "submitted": "2027-01-01T04:06:36Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27282"
+      },
+      {
+        "number": 27214,
+        "owner": "Mike Kaganski",
+        "subject": "cool#15927: drop duplicate `using namespace`",
+        "submitted": "2026-12-31T19:12:08Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27214"
       }
     ]
   },
