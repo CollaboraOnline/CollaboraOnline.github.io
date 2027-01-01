@@ -42,9 +42,9 @@ In Weblate there are many components in the Collabora Online project. The most i
 * Android app and Android lib: a few strings specific to the Android app
 
 ### Languages
-Weblate carries the 46 languages that we build and ship. If your language is not
-there and you want to maintain it, ask on the [forum](https://forum.collaboraonline.com/)
-and we can add it.
+The engine strings are on Weblate for the languages that we build and ship. The
+browser front end is open in more languages. If yours is missing and you want to
+maintain it, ask on the [forum](https://forum.collaboraonline.com/) and we can add it.
 
 ## Credits
 
