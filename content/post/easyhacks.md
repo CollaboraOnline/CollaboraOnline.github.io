@@ -43,6 +43,18 @@ is the quickest start, because the engine comes already built.
 * Pushed your change? [Here is what happens next]({{< relref "after-push" >}} "After you push to Gerrit"): review and CI.
 * Don't forget to join one of our [official communication channels]({{< relref "communicate" >}} "official communication channels"), full of friendly fellow-developers, to say hi and ask your questions if any. And if you end up on an issue without a mentor, or feel completely stuck at some point, fear not, and contact our community mentor, [Pedro Silva]({{< relref "/authors/pedro-silva" >}} "Pedro Silva").
 
+### Book a pairing hour {#pairing}
+
+Is this your first patch? On the Easy Hacks labelled **Pairing session**, the mentor offers one hour on a video call to get your build running and your first patch out.
+
+1. Choose the **Pairing session** label in the list below, and pick an unclaimed hack.
+2. Comment on its GitHub issue that you would like to pair. Add your time zone and two or three times that suit you.
+3. The mentor confirms a time on the issue and posts the link to the call.
+
+Before the call, start the [one-click dev container]({{< relref "build-code#build-code-dev-container" >}} "One-click setup (dev container)"), because the first setup takes about 20 minutes. If it fails, come anyway and we will look at it together.
+
+Please take one hack at a time, so that others can find one too.
+
 ### List of Easy Hacks
 
 Below is the complete list of the current Easy Hacks, refreshed every night from [the corresponding issues on GitHub.](https://github.com/CollaboraOnline/online/issues?q=is%3Aissue+is%3Aopen+label%3A%22Easy+Hack%22) Use the search box and the filters to narrow the list down; the unclaimed ones are great picks for a first contribution.
