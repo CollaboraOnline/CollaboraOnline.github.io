@@ -213,7 +213,8 @@ to get started.
 ### Why is my language not on Weblate? {#translate-languages}
 {{< faq-date added="2026-10-19" >}}
 
-We imported only the 46 languages that we build and ship. We did not want to add
+The browser front end is open in many languages, but we imported the engine
+strings only for the languages that we build and ship. We did not want to add
 the long tail of languages that are unmaintained and largely incomplete. If your
 language is missing and you are ready to maintain it, ask on the
 [forum](https://forum.collaboraonline.com/) and we can add it.
