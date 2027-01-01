@@ -400,10 +400,17 @@ of that.
 ### How do I get commit access? {#commit-access}
 {{< faq-date added="2020-10-01" added_commit="c18a9d2" >}}
 
-Please poke us on IRC with your TDF commit credentials, and your
-GitHub name, and we'll get you setup. We want TDF committership
-to transfer to Collabora Online, and we welcome and honor
-all who wish to to contribute.
+You do not need it to contribute. Anyone can send a change to
+[Gerrit](https://gerrit.collaboraoffice.com/), and it is merged once a
+reviewer has approved it and our automatic tests have passed.
+[After you push to Gerrit]({{< relref "after-push.md" >}}) explains the
+steps and how to find a reviewer.
+
+If you contribute regularly and would like to approve and merge changes
+yourself, ask in the weekly
+[Technical Committee meeting]({{< relref "communicate#cool-technical-committee-meeting" >}})
+or on the [forum](https://forum.collaboraonline.com/). We look at the
+changes that you have sent and the reviews that you have helped with.
 
 ### How do I get a say in the project? {#say}
 {{< faq-date added="2020-10-01" added_commit="c18a9d2" >}}
