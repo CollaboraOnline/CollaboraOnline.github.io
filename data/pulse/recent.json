@@ -1,62 +1,62 @@
 {
-  "generated_at": "2027-01-01T10:01:24Z",
+  "generated_at": "2027-01-02T09:28:25Z",
   "metrics": {
     "changes": [
       {
-        "number": 27294,
+        "number": 27350,
         "owner": "Caolán McNamara",
-        "subject": "crashtesting: finish erasing text before deleting its footnotes",
-        "submitted": "2027-01-01T09:42:41Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27294"
+        "subject": "crashtesting: ignore page and column breaks in headers and footers",
+        "submitted": "2027-01-02T09:24:16Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27350"
       },
       {
-        "number": 27244,
+        "number": 27327,
         "owner": "Caolán McNamara",
-        "subject": "crashtesting: start a table cell at the start of its paragraph",
-        "submitted": "2027-01-01T09:42:22Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27244"
+        "subject": "sw: don't split a character at the guessed end of a portion",
+        "submitted": "2027-01-02T09:23:12Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27327"
       },
       {
-        "number": 27227,
-        "owner": "kompilainenn",
-        "subject": "tdf#162126 sc: cache edit cell heights in row height update",
-        "submitted": "2027-01-01T08:26:54Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27227"
+        "number": 27224,
+        "owner": "Tor Lillqvist",
+        "subject": "Remove the EXTERNC and EXPORT macros",
+        "submitted": "2027-01-01T22:26:05Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27224"
       },
       {
-        "number": 27288,
-        "owner": "Henry Castro",
-        "subject": "cypress: test the presenter console over a hidden window",
-        "submitted": "2027-01-01T04:44:51Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27288"
+        "number": 27223,
+        "owner": "Tor Lillqvist",
+        "subject": "Remove the strcasecmp macro for Windows from config.h",
+        "submitted": "2027-01-01T22:25:56Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27223"
       },
       {
-        "number": 27287,
-        "owner": "Henry Castro",
-        "subject": "browser: keep the presenter console drawing over a hidden window",
-        "submitted": "2027-01-01T04:44:51Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27287"
+        "number": 27222,
+        "owner": "Tor Lillqvist",
+        "subject": "Use the top-level config.h in CODA-W, too",
+        "submitted": "2027-01-01T22:25:43Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27222"
       },
       {
-        "number": 27286,
-        "owner": "Henry Castro",
-        "subject": "browser: tell apart the animation frames of two windows",
-        "submitted": "2027-01-01T04:44:51Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27286"
+        "number": 27073,
+        "owner": "Noel Grandin",
+        "subject": "enforce starmath table is sorted",
+        "submitted": "2027-01-01T20:19:55Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27073"
       },
       {
-        "number": 27282,
-        "owner": "Mike Kaganski",
-        "subject": "sc: allocate the cells of an exported Excel row at once",
-        "submitted": "2027-01-01T04:06:36Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27282"
+        "number": 27225,
+        "owner": "Tomaž Vajngerl",
+        "subject": "vector: keep the camera of a 3D scene on a turn, move or resize",
+        "submitted": "2027-01-01T19:51:22Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/27225"
       },
       {
-        "number": 27214,
-        "owner": "Mike Kaganski",
-        "subject": "cool#15927: drop duplicate `using namespace`",
-        "submitted": "2026-12-31T19:12:08Z",
-        "url": "https://gerrit.collaboraoffice.com/c/online/+/27214"
+        "number": 26905,
+        "owner": "Caolán McNamara",
+        "subject": "kit: keep shared presets out of the engine's folders in a copied jail",
+        "submitted": "2027-01-01T18:09:53Z",
+        "url": "https://gerrit.collaboraoffice.com/c/online/+/26905"
       }
     ]
   },

@@ -1,7 +1,170 @@
 {
-  "generated_at": "2027-01-01T10:01:23Z",
+  "generated_at": "2027-01-02T09:28:25Z",
   "metrics": {
     "issues": [
+      {
+        "assignee": null,
+        "comments": 1,
+        "created_at": "2026-08-28",
+        "labels": [
+          "CSS",
+          "26.04",
+          "Pairing session"
+        ],
+        "mentor": "@Darshan-upadhyay1110",
+        "number": 16135,
+        "thumbs_up": 0,
+        "title": "Styles gallery in the notebookbar clips its rows and style names",
+        "updated_at": "2027-01-01",
+        "url": "https://github.com/CollaboraOnline/online/issues/16135"
+      },
+      {
+        "assignee": null,
+        "comments": 1,
+        "created_at": "2026-08-28",
+        "labels": [
+          "CSS",
+          "26.04",
+          "Pairing session"
+        ],
+        "mentor": "@Darshan-upadhyay1110",
+        "number": 16140,
+        "thumbs_up": 0,
+        "title": "Replace hardcoded colour literals in jsdialogs.css with palette tokens",
+        "updated_at": "2027-01-01",
+        "url": "https://github.com/CollaboraOnline/online/issues/16140"
+      },
+      {
+        "assignee": null,
+        "comments": 4,
+        "created_at": "2026-08-28",
+        "labels": [
+          "CSS",
+          "26.04",
+          "Pairing session"
+        ],
+        "mentor": "@Darshan-upadhyay1110",
+        "number": 16141,
+        "thumbs_up": 0,
+        "title": "Finish the migration to logical CSS properties in jsdialogs.css",
+        "updated_at": "2027-01-01",
+        "url": "https://github.com/CollaboraOnline/online/issues/16141"
+      },
+      {
+        "assignee": null,
+        "comments": 1,
+        "created_at": "2026-08-28",
+        "labels": [
+          "JavaScript",
+          "26.04",
+          "Pairing session"
+        ],
+        "mentor": "@Darshan-upadhyay1110",
+        "number": 16144,
+        "thumbs_up": 0,
+        "title": "Remove dead Leaflet-era modules and globals from browser/src",
+        "updated_at": "2027-01-01",
+        "url": "https://github.com/CollaboraOnline/online/issues/16144"
+      },
+      {
+        "assignee": null,
+        "comments": 2,
+        "created_at": "2026-08-28",
+        "labels": [
+          "TypeScript",
+          "26.04",
+          "Pairing session"
+        ],
+        "mentor": "@Darshan-upadhyay1110",
+        "number": 16143,
+        "thumbs_up": 0,
+        "title": "Declare SlideShow once in global.d.ts instead of in every slideshow file",
+        "updated_at": "2027-01-01",
+        "url": "https://github.com/CollaboraOnline/online/issues/16143"
+      },
+      {
+        "assignee": null,
+        "comments": 2,
+        "created_at": "2026-08-28",
+        "labels": [
+          "Accessibility",
+          "TypeScript",
+          "26.04",
+          "Pairing session"
+        ],
+        "mentor": "@Darshan-upadhyay1110",
+        "number": 16138,
+        "thumbs_up": 0,
+        "title": "a11y: Home and End in the dialog tab rail move focus without switching tab",
+        "updated_at": "2027-01-01",
+        "url": "https://github.com/CollaboraOnline/online/issues/16138"
+      },
+      {
+        "assignee": null,
+        "comments": 1,
+        "created_at": "2026-08-28",
+        "labels": [
+          "Accessibility",
+          "TypeScript",
+          "26.04",
+          "Pairing session"
+        ],
+        "mentor": "@Darshan-upadhyay1110",
+        "number": 16137,
+        "thumbs_up": 0,
+        "title": "a11y: snackbar messages are not announced by screen readers",
+        "updated_at": "2027-01-01",
+        "url": "https://github.com/CollaboraOnline/online/issues/16137"
+      },
+      {
+        "assignee": null,
+        "comments": 1,
+        "created_at": "2026-08-28",
+        "labels": [
+          "Accessibility",
+          "TypeScript",
+          "26.04",
+          "Pairing session"
+        ],
+        "mentor": "@Darshan-upadhyay1110",
+        "number": 16136,
+        "thumbs_up": 0,
+        "title": "a11y: menubuttons report themselves as disabled when they are enabled",
+        "updated_at": "2027-01-01",
+        "url": "https://github.com/CollaboraOnline/online/issues/16136"
+      },
+      {
+        "assignee": null,
+        "comments": 1,
+        "created_at": "2026-08-28",
+        "labels": [
+          "TypeScript",
+          "26.04",
+          "Pairing session"
+        ],
+        "mentor": "@Darshan-upadhyay1110",
+        "number": 16145,
+        "thumbs_up": 0,
+        "title": "The listbox widget ignores the hidden property that other widgets honour",
+        "updated_at": "2027-01-01",
+        "url": "https://github.com/CollaboraOnline/online/issues/16145"
+      },
+      {
+        "assignee": null,
+        "comments": 1,
+        "created_at": "2026-08-28",
+        "labels": [
+          "CSS",
+          "26.04",
+          "Pairing session"
+        ],
+        "mentor": "@Darshan-upadhyay1110",
+        "number": 16134,
+        "thumbs_up": 0,
+        "title": "Define the missing --color-primary-rgb custom property",
+        "updated_at": "2027-01-01",
+        "url": "https://github.com/CollaboraOnline/online/issues/16134"
+      },
       {
         "assignee": "Peisntech",
         "comments": 4,
@@ -19,52 +182,6 @@
         "title": "Impress: transition gallery on the Transition tab is hard to read in dark mode",
         "updated_at": "2026-12-31",
         "url": "https://github.com/CollaboraOnline/online/issues/16421"
-      },
-      {
-        "assignee": null,
-        "comments": 3,
-        "created_at": "2026-08-28",
-        "labels": [
-          "CSS",
-          "26.04"
-        ],
-        "mentor": "@Darshan-upadhyay1110",
-        "number": 16141,
-        "thumbs_up": 0,
-        "title": "Finish the migration to logical CSS properties in jsdialogs.css",
-        "updated_at": "2026-12-31",
-        "url": "https://github.com/CollaboraOnline/online/issues/16141"
-      },
-      {
-        "assignee": null,
-        "comments": 1,
-        "created_at": "2026-08-28",
-        "labels": [
-          "Accessibility",
-          "TypeScript",
-          "26.04"
-        ],
-        "mentor": "@Darshan-upadhyay1110",
-        "number": 16138,
-        "thumbs_up": 0,
-        "title": "a11y: Home and End in the dialog tab rail move focus without switching tab",
-        "updated_at": "2026-12-29",
-        "url": "https://github.com/CollaboraOnline/online/issues/16138"
-      },
-      {
-        "assignee": null,
-        "comments": 1,
-        "created_at": "2026-08-28",
-        "labels": [
-          "TypeScript",
-          "26.04"
-        ],
-        "mentor": "@Darshan-upadhyay1110",
-        "number": 16143,
-        "thumbs_up": 0,
-        "title": "Declare SlideShow once in global.d.ts instead of in every slideshow file",
-        "updated_at": "2026-12-29",
-        "url": "https://github.com/CollaboraOnline/online/issues/16143"
       },
       {
         "assignee": null,
@@ -373,36 +490,6 @@
         "comments": 0,
         "created_at": "2026-08-28",
         "labels": [
-          "CSS",
-          "26.04"
-        ],
-        "mentor": "@Darshan-upadhyay1110",
-        "number": 16140,
-        "thumbs_up": 0,
-        "title": "Replace hardcoded colour literals in jsdialogs.css with palette tokens",
-        "updated_at": "2026-08-28",
-        "url": "https://github.com/CollaboraOnline/online/issues/16140"
-      },
-      {
-        "assignee": null,
-        "comments": 0,
-        "created_at": "2026-08-28",
-        "labels": [
-          "CSS",
-          "26.04"
-        ],
-        "mentor": "@Darshan-upadhyay1110",
-        "number": 16135,
-        "thumbs_up": 0,
-        "title": "Styles gallery in the notebookbar clips its rows and style names",
-        "updated_at": "2026-08-28",
-        "url": "https://github.com/CollaboraOnline/online/issues/16135"
-      },
-      {
-        "assignee": null,
-        "comments": 0,
-        "created_at": "2026-08-28",
-        "labels": [
           "C++",
           "Accessibility",
           "TypeScript",
@@ -505,83 +592,6 @@
         "title": "Fix the stale spec paths in the Cypress README",
         "updated_at": "2026-08-28",
         "url": "https://github.com/CollaboraOnline/online/issues/16146"
-      },
-      {
-        "assignee": null,
-        "comments": 0,
-        "created_at": "2026-08-28",
-        "labels": [
-          "TypeScript",
-          "26.04"
-        ],
-        "mentor": "@Darshan-upadhyay1110",
-        "number": 16145,
-        "thumbs_up": 0,
-        "title": "The listbox widget ignores the hidden property that other widgets honour",
-        "updated_at": "2026-08-28",
-        "url": "https://github.com/CollaboraOnline/online/issues/16145"
-      },
-      {
-        "assignee": null,
-        "comments": 0,
-        "created_at": "2026-08-28",
-        "labels": [
-          "JavaScript",
-          "26.04"
-        ],
-        "mentor": "@Darshan-upadhyay1110",
-        "number": 16144,
-        "thumbs_up": 0,
-        "title": "Remove dead Leaflet-era modules and globals from browser/src",
-        "updated_at": "2026-08-28",
-        "url": "https://github.com/CollaboraOnline/online/issues/16144"
-      },
-      {
-        "assignee": null,
-        "comments": 0,
-        "created_at": "2026-08-28",
-        "labels": [
-          "Accessibility",
-          "TypeScript",
-          "26.04"
-        ],
-        "mentor": "@Darshan-upadhyay1110",
-        "number": 16137,
-        "thumbs_up": 0,
-        "title": "a11y: snackbar messages are not announced by screen readers",
-        "updated_at": "2026-08-28",
-        "url": "https://github.com/CollaboraOnline/online/issues/16137"
-      },
-      {
-        "assignee": null,
-        "comments": 0,
-        "created_at": "2026-08-28",
-        "labels": [
-          "Accessibility",
-          "TypeScript",
-          "26.04"
-        ],
-        "mentor": "@Darshan-upadhyay1110",
-        "number": 16136,
-        "thumbs_up": 0,
-        "title": "a11y: menubuttons report themselves as disabled when they are enabled",
-        "updated_at": "2026-08-28",
-        "url": "https://github.com/CollaboraOnline/online/issues/16136"
-      },
-      {
-        "assignee": null,
-        "comments": 0,
-        "created_at": "2026-08-28",
-        "labels": [
-          "CSS",
-          "26.04"
-        ],
-        "mentor": "@Darshan-upadhyay1110",
-        "number": 16134,
-        "thumbs_up": 0,
-        "title": "Define the missing --color-primary-rgb custom property",
-        "updated_at": "2026-08-28",
-        "url": "https://github.com/CollaboraOnline/online/issues/16134"
       },
       {
         "assignee": null,
